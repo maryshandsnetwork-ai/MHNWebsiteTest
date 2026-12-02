@@ -26,7 +26,8 @@
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"d8d3c46a1618fd16101a331dfbfb19dd"})});</script>
 <script src="./ticker.js?v=20261201a" defer></script>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./a1.css?v=20261202c">
+<link rel="stylesheet" href="./a1.css?v=20261202d">
+<script src="./portal-menu.js?v=20261202d" defer></script>
 </head>
 <body class="a1 portal" data-screen-label="Pocket Doula">
 <a class="mhn-skip" href="#main">Skip to content</a>
@@ -75,7 +76,12 @@
 <!-- SIDEBAR -->
 <aside class="portal-side" aria-label="Portal navigation">
   <p class="portal-side-label">Doula Portal</p>
-  <nav id="portalSideNav">
+  <button type="button" class="portal-menu-btn" aria-expanded="false" aria-controls="portalMenuPanel">
+  <span class="portal-menu-text">Portal menu: Pocket Doula</span>
+  <span class="portal-menu-chevron" aria-hidden="true"></span>
+</button>
+<div id="portalMenuPanel" class="portal-menu-panel">
+<nav id="portalSideNav">
     <a href="portal.html" data-id="hub">Welcome</a>
     <a href="portal-client-update.html" data-id="client-update">Client Update</a>
     <a href="portal-availability.html" data-id="availability">Availability</a>
@@ -86,6 +92,7 @@
     <a href="portal.html#team" data-id="contacts">Contact Team</a>
   </nav>
   <a href="#" class="side-signout" id="portalSideSignout">Sign out</a>
+</div>
 </aside>
 
 <!-- MAIN -->
