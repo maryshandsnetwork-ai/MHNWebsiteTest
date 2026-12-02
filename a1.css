@@ -892,7 +892,7 @@ body.a1 .dir-search input{min-width:0;padding-right:14px}
 /* Doula Portal only. Public pages do not use body.portal. */
 body.portal{background:#F4EBF8}
 body.portal #portal-protected{background:#F4EBF8}
-body.portal .ptabs{background:#5E376C;border-bottom:3px solid #B5824A}
+body.portal .ptabs{background:#5E376C;border-bottom:0}
 body.portal .ptabs .wrap{gap:12px}
 body.portal .ptabs-badge{flex:none;font-family:var(--sans);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#2A1733;background:#E8D6B8;border-radius:999px;padding:5px 10px;white-space:nowrap}
 body.portal .ptabs nav a,
@@ -926,7 +926,29 @@ body.portal .dir-hero .private-tag{color:#fff}
 body.portal .dir-hero .private-tag{color:#3F2449 !important;background:#E8D6B8 !important}
 body.portal .portal-main>.hero p,
 body.portal .dir-hero p,
-body.portal .nr-hero p{color:#F3ECF6 !important}
+body.portal .nr-hero p,
+body.portal .res-hero h1,
+body.portal .res-hero .eyebrow,
+body.portal .res-hero p,
+body.portal .tm-hero h1,
+body.portal .tm-hero .eyebrow,
+body.portal .tm-hero p,
+body.portal .d1-hero > h1,
+body.portal .d1-hero > .eyebrow,
+body.portal .d1-hero > p,
+body.portal .d1-hero > .d1-meta,
+body.portal .d1-hero > .d1-meta .row,
+body.portal .d1-hero > .d1-meta .ico{color:#fff !important}
+body.portal .d1-hero .d1-actions .btn-primary,
+body.portal .d1-hero .d1-actions .btn-ghost{
+  background:#fff !important;color:#3F2449 !important;border:1.5px solid #fff !important
+}
+body.portal .d1-hero .d1-actions a .ico{color:#3F2449 !important}
+body.portal .day-content [style*="background-color:#5E376C"],
+body.portal .day-content [style*="background-color:#845995"],
+body.portal .day-content [style*="background-color:#5E376C"] *,
+body.portal .day-content [style*="background-color:#845995"] *{color:#fff !important}
+body.portal .lesson-lead{font-family:var(--sans);font-size:17px;line-height:1.55;color:#3F2449;max-width:46rem;margin:4px 28px 18px}
 body.portal .form-section,
 body.portal .course-wrap,
 body.portal .nr-section,
@@ -1025,7 +1047,7 @@ body.portal #portal-protected{background:#fff}
 body.portal .sec{padding:30px 0}
 body.portal .portal-side{
   position:sticky;top:0;align-self:start;height:100vh;overflow:auto;min-width:0;
-  background:#5E376C;border-right:4px solid #BE185D;
+  background:#5E376C;border-right:0;
   padding:16px 12px 20px;box-sizing:border-box;z-index:30
 }
 body.portal .portal-main{min-width:0}
@@ -1067,7 +1089,7 @@ body.portal .portal-side .side-signout:hover{background:rgba(255,255,255,.14);co
   body.a1 .portal-app,body.portal .portal-app{grid-template-columns:1fr}
   body.portal .portal-side{
     position:sticky;top:0;height:auto;min-height:0;display:flex;align-items:center;gap:8px;
-    overflow-x:auto;overflow-y:hidden;border-right:0;border-bottom:4px solid #BE185D;padding:8px 10px
+    overflow-x:auto;overflow-y:hidden;border-right:0;border-bottom:0;padding:8px 10px
   }
   body.portal .portal-side-label{display:none}
   body.portal .portal-side nav{flex-direction:row;flex-wrap:nowrap;gap:6px}
