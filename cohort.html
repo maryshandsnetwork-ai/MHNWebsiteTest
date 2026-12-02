@@ -29,9 +29,9 @@
 <link href="./colors_and_type.css?v=20261119m" rel="stylesheet"/>
 <link rel="stylesheet" href="./site.css?v=20261119m">
 <link rel="stylesheet" href="./chrome.css?v=20261202f">
-<link rel="stylesheet" href="./training-nav.css?v=20261202f">
+<link rel="stylesheet" href="./training-nav.css?v=20261202g">
 <script>document.documentElement.classList.add("tn-js")</script>
-<noscript><style>.tn-acc-i,.tn-all{display:none}.tn-panel{display:block !important}</style></noscript>
+<noscript><style>.tn-tablist{display:none !important}.tn-tabpanel{display:block !important}</style></noscript>
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 <script src="./mobile-nav.js?v=20261119m" defer></script>
 <style>
@@ -239,7 +239,7 @@
 </style><!-- Metricool tracking -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"d8d3c46a1618fd16101a331dfbfb19dd"})});</script>
 <script src="./ticker.js?v=20261201a" defer></script>
-<script src="./training-nav.js?v=20261202f" defer></script>
+<script src="./training-nav.js?v=20261202g" defer></script>
 </head>
 <body class="mhn-std tn-page">
 <a class="mhn-skip" href="#main">Skip to content</a>
@@ -262,7 +262,6 @@
     </nav>
   </div>
 </header>
-<nav class="tn-jump" aria-label="On this page"><div class="tn-jump-in"><ul class="tn-jump-list"><li><a href="#tn-schedule">Schedule</a></li><li><a href="#tn-requirements">Requirements</a></li><li><a href="#how-to-apply">How to apply</a></li><li><a href="#scholarships">Cost and scholarships</a></li><li><a href="#tn-stories">Stories and photos</a></li><li><a href="#tn-policies">Policies</a></li><li><a href="#tn-after">After training</a></li></ul><div class="tn-jump-act"><button type="button" class="tn-all" data-expand="Expand all" data-collapse="Collapse all" data-state="closed">Expand all</button><a class="tn-apply" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener">Apply now</a></div></div></nav>
 
 <!-- ANIMATED SIGMA COHORT BANNER (above nav, full bleed) -->
 <div class="page" id="main" tabindex="-1" data-screen-label="Doula Training">
@@ -377,7 +376,7 @@
 </section>
 
 <style>@media(max-width:760px){.top-photos{padding:6px 20px 18px !important}.top-photos > div{grid-template-columns:1fr !important}}</style>
-<section class="program" style="background:linear-gradient(180deg, var(--mhn-purple-50) 0%, #fff 100%);padding-top:32px">
+<section class="program tn-summary" style="background:linear-gradient(180deg, var(--mhn-purple-50) 0%, #fff 100%);padding-top:32px">
 <style>
   /* Larger, more prominent schedule (May 17 2026 refresh) */
   .sched--big{padding:36px 36px 32px !important}
@@ -400,7 +399,45 @@
     .sched--big .sched-date{font-size:18px !important}
   }
 </style>
-<div class="sched sched--big">
+
+<aside class="price-card">
+
+<div class="tn-price-lead">
+<div class="p">$2,000</div>
+<div class="pl">Course Value</div>
+</div>
+<ul class="tn-tiers" aria-label="What you pay"><li><span>Full scholarship</span><strong>$0</strong></li><li><span>Partial scholarship</span><strong>$750</strong></li><li><span>Self-pay</span><strong>$1,500</strong></li></ul>
+
+
+
+
+<div class="tn-price-cta">
+<a class="mhn-btn" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener" style="background:#85571F;color:#fff;border:1px solid #85571F;width:100%;box-sizing:border-box;justify-content:center;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 18px rgba(133,87,31,0.28);transition:all 0.15s">Apply now</a>
+</div>
+<div class="tn-price-note">
+<div style="margin:14px 0;padding:12px 16px;background:var(--mhn-warm-50);border-radius:10px;border-left:3px solid var(--mhn-warm-700);text-align:center">
+  <p style="margin:0;font-size:14px;color:var(--mhn-ink);line-height:1.5"><strong style="color:#85571F">Scholarships available.</strong> See <a class="tn-more" href="#scholarships">Cost and scholarships</a> for full details.</p>
+</div>
+<p style="margin:10px 0 0;font-size:12.5px;color:rgba(255,255,255,0.85);font-style:normal;text-align:center;font-family:var(--mhn-font-serif);line-height:1.5">Opens our application form in a new tab.<br>Pay the non-refundable <strong style="color:#FFD7A8">$50 application fee</strong> through the PayPal link on the last page of the application, before you submit. If you don't pay then, we'll email you a payment link within 24 hours. We do not review applications until the $50 fee is paid.</p>
+</div>
+</aside>
+</section>
+<div class="tn-tabs">
+<div class="tn-tablist" role="tablist" aria-label="Class details">
+<button type="button" class="tn-tab" role="tab" id="tab-schedule" aria-controls="panel-schedule" aria-selected="true" tabindex="0" data-hash="schedule">Schedule</button>
+<button type="button" class="tn-tab" role="tab" id="tab-requirements" aria-controls="panel-requirements" aria-selected="false" tabindex="-1" data-hash="requirements">Requirements</button>
+<button type="button" class="tn-tab" role="tab" id="tab-how-to-apply" aria-controls="panel-how-to-apply" aria-selected="false" tabindex="-1" data-hash="how-to-apply">How to apply</button>
+<button type="button" class="tn-tab" role="tab" id="tab-scholarships" aria-controls="panel-scholarships" aria-selected="false" tabindex="-1" data-hash="scholarships">Cost and scholarships</button>
+<button type="button" class="tn-tab" role="tab" id="tab-whats-included" aria-controls="panel-whats-included" aria-selected="false" tabindex="-1" data-hash="whats-included">What's included</button>
+<button type="button" class="tn-tab" role="tab" id="tab-stories" aria-controls="panel-stories" aria-selected="false" tabindex="-1" data-hash="stories">Stories and photos</button>
+<button type="button" class="tn-tab" role="tab" id="tab-policies" aria-controls="panel-policies" aria-selected="false" tabindex="-1" data-hash="policies">Policies</button>
+<button type="button" class="tn-tab" role="tab" id="tab-after-training" aria-controls="panel-after-training" aria-selected="false" tabindex="-1" data-hash="after-training">After training</button>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-schedule" aria-labelledby="tab-schedule" tabindex="0" data-aliases="schedule tn-schedule tn-learn"><span id="schedule"></span>
+<div class="sched sched--big" id="tn-schedule">
+<h2 class="tn-panel-title tn-panel-title--dup">Day-by-day schedule</h2>
+<p class="tn-panel-title--dup">Pre-work, 4 live online evenings, and 1 in-person day</p>
+
 <h3>February 1&ndash;20, 2027 &middot; Pre-Work + Five Class Days</h3>
 <p class="sched-meta">Hybrid format: <strong>self-paced pre-work</strong> + <strong>4 live online evenings via Microsoft Teams</strong> + <strong>1 in-person day</strong> at YWCA Greater Baton Rouge</p>
 <p class="sched-meta">40 hours of training total (24 live contact hours + 16 independent) &middot; ICEA-approved curriculum &middot; Pass/Fail grading</p>
@@ -410,23 +447,172 @@
   .sched--big .sched-tag.tag-prework{background:#F4EAF7;color:#5E376C;border:1px solid var(--mhn-purple-200)}
 </style>
 
-<div class="tn-acc tn-acc--sched" id="tn-schedule"><h4 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-schedule-btn" aria-expanded="false" aria-controls="tn-schedule-panel"><span class="tn-acc-t">Day-by-day schedule</span><span class="tn-acc-s">Pre-work, 4 live online evenings, and 1 in-person day</span><span class="tn-acc-i" aria-hidden="true"></span></button></h4><div class="tn-panel" id="tn-schedule-panel">
 <div class="sched-row"><div class="sched-date">Feb 1&ndash;12<small>Pre-Work</small></div><div><div class="sched-title"><span class="sched-tag tag-prework">Self-Paced</span>Canvas pre-work</div><div class="sched-desc">Canvas opens Mon, Feb 1, 2027. All pre-work quizzes are due Fri, Feb 12, 2027 at 11:59 PM CST. Field Guide 2026 with Quizzes 1&ndash;3 (Program Requirements &amp; Volunteer Expectations, Client Care Process, Team Dynamics), then the ICEA position papers with Quizzes 4&ndash;8 (Role and Scope of Birth Doula Practice, Family Centered Maternity Care, Physiologic Birth, Comfort Measures, Infant Feeding).</div></div></div>
 <div class="sched-row"><div class="sched-date">Feb 15<small>Monday</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Live Virtual</span>Night 1 &middot; Foundations of Doula Care</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST &middot; History of obstetric care and racism in healthcare, the doula role, scope and the 4 domains of support, B.R.A.I.N., and starting a birth philosophy.</div></div></div>
 <div class="sched-row"><div class="sched-date">Feb 16<small>Tuesday</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Live Virtual</span>Night 2 &middot; Pregnancy Physiology and Complications</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST &middot; Body changes, midwifery and the medical model, nutrition, discomforts and safe OTC meds, the prenatal visit schedule, danger signs, and hormones that prepare for labor.</div></div></div>
 <div class="sched-row"><div class="sched-date">Feb 17<small>Wednesday</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Live Virtual</span>Night 3 &middot; Labor Support</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST &middot; Physiologic birth, the 5 P's, stages and phases of labor, Gate Control Theory, the 3 R's and a comfort-measures toolkit, complications and dystocias.</div></div></div>
 <div class="sched-row"><div class="sched-date">Feb 18<small>Thursday</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Live Virtual</span>Night 4 &middot; Postpartum, Newborn, and Professional Practice</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST &middot; Postpartum recovery, PMADs and danger signs, newborn basics, breastfeeding initiation, social determinants of health and resource networks, the ICEA certification pathway, and starting a doula business.</div></div></div>
 <div class="sched-row"><div class="sched-date">Feb 20<small>Saturday</small></div><div><div class="sched-title"><span class="sched-tag tag-inperson">In-Person</span>Skills Day &middot; Practice &amp; Graduation</div><div class="sched-desc">YWCA Greater Baton Rouge &middot; doors 8:15 &middot; 8:30 AM&ndash;4:30 PM CST &middot; Stations for counterpressure and hip squeezes, massage, positioning, rebozo, water and temperature, breathing, visualization, and epidural adaptations with the peanut ball &middot; Role play, care plans, and graduation &middot; Breakfast &amp; lunch provided</div></div></div>
+
+</div>
+<div class="acc-section-block" id="tn-learn"><h3 class="acc-section-title">What you'll learn.</h3><div class="acc-section-body">
+<div class="obj">
+<div class="oitem"><h4>Physiology of birth</h4><p>Stages and phases of labor, hormones, the 5 P's, ACOG active-labor thresholds.</p></div>
+<div class="oitem"><h4>Comfort measures</h4><p>Counter-pressure, hip squeezes, rebozo, birth ball work, acupressure, water therapy.</p></div>
+<div class="oitem"><h4>Client interviewing</h4><p>Active listening, social determinants of health screening, BRAIN framework.</p></div>
+<div class="oitem"><h4>Newborn care</h4><p>Diapering, paced bottle feeding, burping, rebath method, newborn massage.</p></div>
+<div class="oitem"><h4>Scope of practice</h4><p>Where the doula's role begins and ends. How to stay in your lane, gracefully.</p></div>
+<div class="oitem"><h4>Postpartum mental health</h4><p>Perinatal mood disorders, postpartum psychosis, trauma-informed escalation.</p></div>
+</div>
 </div></div>
 </div>
-<aside class="price-card">
-<div class="p">$2,000</div>
-<div class="pl">Course Value</div>
-<ul class="tn-tiers" aria-label="What you pay"><li><span>Full scholarship</span><strong>$0</strong></li><li><span>Partial scholarship</span><strong>$750</strong></li><li><span>Self-pay</span><strong>$1,500</strong></li></ul>
+<div class="tn-tabpanel" role="tabpanel" id="panel-requirements" aria-labelledby="tab-requirements" tabindex="0" data-aliases="requirements tn-requirements"><span id="requirements"></span>
+<div class="acc-section-block" id="tn-requirements"><h3 class="acc-section-title">Prerequisites.</h3><div class="acc-section-body">
+<p style="margin:0 0 12px;font-size:17px;color:var(--mhn-ink-soft);line-height:1.6"><strong>No previous birth-work experience required.</strong> If you feel called to walk alongside families through pregnancy, birth, and the early weeks of parenthood, you belong here. To enroll you must:</p>
+<ul style="margin:0;padding-left:22px;font-size:17px;line-height:1.7;color:var(--mhn-ink-soft)">
+<li>Be at least 18 years of age</li>
+<li>Complete all pre-work quizzes on Canvas before Night 1. Canvas opens Mon, Feb 1, 2027, and all pre-work quizzes are due Fri, Feb 12, 2027 at 11:59 PM CST</li>
+<li>Have reliable internet plus a computer or tablet with camera and microphone</li>
+<li>Commit to full attendance at all five live sessions (all sessions required)</li>
+</ul>
+</div></div>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-how-to-apply" aria-labelledby="tab-how-to-apply" tabindex="0" data-aliases="how-to-apply">
+<section class="how-apply" id="how-to-apply">
+<style>
+.how-apply{padding:22px 48px 8px}
+.how-apply-wrap{max-width:1180px;margin:0 auto;background:#fff;border:1.5px solid #E8D5BD;border-radius:16px;padding:22px 26px}
+.how-apply h2{font-family:var(--mhn-font-serif);font-size:28px;color:var(--mhn-purple-700);margin:0 0 12px;font-weight:700;font-style:normal}
+.how-apply ol{margin:0 0 12px;padding-left:22px;font-size:16.5px;line-height:1.55;color:var(--mhn-ink);font-style:normal}
+.how-apply li{margin:0 0 6px}
+.how-apply ul{margin:6px 0 0;padding-left:20px}
+.how-apply p{margin:0 0 8px;font-size:16.5px;line-height:1.5;color:var(--mhn-ink-soft);font-style:normal}
+.how-apply p:last-child{margin:0}
+@media(max-width:760px){.how-apply{padding:18px 20px 4px}.how-apply-wrap{padding:18px}}
+</style>
+<div class="how-apply-wrap"><h2>How to apply</h2>
+<ol>
+<li>Complete the application.</li>
+<li>Scholarship applicants upload a personal statement of 1 to 2 pages, and a professional headshot.
+<ul>
+<li>Why do you want to serve as a doula?</li>
+<li>Why do you want this training?</li>
+<li>What community would you serve?</li>
+<li>What lived experience grounds you?</li>
+</ul>
+</li>
+<li>Sign the agreements.</li>
+<li>Pay the non-refundable $50 application fee through the PayPal link on the last page of the application, before you submit. If you don't pay then, we'll email you a payment link within 24 hours. We do not review applications until the $50 fee is paid.</li>
+<li>After your $50 fee is paid, our staff will email you a link to schedule your 15 to 20 minute interview.</li>
+</ol>
+<p>Decisions are emailed Mon, Jan 25, 2027. The partial scholarship tuition balance ($750) is paid after acceptance.</p>
+<p>Self-pay applicants skip steps 2 and 5.</p>
 
-<div class="tn-acc tn-acc--dark" id="tn-included"><h3 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-included-btn" aria-expanded="false" aria-controls="tn-included-panel"><span class="tn-acc-t">What&rsquo;s included</span><span class="tn-acc-i" aria-hidden="true"></span></button></h3><div class="tn-panel" id="tn-included-panel">
+</div>
+</section>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-scholarships" aria-labelledby="tab-scholarships" tabindex="0" data-aliases="scholarships">
+<section class="sch-section" id="scholarships">
+<div class="sch-wrap">
+  <div class="sch-head">
+    <span class="eyebrow">Scholarships &amp; Self-Pay Registration</span>
+    <h2>Applying for the cohort.</h2>
+    <p style="font-style:normal">The only way to join the Mary's Hands Network volunteer doula network is through our scholarship program.</p>
+    <p>On the application, you will select your registration type and the form will adjust accordingly. Scholarships are available in two tiers, or you can register as a self-pay participant.</p>
+  </div>
 
-  <!-- Materials photo strip &mdash; the books trainees actually receive -->
+  <!-- Application fee + Self-Pay callout -->
+  <div style="background:#fff;border:1.5px solid #E8D5BD;border-radius:14px;padding:20px 26px;max-width:980px;margin:0 auto 24px;box-shadow:0 4px 14px rgba(133,87,31,0.10)">
+    <div style="font-family:var(--mhn-font-serif);font-size:20px;color:var(--mhn-purple-700);font-weight:700;margin-bottom:6px">Pay the non-refundable <strong>$50 application fee</strong> through the PayPal link on the last page of the application, before you submit.</div>
+    <p style="margin:0;font-size:17px;color:var(--mhn-ink-soft);line-height:1.55">If you don't pay then, we'll email you a payment link within 24 hours. We do not review applications until the $50 fee is paid.</p>
+  </div>
+
+  <div class="sch-grid">
+    <!-- FULL SCHOLARSHIP -->
+    <div class="sch-card full">
+      <div class="price-row">
+        <div class="sch-price">$0<small>You pay</small></div>
+        <span class="sch-value"><span class="sv-amt">$2,000</span><span class="sv-lbl">Scholarship value</span></span>
+      </div>
+      <h3>Full Scholarship</h3>
+      <p class="sch-commit"><strong>2-year volunteer service commitment</strong> after graduation</p>
+
+<h4 class="sch-req-h">Requirements and service commitment</h4>
+      <p class="sch-req-label">What's required to apply</p>
+      <ul>
+        <li><strong>Cohort application</strong> with scholarship section completed</li>
+        <li><strong>Personal statement</strong>, 1 to 2 pages: why you want to serve as a doula, what community you'd serve, and any lived experience that grounds you</li>
+        <li><strong>Professional headshot</strong> (uploaded with your application &mdash; used for your doula profile when you join the network)</li>
+        <li><strong>Virtual interview</strong> with the scholarship committee (15&ndash;20 minutes, scheduled after application)</li>
+        <li><strong>Signed Service Agreement</strong> confirming you understand the 2-year commitment to volunteer with MHN families after completing training</li>
+      </ul>
+
+      <p class="sch-req-label">What the 2-year commitment looks like</p>
+      <ul>
+        <li>This is your service learning time: gain hands-on experience and mentorship with your MHN teammate doula, so you never serve alone.</li>
+        <li>Serve a minimum of 2 families per year, supporting teams throughout the two-year commitment (most graduates support 3&ndash;6 total)</li>
+        <li>Have opportunities to complete birth requirements and continuing education toward ICEA certification</li>
+        <li>Communicate openly with your Volunteer Coordinator about your availability</li>
+      </ul>
+
+      <div class="sch-note">Materials (textbook, workbook, Field Guide, meals) are included regardless of tuition tier.</div>
+
+    </div>
+
+    <!-- PARTIAL SCHOLARSHIP -->
+    <div class="sch-card">
+      <div class="price-row">
+        <div class="sch-price">$750<small>You pay</small></div>
+      </div>
+      <h3>Partial Scholarship</h3>
+      <p class="sch-commit"><strong>1-year volunteer service commitment</strong> after graduation</p>
+
+<h4 class="sch-req-h">Requirements and service commitment</h4>
+      <p class="sch-req-label">What's required to apply</p>
+      <ul>
+        <li><strong>Cohort application</strong> with scholarship section completed</li>
+        <li><strong>Personal statement</strong>, 1 to 2 pages: why you want this training, what community you'd serve, and any lived experience that grounds you</li>
+        <li><strong>Professional headshot</strong> (uploaded with your application &mdash; used for your doula profile when you join the network)</li>
+        <li><strong>Virtual interview</strong> with the scholarship committee (15&ndash;20 minutes, scheduled after application)</li>
+        <li><strong>Signed Service Agreement</strong> confirming the 1-year commitment to volunteer with MHN families</li>
+      </ul>
+
+      <p class="sch-req-label">What the 1-year commitment looks like</p>
+      <ul>
+        <li>Serve a minimum of 2 and up to 6 client families throughout your service year, working alongside your MHN teammate doula</li>
+        <li>Have opportunities to maintain continuing education through the service year</li>
+      </ul>
+
+      <div class="sch-note">Tuition balance ($750) is paid after acceptance. Payment plans available; ask on your application.</div>
+
+    </div>
+  </div>
+
+  <!-- Self-Pay Registration card -->
+  <div style="margin-top:22px;background:linear-gradient(135deg,#F4EAF7 0%,#EFE0F2 100%);border:1.5px solid var(--mhn-purple-200);border-radius:18px;padding:24px 28px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;max-width:980px;margin-left:auto;margin-right:auto">
+    <div>
+      <div style="font-size:12.5px;letter-spacing:0.2em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;margin-bottom:6px">Not applying for a scholarship?</div>
+      <h3 style="font-family:var(--mhn-font-serif);font-size:21px;color:var(--mhn-purple-700);margin:0 0 6px;font-weight:700;letter-spacing:-0.005em">Self-Pay Registration</h3>
+      <p style="margin:0;font-size:15px;color:var(--mhn-ink-soft);line-height:1.55">Self-pay tuition is <strong>$1,500</strong> (course value: $2,000). Materials, meals, and certificate included. No service commitment. You will receive a payment link by email within 24 hours of submitting the self-pay form.</p>
+    </div>
+    <a href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener" style="background:#5E376C;color:#fff;text-decoration:none;padding:14px 24px;border-radius:999px;font-weight:800;font-size:14.5px;letter-spacing:0.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 6px 18px rgba(94,55,108,0.28);transition:transform 0.15s, box-shadow 0.15s">Self-Pay form</a>
+  </div>
+
+  <!-- Deadline banner -->
+  <div class="sch-deadline-banner">
+    <div class="dl-msg">
+      <strong>Scholarship applications close Sunday, January 10, 2027 at 11:59 PM CST</strong>
+      Interviews Tue&ndash;Thu, Jan 12&ndash;14 and Jan 19&ndash;21 &middot; acceptance notice Mon, Jan 25 &middot; course registration closes Fri, Jan 29 at 5:00 PM CST
+    </div>
+    <a class="sch-apply" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener">Start your application</a>
+  </div>
+</div>
+</section>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-whats-included" aria-labelledby="tab-whats-included" tabindex="0" data-aliases="whats-included tn-included"><span id="whats-included"></span>
+<div class="tn-included" id="tn-included">
+<h2 class="tn-panel-title">What&rsquo;s included</h2>
+<!-- Materials photo strip &mdash; the books trainees actually receive -->
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px">
     <figure style="margin:0;background:#fff;border-radius:8px;padding:6px;box-shadow:0 4px 12px rgba(0,0,0,0.18)">
       <img src="./assets/photos/data-driven-doula.jpg" alt="Data-Driven Doula textbook cover" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;display:block">
@@ -463,207 +649,13 @@
     <li>Breakfast &amp; lunch on the in-person day</li>
     <li>Training certificate</li>
   </ul>
-</div></div>
-
-<div style="margin:14px 0;padding:12px 16px;background:var(--mhn-warm-50);border-radius:10px;border-left:3px solid var(--mhn-warm-700);text-align:center">
-  <p style="margin:0;font-size:14px;color:var(--mhn-ink);line-height:1.5"><strong style="color:#85571F">Scholarships available.</strong> See full details below.</p>
-</div>
-
-<a class="mhn-btn" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener" style="background:#85571F;color:#fff;border:1px solid #85571F;width:100%;box-sizing:border-box;justify-content:center;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 18px rgba(133,87,31,0.28);transition:all 0.15s">Apply now</a>
-<p style="margin:10px 0 0;font-size:12.5px;color:rgba(255,255,255,0.85);font-style:normal;text-align:center;font-family:var(--mhn-font-serif);line-height:1.5">Opens our application form in a new tab.<br>Pay the non-refundable <strong style="color:#FFD7A8">$50 application fee</strong> through the PayPal link on the last page of the application, before you submit. If you don't pay then, we'll email you a payment link within 24 hours. We do not review applications until the $50 fee is paid.</p>
-</aside>
-</section>
-<section class="body" style="padding:16px 48px 32px;max-width:1200px;margin:0 auto">
-<div class="acc-group">
-<div class="acc-section-block tn-acc" id="tn-requirements"><h3 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-requirements-btn" aria-expanded="false" aria-controls="tn-requirements-panel"><span class="tn-acc-t">Prerequisites.</span><span class="tn-acc-i" aria-hidden="true"></span></button></h3><div class="tn-panel" id="tn-requirements-panel">
-<p style="margin:0 0 12px;font-size:17px;color:var(--mhn-ink-soft);line-height:1.6"><strong>No previous birth-work experience required.</strong> If you feel called to walk alongside families through pregnancy, birth, and the early weeks of parenthood, you belong here. To enroll you must:</p>
-<ul style="margin:0;padding-left:22px;font-size:17px;line-height:1.7;color:var(--mhn-ink-soft)">
-<li>Be at least 18 years of age</li>
-<li>Complete all pre-work quizzes on Canvas before Night 1. Canvas opens Mon, Feb 1, 2027, and all pre-work quizzes are due Fri, Feb 12, 2027 at 11:59 PM CST</li>
-<li>Have reliable internet plus a computer or tablet with camera and microphone</li>
-<li>Commit to full attendance at all five live sessions (all sessions required)</li>
-</ul>
-</div></div>
-<div class="acc-section-block tn-acc" id="tn-learn"><h3 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-learn-btn" aria-expanded="false" aria-controls="tn-learn-panel"><span class="tn-acc-t">What you'll learn.</span><span class="tn-acc-i" aria-hidden="true"></span></button></h3><div class="tn-panel" id="tn-learn-panel"><div class="obj">
-<div class="oitem"><h4>Physiology of birth</h4><p>Stages and phases of labor, hormones, the 5 P's, ACOG active-labor thresholds.</p></div>
-<div class="oitem"><h4>Comfort measures</h4><p>Counter-pressure, hip squeezes, rebozo, birth ball work, acupressure, water therapy.</p></div>
-<div class="oitem"><h4>Client interviewing</h4><p>Active listening, social determinants of health screening, BRAIN framework.</p></div>
-<div class="oitem"><h4>Newborn care</h4><p>Diapering, paced bottle feeding, burping, rebath method, newborn massage.</p></div>
-<div class="oitem"><h4>Scope of practice</h4><p>Where the doula's role begins and ends. How to stay in your lane, gracefully.</p></div>
-<div class="oitem"><h4>Postpartum mental health</h4><p>Perinatal mood disorders, postpartum psychosis, trauma-informed escalation.</p></div>
-</div></div></div>
 </div>
 </div>
-
-<!-- SCHOLARSHIP REQUIREMENTS -->
-<style>
-  .sch-section{padding:36px 48px;background:linear-gradient(180deg,#FFF5E1 0%,#FAEFE0 100%);border-top:1px solid #E8D5BD;border-bottom:1px solid #E8D5BD}
-  .sch-wrap{max-width:1180px;margin:0 auto}
-  .sch-head{text-align:center;max-width:760px;margin:0 auto 28px}
-  .sch-head .eyebrow{display:inline-block;font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:#85571F;font-weight:800;background:#fff;padding:6px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(133,87,31,0.12);margin-bottom:14px}
-  .sch-head h2{font-family:var(--mhn-font-serif);font-size:31px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
-  .sch-head p{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:17px;margin:0;line-height:1.55;text-wrap:pretty}
-  .sch-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-  .sch-card{background:#fff;border:1.5px solid #E8D5BD;border-radius:18px;padding:28px 30px;box-shadow:0 4px 18px rgba(133,87,31,0.10);display:flex;flex-direction:column}
-  .sch-card.full{border-color:#85571F;border-width:2px;position:relative;overflow:hidden}
-  .sch-card.full::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,#85571F,#B5824A,#85571F)}
-  .sch-card .price-row{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-bottom:14px;border-bottom:1px solid var(--mhn-line);margin-bottom:16px}
-  .sch-card .sch-price{font-family:var(--mhn-font-serif);font-size:48px;color:var(--mhn-purple-700);font-weight:700;letter-spacing:-0.02em;line-height:1}
-  .sch-card .sch-price small{font-family:var(--mhn-font-sans);font-size:13px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--mhn-ink-mute);display:block;margin-top:8px}
-  .sch-card .sch-value{display:flex;flex-direction:column;align-items:flex-end;text-align:right;background:linear-gradient(135deg,#FFF5E1 0%,#FCE7CB 100%);border:2px solid #B5824A;padding:10px 18px;border-radius:14px;box-shadow:0 4px 14px rgba(133,87,31,0.18);min-width:120px}
-  .sch-card .sch-value .sv-amt{font-family:var(--mhn-font-serif);font-size:32px;font-weight:800;color:#85571F;line-height:1;letter-spacing:-0.01em}
-  .sch-card .sch-value .sv-lbl{font-family:var(--mhn-font-sans);font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#85571F;font-weight:800;margin-top:4px}
-  .sch-card h3{font-family:var(--mhn-font-serif);font-size:22px;color:var(--mhn-purple-700);margin:0 0 10px;font-weight:700;letter-spacing:-0.005em}
-  .sch-card .sch-commit{font-family:var(--mhn-font-serif);font-style:italic;font-size:16px;color:var(--mhn-purple-500);margin:0 0 14px;line-height:1.5}
-  .sch-card .sch-commit strong{color:var(--mhn-purple-700);font-style:normal;font-weight:800}
-  .sch-card .sch-req-label{font-size:12.5px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;margin:0 0 10px}
-  .sch-card ul{margin:0 0 14px;padding-left:22px;font-size:15.5px;line-height:1.65;color:var(--mhn-ink-soft)}
-  .sch-card ul li{margin-bottom:6px}
-  .sch-card ul li::marker{color:#85571F}
-  .sch-card ul li strong{color:var(--mhn-ink)}
-  .sch-card .sch-note{margin-top:auto;padding:12px 14px;background:var(--mhn-paper-alt);border-radius:10px;font-size:13.5px;font-style:italic;color:var(--mhn-ink-soft);line-height:1.5}
-  .sch-deadline-banner{margin-top:24px;background:var(--mhn-purple-700);color:#fff;border-radius:14px;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;box-shadow:0 8px 22px rgba(94,55,108,0.25)}
-  .sch-deadline-banner .dl-msg{font-size:17.5px;line-height:1.45;color:#F1EDF3;flex:1;min-width:280px}
-  .sch-deadline-banner .dl-msg strong{color:#fff;font-family:var(--mhn-font-serif);font-size:20px;display:block;margin-bottom:4px}
-  .sch-deadline-banner a.sch-apply{background:#FFD7A8;color:#5E376C;font-weight:800;padding:11px 22px;border-radius:999px;text-decoration:none;font-size:14.5px;letter-spacing:0.04em;display:inline-flex;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(0,0,0,0.18);white-space:nowrap;transition:transform 0.15s, box-shadow 0.15s}
-  .sch-deadline-banner a.sch-apply:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.28)}
-  @media(max-width:760px){
-    .sch-section{padding:28px 22px}
-    .sch-grid{grid-template-columns:1fr}
-    .sch-card{padding:22px}
-    .sch-head h2{font-size:25px}
-  }
-</style>
-<section class="how-apply" id="how-to-apply">
-<style>
-.how-apply{padding:22px 48px 8px}
-.how-apply-wrap{max-width:1180px;margin:0 auto;background:#fff;border:1.5px solid #E8D5BD;border-radius:16px;padding:22px 26px}
-.how-apply h2{font-family:var(--mhn-font-serif);font-size:28px;color:var(--mhn-purple-700);margin:0 0 12px;font-weight:700;font-style:normal}
-.how-apply ol{margin:0 0 12px;padding-left:22px;font-size:16.5px;line-height:1.55;color:var(--mhn-ink);font-style:normal}
-.how-apply li{margin:0 0 6px}
-.how-apply ul{margin:6px 0 0;padding-left:20px}
-.how-apply p{margin:0 0 8px;font-size:16.5px;line-height:1.5;color:var(--mhn-ink-soft);font-style:normal}
-.how-apply p:last-child{margin:0}
-@media(max-width:760px){.how-apply{padding:18px 20px 4px}.how-apply-wrap{padding:18px}}
-</style>
-<div class="how-apply-wrap"><div class="tn-acc" data-anchor="how-to-apply"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-apply-steps-btn" aria-expanded="false" aria-controls="tn-apply-steps-panel"><span class="tn-acc-t">How to apply</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel" id="tn-apply-steps-panel">
-<ol>
-<li>Complete the application.</li>
-<li>Scholarship applicants upload a personal statement of 1 to 2 pages, and a professional headshot.
-<ul>
-<li>Why do you want to serve as a doula?</li>
-<li>Why do you want this training?</li>
-<li>What community would you serve?</li>
-<li>What lived experience grounds you?</li>
-</ul>
-</li>
-<li>Sign the agreements.</li>
-<li>Pay the non-refundable $50 application fee through the PayPal link on the last page of the application, before you submit. If you don't pay then, we'll email you a payment link within 24 hours. We do not review applications until the $50 fee is paid.</li>
-<li>After your $50 fee is paid, our staff will email you a link to schedule your 15 to 20 minute interview.</li>
-</ol>
-<p>Decisions are emailed Mon, Jan 25, 2027. The partial scholarship tuition balance ($750) is paid after acceptance.</p>
-<p>Self-pay applicants skip steps 2 and 5.</p>
-</div></div>
-</div>
-</section>
-<section class="sch-section" id="scholarships">
-<div class="sch-wrap">
-  <div class="sch-head">
-    <span class="eyebrow">Scholarships &amp; Self-Pay Registration</span>
-    <h2>Applying for the cohort.</h2>
-    <p style="font-style:normal">The only way to join the Mary's Hands Network volunteer doula network is through our scholarship program.</p>
-    <p>On the application, you will select your registration type and the form will adjust accordingly. Scholarships are available in two tiers, or you can register as a self-pay participant.</p>
-  </div>
-
-  <!-- Application fee + Self-Pay callout -->
-  <div style="background:#fff;border:1.5px solid #E8D5BD;border-radius:14px;padding:20px 26px;max-width:980px;margin:0 auto 24px;box-shadow:0 4px 14px rgba(133,87,31,0.10)">
-    <div style="font-family:var(--mhn-font-serif);font-size:20px;color:var(--mhn-purple-700);font-weight:700;margin-bottom:6px">Pay the non-refundable <strong>$50 application fee</strong> through the PayPal link on the last page of the application, before you submit.</div>
-    <p style="margin:0;font-size:17px;color:var(--mhn-ink-soft);line-height:1.55">If you don't pay then, we'll email you a payment link within 24 hours. We do not review applications until the $50 fee is paid.</p>
-  </div>
-
-  <div class="sch-grid">
-    <!-- FULL SCHOLARSHIP -->
-    <div class="sch-card full">
-      <div class="price-row">
-        <div class="sch-price">$0<small>You pay</small></div>
-        <span class="sch-value"><span class="sv-amt">$2,000</span><span class="sv-lbl">Scholarship value</span></span>
-      </div>
-      <h3>Full Scholarship</h3>
-      <p class="sch-commit"><strong>2-year volunteer service commitment</strong> after graduation</p>
-
-<div class="tn-acc tn-acc--card" id="tn-card1"><h4 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-card1-btn" aria-expanded="false" aria-controls="tn-card1-panel"><span class="tn-acc-t">Requirements and service commitment</span><span class="tn-acc-i" aria-hidden="true"></span></button></h4><div class="tn-panel" id="tn-card1-panel">
-      <p class="sch-req-label">What's required to apply</p>
-      <ul>
-        <li><strong>Cohort application</strong> with scholarship section completed</li>
-        <li><strong>Personal statement</strong>, 1 to 2 pages: why you want to serve as a doula, what community you'd serve, and any lived experience that grounds you</li>
-        <li><strong>Professional headshot</strong> (uploaded with your application &mdash; used for your doula profile when you join the network)</li>
-        <li><strong>Virtual interview</strong> with the scholarship committee (15&ndash;20 minutes, scheduled after application)</li>
-        <li><strong>Signed Service Agreement</strong> confirming you understand the 2-year commitment to volunteer with MHN families after completing training</li>
-      </ul>
-
-      <p class="sch-req-label">What the 2-year commitment looks like</p>
-      <ul>
-        <li>This is your service learning time: gain hands-on experience and mentorship with your MHN teammate doula, so you never serve alone.</li>
-        <li>Serve a minimum of 2 families per year, supporting teams throughout the two-year commitment (most graduates support 3&ndash;6 total)</li>
-        <li>Have opportunities to complete birth requirements and continuing education toward ICEA certification</li>
-        <li>Communicate openly with your Volunteer Coordinator about your availability</li>
-      </ul>
-
-      <div class="sch-note">Materials (textbook, workbook, Field Guide, meals) are included regardless of tuition tier.</div>
-</div></div>
-    </div>
-
-    <!-- PARTIAL SCHOLARSHIP -->
-    <div class="sch-card">
-      <div class="price-row">
-        <div class="sch-price">$750<small>You pay</small></div>
-      </div>
-      <h3>Partial Scholarship</h3>
-      <p class="sch-commit"><strong>1-year volunteer service commitment</strong> after graduation</p>
-
-<div class="tn-acc tn-acc--card" id="tn-card2"><h4 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-card2-btn" aria-expanded="false" aria-controls="tn-card2-panel"><span class="tn-acc-t">Requirements and service commitment</span><span class="tn-acc-i" aria-hidden="true"></span></button></h4><div class="tn-panel" id="tn-card2-panel">
-      <p class="sch-req-label">What's required to apply</p>
-      <ul>
-        <li><strong>Cohort application</strong> with scholarship section completed</li>
-        <li><strong>Personal statement</strong>, 1 to 2 pages: why you want this training, what community you'd serve, and any lived experience that grounds you</li>
-        <li><strong>Professional headshot</strong> (uploaded with your application &mdash; used for your doula profile when you join the network)</li>
-        <li><strong>Virtual interview</strong> with the scholarship committee (15&ndash;20 minutes, scheduled after application)</li>
-        <li><strong>Signed Service Agreement</strong> confirming the 1-year commitment to volunteer with MHN families</li>
-      </ul>
-
-      <p class="sch-req-label">What the 1-year commitment looks like</p>
-      <ul>
-        <li>Serve a minimum of 2 and up to 6 client families throughout your service year, working alongside your MHN teammate doula</li>
-        <li>Have opportunities to maintain continuing education through the service year</li>
-      </ul>
-
-      <div class="sch-note">Tuition balance ($750) is paid after acceptance. Payment plans available; ask on your application.</div>
-</div></div>
-    </div>
-  </div>
-
-  <!-- Self-Pay Registration card -->
-  <div style="margin-top:22px;background:linear-gradient(135deg,#F4EAF7 0%,#EFE0F2 100%);border:1.5px solid var(--mhn-purple-200);border-radius:18px;padding:24px 28px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;max-width:980px;margin-left:auto;margin-right:auto">
-    <div>
-      <div style="font-size:12.5px;letter-spacing:0.2em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;margin-bottom:6px">Not applying for a scholarship?</div>
-      <h3 style="font-family:var(--mhn-font-serif);font-size:21px;color:var(--mhn-purple-700);margin:0 0 6px;font-weight:700;letter-spacing:-0.005em">Self-Pay Registration</h3>
-      <p style="margin:0;font-size:15px;color:var(--mhn-ink-soft);line-height:1.55">Self-pay tuition is <strong>$1,500</strong> (course value: $2,000). Materials, meals, and certificate included. No service commitment. You will receive a payment link by email within 24 hours of submitting the self-pay form.</p>
-    </div>
-    <a href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener" style="background:#5E376C;color:#fff;text-decoration:none;padding:14px 24px;border-radius:999px;font-weight:800;font-size:14.5px;letter-spacing:0.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 6px 18px rgba(94,55,108,0.28);transition:transform 0.15s, box-shadow 0.15s">Self-Pay form</a>
-  </div>
-
-  <!-- Deadline banner -->
-  <div class="sch-deadline-banner">
-    <div class="dl-msg">
-      <strong>Scholarship applications close Sunday, January 10, 2027 at 11:59 PM CST</strong>
-      Interviews Tue&ndash;Thu, Jan 12&ndash;14 and Jan 19&ndash;21 &middot; acceptance notice Mon, Jan 25 &middot; course registration closes Fri, Jan 29 at 5:00 PM CST
-    </div>
-    <a class="sch-apply" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener">Start your application</a>
-  </div>
-</div>
-</section>
-
-<section class="tn-acc tn-acc--top" id="tn-stories"><div class="tn-acc-in"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-stories-btn" aria-expanded="false" aria-controls="tn-stories-panel"><span class="tn-acc-t">Graduate stories and photos</span><span class="tn-acc-s">What graduates say and what training looks like</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel tn-panel--flush" id="tn-stories-panel">
+<div class="tn-tabpanel" role="tabpanel" id="panel-stories" aria-labelledby="tab-stories" tabindex="0" data-aliases="stories tn-stories">
+<h2 class="tn-panel-title tn-panel-title--dup">Graduate stories and photos</h2>
+<p class="tn-panel-title--dup">What graduates say and what training looks like</p>
+<span id="stories"></span>
+<div id="tn-stories">
 <!-- TOP PHOTO STRIP &mdash; two horizontal classroom + graduation shots that fit the wide frames -->
 <section class="top-photos" style="padding:8px 48px 24px;max-width:1180px;margin:0 auto">
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
@@ -737,49 +729,21 @@
 <figure class="mhn-frame"><img src="./assets/photos/training-postpartum-lecture.jpg" alt="A postpartum support lecture in progress"><figcaption>Postpartum lecture</figcaption></figure>
 </div>
 </section>
-</div></div></section>
-<style>@media (max-width:760px){.testimonial-grid{grid-template-columns:repeat(2,1fr) !important}}@media(max-width:480px){.testimonial-grid{grid-template-columns:1fr !important}}</style>
-<!-- ATTENDANCE + REFUND POLICY (full, expanded) -->
-<section class="tn-acc tn-acc--top" id="tn-policies"><div class="tn-acc-in"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-policies-btn" aria-expanded="false" aria-controls="tn-policies-panel"><span class="tn-acc-t">Attendance &amp; Refund Policy</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel" id="tn-policies-panel">
+</div>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-policies" aria-labelledby="tab-policies" tabindex="0" data-aliases="policies tn-policies"><span id="policies"></span>
+<h2 class="tn-panel-title">Attendance &amp; Refund Policy</h2>
+<div id="tn-policies">
 <div style="font-size:15px;line-height:1.65;color:var(--mhn-ink-soft)">
 <p style="margin:0 0 10px"><strong style="color:var(--mhn-purple-700)">Grading is Pass/Fail.</strong> Complete all pre-work, attend all five live sessions (all sessions required), and demonstrate required skills on instructor sign-off. Skills check-off takes place on the in-person day. If you don&rsquo;t pass, you&rsquo;ll retake the full course.</p>
 <p style="margin:0"><strong style="color:var(--mhn-purple-700)">Refunds.</strong> Missing any session without excused absence requires a full course retake. Refunds are at administrator discretion for documented medical, family, or professional emergencies.</p>
 </div>
-</div></div></section>
+</div>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-after-training" aria-labelledby="tab-after-training" tabindex="0" data-aliases="after-training tn-after tn-cert tn-louisiana certification-pathway practicing-in-louisiana">
+<div id="tn-after">
+<h2 class="tn-panel-title tn-panel-title--dup">After training: your next steps</h2>
 
-<!-- =============================================================
-     AFTER TRAINING: YOUR NEXT STEPS
-     Big divider so it visually separates from the application info.
-     ============================================================= -->
-<style>
-  .after-divider{padding:40px 48px 0;max-width:1180px;margin:0 auto}
-  .after-divider .div-line{height:1px;background:linear-gradient(90deg, transparent 0%, var(--mhn-purple-200) 20%, var(--mhn-purple-200) 80%, transparent 100%);margin:0 0 32px}
-  .after-section{padding:0 48px 36px;max-width:1180px;margin:0 auto}
-  .after-section .after-head{text-align:center;max-width:720px;margin:0 auto 28px}
-  .after-section .after-eyebrow{display:inline-block;font-family:var(--mhn-font-sans);font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;background:var(--mhn-purple-50);padding:6px 16px;border-radius:999px;margin-bottom:14px}
-  .after-section h2{font-family:var(--mhn-font-serif);font-size:32px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
-  .after-section .after-lede{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:18px;line-height:1.55;margin:0;text-wrap:pretty}
-  .after-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:8px}
-  .after-card{background:#fff;border:1.5px solid var(--mhn-purple-200);border-radius:16px;padding:26px 28px;box-shadow:0 4px 16px rgba(94,55,108,0.08)}
-  .after-card .step-num{display:inline-block;font-family:var(--mhn-font-serif);font-size:14px;font-weight:800;letter-spacing:0.16em;color:var(--mhn-purple-500);background:var(--mhn-purple-50);padding:4px 12px;border-radius:999px;margin-bottom:12px}
-  .after-card h3{font-family:var(--mhn-font-serif);font-size:22px;color:var(--mhn-purple-700);margin:0 0 8px;font-weight:700;letter-spacing:-0.005em;line-height:1.2}
-  .after-card p{font-size:16.5px;line-height:1.65;color:var(--mhn-ink-soft);margin:0}
-  .after-card ul{margin:8px 0 0;padding-left:22px;font-size:16px;line-height:1.65;color:var(--mhn-ink-soft)}
-  .after-card ul li{margin-bottom:5px}
-  .after-link-row{margin-top:24px;background:linear-gradient(135deg,var(--mhn-purple-700),var(--mhn-purple-900));color:#fff;border-radius:16px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;box-shadow:0 8px 22px rgba(94,55,108,0.25)}
-  .after-link-row .alr-text{flex:1;min-width:280px}
-  .after-link-row .alr-eyebrow{font-size:13px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-200);font-weight:800;margin-bottom:4px}
-  .after-link-row h3{font-family:var(--mhn-font-serif);font-size:22px;color:#fff;margin:0 0 6px;font-weight:700;letter-spacing:-0.005em}
-  .after-link-row p{font-size:16px;color:#F1EDF3;margin:0;line-height:1.5}
-  .after-link-row a.alr-btn{background:#FFD7A8;color:#5E376C;font-weight:800;padding:13px 26px;border-radius:999px;text-decoration:none;font-size:15px;letter-spacing:0.05em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,0.18);transition:transform 0.15s, box-shadow 0.15s}
-  .after-link-row a.alr-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.28)}
-  @media(max-width:760px){
-    .after-divider, .after-section{padding-left:22px;padding-right:22px}
-    .after-grid{grid-template-columns:1fr}
-    .after-section h2{font-size:26px}
-  }
-</style>
-<section class="tn-acc tn-acc--top" id="tn-after"><div class="tn-acc-in"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-after-btn" aria-expanded="false" aria-controls="tn-after-panel"><span class="tn-acc-t">After training: your next steps</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel tn-panel--flush" id="tn-after-panel">
 <section class="after-section" id="after-training">
   <div class="after-head">
     <span class="after-eyebrow">After Training: Your Next Steps</span>
@@ -828,24 +792,10 @@
     <a class="alr-btn" href="for-mom.html">Visit For Families</a>
   </div>
 </section>
-</div></div></section>
+</div>
+<div id="tn-cert">
+<h2 class="tn-panel-title tn-panel-title--dup">Route to ICEA certification</h2>
 
-<!-- ICEA CERTIFICATION PATHWAY (moved beneath After Training per Madeline May 18 2026) -->
-<style>
-  .pathway-big{padding:32px 48px 16px;max-width:1180px;margin:0 auto}
-  .pathway-big .p-head{text-align:center;max-width:760px;margin:0 auto 28px}
-  .pathway-big .p-eyebrow{display:inline-block;font-family:var(--mhn-font-sans);font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;background:var(--mhn-purple-50);padding:6px 16px;border-radius:999px;margin-bottom:14px}
-  .pathway-big h2{font-family:var(--mhn-font-serif);font-size:32px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
-  .pathway-big .sub{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:18px;line-height:1.55;margin:0;text-wrap:pretty}
-  .pathway-big .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
-  .pathway-big .step{background:#fff;border:1.5px solid var(--mhn-purple-200);border-radius:16px;padding:24px 22px;box-shadow:0 4px 14px rgba(94,55,108,0.08);display:flex;flex-direction:column}
-  .pathway-big .step .n{font-family:var(--mhn-font-serif);font-size:38px;font-weight:800;color:var(--mhn-purple-500);line-height:1;letter-spacing:-0.02em;margin-bottom:10px}
-  .pathway-big .step h4{font-family:var(--mhn-font-serif);font-size:20px;color:var(--mhn-purple-700);margin:0 0 8px;font-weight:700;line-height:1.2}
-  .pathway-big .step p{font-size:16px;line-height:1.6;color:var(--mhn-ink-soft);margin:0}
-  @media(max-width:900px){.pathway-big .steps{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:560px){.pathway-big{padding:24px 22px}.pathway-big .steps{grid-template-columns:1fr}.pathway-big h2{font-size:26px}}
-</style>
-<section class="tn-acc tn-acc--top" id="tn-cert"><div class="tn-acc-in"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-cert-btn" aria-expanded="false" aria-controls="tn-cert-panel"><span class="tn-acc-t">Route to ICEA certification</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel tn-panel--flush" id="tn-cert-panel">
 <section class="pathway-big" id="certification-pathway">
   <div class="p-head">
     <span class="p-eyebrow">Route to ICEA Certification</span>
@@ -859,25 +809,10 @@
     <div class="step"><div class="n">04</div><h4>Pass the exam</h4><p>Sit for the proctored ICEA exam (separate fee, paid to ICEA).</p></div>
   </div>
 </section>
-</div></div></section>
+</div>
+<div id="tn-louisiana">
+<h2 class="tn-panel-title tn-panel-title--dup">For graduates: practicing in Louisiana</h2>
 
-<!-- FOR GRADUATES: PRACTICING IN LOUISIANA (always-open section) -->
-<style>
-  #practicing-in-louisiana{padding:32px 48px 16px;max-width:1180px;margin:0 auto}
-  #practicing-in-louisiana .pil-wrap{background:linear-gradient(135deg,#EEF6F1 0%,#E2F0E7 100%);border:1px solid #B7D9C3;border-radius:16px;padding:24px 28px;box-shadow:0 4px 14px rgba(40,120,70,0.08)}
-  #practicing-in-louisiana .pil-eyebrow{font-family:var(--mhn-font-sans);font-size:14px;letter-spacing:0.20em;text-transform:uppercase;color:#1F5C3A;font-weight:800;margin-bottom:6px}
-  #practicing-in-louisiana .pil-title{font-family:var(--mhn-font-serif);font-size:25px;color:var(--mhn-purple-700);margin:0 0 6px;font-weight:700;letter-spacing:-0.01em;line-height:1.15}
-  #practicing-in-louisiana .pil-intro{margin:0 0 16px;font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:17px;line-height:1.6}
-  #practicing-in-louisiana .biz-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-  #practicing-in-louisiana .biz-card{background:#fff;border:1px solid rgba(40,120,70,0.16);border-radius:14px;padding:24px 26px;box-shadow:0 4px 14px rgba(40,120,70,0.10)}
-  #practicing-in-louisiana .biz-card h3{font-family:var(--mhn-font-serif);font-size:21px;color:var(--mhn-purple-700);margin:0 0 10px;font-weight:700;letter-spacing:-0.005em}
-  #practicing-in-louisiana .biz-card p{font-size:16.5px;line-height:1.6;color:var(--mhn-ink-soft);margin:0 0 12px}
-  #practicing-in-louisiana .biz-card ul{margin:0 0 8px;padding-left:20px;font-size:16px;line-height:1.65;color:var(--mhn-ink-soft)}
-  #practicing-in-louisiana .biz-card ul li{margin-bottom:6px}
-  #practicing-in-louisiana .biz-card .src{font-size:14.5px;font-style:italic;color:var(--mhn-ink-mute);margin-top:12px}
-  @media(max-width:760px){#practicing-in-louisiana{padding:24px 22px}#practicing-in-louisiana .biz-grid{grid-template-columns:1fr}}
-</style>
-<section class="tn-acc tn-acc--top" id="tn-louisiana"><div class="tn-acc-in"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-louisiana-btn" aria-expanded="false" aria-controls="tn-louisiana-panel"><span class="tn-acc-t">For graduates: practicing in Louisiana</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel tn-panel--flush" id="tn-louisiana-panel">
 <section id="practicing-in-louisiana">
 <div class="pil-wrap">
 <div class="pil-eyebrow">For Graduates: Practicing in Louisiana</div>
@@ -909,7 +844,130 @@
 </div>
 </div>
 </section>
-</div></div></section>
+</div>
+</div>
+</div>
+
+<!-- SCHOLARSHIP REQUIREMENTS -->
+<style>
+  .sch-section{padding:36px 48px;background:linear-gradient(180deg,#FFF5E1 0%,#FAEFE0 100%);border-top:1px solid #E8D5BD;border-bottom:1px solid #E8D5BD}
+  .sch-wrap{max-width:1180px;margin:0 auto}
+  .sch-head{text-align:center;max-width:760px;margin:0 auto 28px}
+  .sch-head .eyebrow{display:inline-block;font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:#85571F;font-weight:800;background:#fff;padding:6px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(133,87,31,0.12);margin-bottom:14px}
+  .sch-head h2{font-family:var(--mhn-font-serif);font-size:31px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
+  .sch-head p{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:17px;margin:0;line-height:1.55;text-wrap:pretty}
+  .sch-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .sch-card{background:#fff;border:1.5px solid #E8D5BD;border-radius:18px;padding:28px 30px;box-shadow:0 4px 18px rgba(133,87,31,0.10);display:flex;flex-direction:column}
+  .sch-card.full{border-color:#85571F;border-width:2px;position:relative;overflow:hidden}
+  .sch-card.full::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,#85571F,#B5824A,#85571F)}
+  .sch-card .price-row{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-bottom:14px;border-bottom:1px solid var(--mhn-line);margin-bottom:16px}
+  .sch-card .sch-price{font-family:var(--mhn-font-serif);font-size:48px;color:var(--mhn-purple-700);font-weight:700;letter-spacing:-0.02em;line-height:1}
+  .sch-card .sch-price small{font-family:var(--mhn-font-sans);font-size:13px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--mhn-ink-mute);display:block;margin-top:8px}
+  .sch-card .sch-value{display:flex;flex-direction:column;align-items:flex-end;text-align:right;background:linear-gradient(135deg,#FFF5E1 0%,#FCE7CB 100%);border:2px solid #B5824A;padding:10px 18px;border-radius:14px;box-shadow:0 4px 14px rgba(133,87,31,0.18);min-width:120px}
+  .sch-card .sch-value .sv-amt{font-family:var(--mhn-font-serif);font-size:32px;font-weight:800;color:#85571F;line-height:1;letter-spacing:-0.01em}
+  .sch-card .sch-value .sv-lbl{font-family:var(--mhn-font-sans);font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#85571F;font-weight:800;margin-top:4px}
+  .sch-card h3{font-family:var(--mhn-font-serif);font-size:22px;color:var(--mhn-purple-700);margin:0 0 10px;font-weight:700;letter-spacing:-0.005em}
+  .sch-card .sch-commit{font-family:var(--mhn-font-serif);font-style:italic;font-size:16px;color:var(--mhn-purple-500);margin:0 0 14px;line-height:1.5}
+  .sch-card .sch-commit strong{color:var(--mhn-purple-700);font-style:normal;font-weight:800}
+  .sch-card .sch-req-label{font-size:12.5px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;margin:0 0 10px}
+  .sch-card ul{margin:0 0 14px;padding-left:22px;font-size:15.5px;line-height:1.65;color:var(--mhn-ink-soft)}
+  .sch-card ul li{margin-bottom:6px}
+  .sch-card ul li::marker{color:#85571F}
+  .sch-card ul li strong{color:var(--mhn-ink)}
+  .sch-card .sch-note{margin-top:auto;padding:12px 14px;background:var(--mhn-paper-alt);border-radius:10px;font-size:13.5px;font-style:italic;color:var(--mhn-ink-soft);line-height:1.5}
+  .sch-deadline-banner{margin-top:24px;background:var(--mhn-purple-700);color:#fff;border-radius:14px;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;box-shadow:0 8px 22px rgba(94,55,108,0.25)}
+  .sch-deadline-banner .dl-msg{font-size:17.5px;line-height:1.45;color:#F1EDF3;flex:1;min-width:280px}
+  .sch-deadline-banner .dl-msg strong{color:#fff;font-family:var(--mhn-font-serif);font-size:20px;display:block;margin-bottom:4px}
+  .sch-deadline-banner a.sch-apply{background:#FFD7A8;color:#5E376C;font-weight:800;padding:11px 22px;border-radius:999px;text-decoration:none;font-size:14.5px;letter-spacing:0.04em;display:inline-flex;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(0,0,0,0.18);white-space:nowrap;transition:transform 0.15s, box-shadow 0.15s}
+  .sch-deadline-banner a.sch-apply:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.28)}
+  @media(max-width:760px){
+    .sch-section{padding:28px 22px}
+    .sch-grid{grid-template-columns:1fr}
+    .sch-card{padding:22px}
+    .sch-head h2{font-size:25px}
+  }
+</style>
+
+
+
+
+
+<style>@media (max-width:760px){.testimonial-grid{grid-template-columns:repeat(2,1fr) !important}}@media(max-width:480px){.testimonial-grid{grid-template-columns:1fr !important}}</style>
+<!-- ATTENDANCE + REFUND POLICY (full, expanded) -->
+
+
+
+<!-- =============================================================
+     AFTER TRAINING: YOUR NEXT STEPS
+     Big divider so it visually separates from the application info.
+     ============================================================= -->
+<style>
+  .after-divider{padding:40px 48px 0;max-width:1180px;margin:0 auto}
+  .after-divider .div-line{height:1px;background:linear-gradient(90deg, transparent 0%, var(--mhn-purple-200) 20%, var(--mhn-purple-200) 80%, transparent 100%);margin:0 0 32px}
+  .after-section{padding:0 48px 36px;max-width:1180px;margin:0 auto}
+  .after-section .after-head{text-align:center;max-width:720px;margin:0 auto 28px}
+  .after-section .after-eyebrow{display:inline-block;font-family:var(--mhn-font-sans);font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;background:var(--mhn-purple-50);padding:6px 16px;border-radius:999px;margin-bottom:14px}
+  .after-section h2{font-family:var(--mhn-font-serif);font-size:32px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
+  .after-section .after-lede{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:18px;line-height:1.55;margin:0;text-wrap:pretty}
+  .after-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:8px}
+  .after-card{background:#fff;border:1.5px solid var(--mhn-purple-200);border-radius:16px;padding:26px 28px;box-shadow:0 4px 16px rgba(94,55,108,0.08)}
+  .after-card .step-num{display:inline-block;font-family:var(--mhn-font-serif);font-size:14px;font-weight:800;letter-spacing:0.16em;color:var(--mhn-purple-500);background:var(--mhn-purple-50);padding:4px 12px;border-radius:999px;margin-bottom:12px}
+  .after-card h3{font-family:var(--mhn-font-serif);font-size:22px;color:var(--mhn-purple-700);margin:0 0 8px;font-weight:700;letter-spacing:-0.005em;line-height:1.2}
+  .after-card p{font-size:16.5px;line-height:1.65;color:var(--mhn-ink-soft);margin:0}
+  .after-card ul{margin:8px 0 0;padding-left:22px;font-size:16px;line-height:1.65;color:var(--mhn-ink-soft)}
+  .after-card ul li{margin-bottom:5px}
+  .after-link-row{margin-top:24px;background:linear-gradient(135deg,var(--mhn-purple-700),var(--mhn-purple-900));color:#fff;border-radius:16px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;box-shadow:0 8px 22px rgba(94,55,108,0.25)}
+  .after-link-row .alr-text{flex:1;min-width:280px}
+  .after-link-row .alr-eyebrow{font-size:13px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-200);font-weight:800;margin-bottom:4px}
+  .after-link-row h3{font-family:var(--mhn-font-serif);font-size:22px;color:#fff;margin:0 0 6px;font-weight:700;letter-spacing:-0.005em}
+  .after-link-row p{font-size:16px;color:#F1EDF3;margin:0;line-height:1.5}
+  .after-link-row a.alr-btn{background:#FFD7A8;color:#5E376C;font-weight:800;padding:13px 26px;border-radius:999px;text-decoration:none;font-size:15px;letter-spacing:0.05em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,0.18);transition:transform 0.15s, box-shadow 0.15s}
+  .after-link-row a.alr-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.28)}
+  @media(max-width:760px){
+    .after-divider, .after-section{padding-left:22px;padding-right:22px}
+    .after-grid{grid-template-columns:1fr}
+    .after-section h2{font-size:26px}
+  }
+</style>
+
+
+
+<!-- ICEA CERTIFICATION PATHWAY (moved beneath After Training per Madeline May 18 2026) -->
+<style>
+  .pathway-big{padding:32px 48px 16px;max-width:1180px;margin:0 auto}
+  .pathway-big .p-head{text-align:center;max-width:760px;margin:0 auto 28px}
+  .pathway-big .p-eyebrow{display:inline-block;font-family:var(--mhn-font-sans);font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;background:var(--mhn-purple-50);padding:6px 16px;border-radius:999px;margin-bottom:14px}
+  .pathway-big h2{font-family:var(--mhn-font-serif);font-size:32px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
+  .pathway-big .sub{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:18px;line-height:1.55;margin:0;text-wrap:pretty}
+  .pathway-big .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+  .pathway-big .step{background:#fff;border:1.5px solid var(--mhn-purple-200);border-radius:16px;padding:24px 22px;box-shadow:0 4px 14px rgba(94,55,108,0.08);display:flex;flex-direction:column}
+  .pathway-big .step .n{font-family:var(--mhn-font-serif);font-size:38px;font-weight:800;color:var(--mhn-purple-500);line-height:1;letter-spacing:-0.02em;margin-bottom:10px}
+  .pathway-big .step h4{font-family:var(--mhn-font-serif);font-size:20px;color:var(--mhn-purple-700);margin:0 0 8px;font-weight:700;line-height:1.2}
+  .pathway-big .step p{font-size:16px;line-height:1.6;color:var(--mhn-ink-soft);margin:0}
+  @media(max-width:900px){.pathway-big .steps{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.pathway-big{padding:24px 22px}.pathway-big .steps{grid-template-columns:1fr}.pathway-big h2{font-size:26px}}
+</style>
+
+
+
+<!-- FOR GRADUATES: PRACTICING IN LOUISIANA (always-open section) -->
+<style>
+  #practicing-in-louisiana{padding:32px 48px 16px;max-width:1180px;margin:0 auto}
+  #practicing-in-louisiana .pil-wrap{background:linear-gradient(135deg,#EEF6F1 0%,#E2F0E7 100%);border:1px solid #B7D9C3;border-radius:16px;padding:24px 28px;box-shadow:0 4px 14px rgba(40,120,70,0.08)}
+  #practicing-in-louisiana .pil-eyebrow{font-family:var(--mhn-font-sans);font-size:14px;letter-spacing:0.20em;text-transform:uppercase;color:#1F5C3A;font-weight:800;margin-bottom:6px}
+  #practicing-in-louisiana .pil-title{font-family:var(--mhn-font-serif);font-size:25px;color:var(--mhn-purple-700);margin:0 0 6px;font-weight:700;letter-spacing:-0.01em;line-height:1.15}
+  #practicing-in-louisiana .pil-intro{margin:0 0 16px;font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:17px;line-height:1.6}
+  #practicing-in-louisiana .biz-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  #practicing-in-louisiana .biz-card{background:#fff;border:1px solid rgba(40,120,70,0.16);border-radius:14px;padding:24px 26px;box-shadow:0 4px 14px rgba(40,120,70,0.10)}
+  #practicing-in-louisiana .biz-card h3{font-family:var(--mhn-font-serif);font-size:21px;color:var(--mhn-purple-700);margin:0 0 10px;font-weight:700;letter-spacing:-0.005em}
+  #practicing-in-louisiana .biz-card p{font-size:16.5px;line-height:1.6;color:var(--mhn-ink-soft);margin:0 0 12px}
+  #practicing-in-louisiana .biz-card ul{margin:0 0 8px;padding-left:20px;font-size:16px;line-height:1.65;color:var(--mhn-ink-soft)}
+  #practicing-in-louisiana .biz-card ul li{margin-bottom:6px}
+  #practicing-in-louisiana .biz-card .src{font-size:14.5px;font-style:italic;color:var(--mhn-ink-mute);margin-top:12px}
+  @media(max-width:760px){#practicing-in-louisiana{padding:24px 22px}#practicing-in-louisiana .biz-grid{grid-template-columns:1fr}}
+</style>
+
+
 </div>
 </section>
 <!-- QUALIFY -->

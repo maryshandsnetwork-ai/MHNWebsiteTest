@@ -1,124 +1,84 @@
-/* Training and class-details pages: jump bar plus collapsible sections.
+/* Training class-details pages: tabbed sections under the hero and price summary.
    Brand: Libre Baskerville + Source Sans 3, MHN purples, no italics, 6px button radius. */
 body.tn-page{--tn-frame:max(var(--mhn-gutter,56px),calc((100% - 1120px)/2 + var(--mhn-gutter,56px)));--tn-hdr:74px;--tn-p900:#3F2449;--tn-p700:#5E376C;--tn-p500:#845995;--tn-p200:#D4BADD;--tn-p100:#E9D8F2;--tn-p50:#F8F5FA;--tn-ink:#1F1B24;--tn-soft:#4A4351;--tn-line:#E8E2EC;
-  --tn-serif:"Libre Baskerville",Georgia,"Times New Roman",serif;--tn-sans:"Source Sans 3","Source Sans Pro",Arial,Helvetica,sans-serif}
+  --tn-serif:"Libre Baskerville",Georgia,"Times New Roman",serif;--tn-sans:"Source Sans 3","Source Sans Pro",Arial,Helvetica,sans-serif;--tn-tabh:54px}
 body.tn-page,body.tn-page *{font-style:normal !important}
-html.tn-js{scroll-padding-top:150px}
+html.tn-js{scroll-padding-top:calc(var(--tn-hdr,74px) + var(--tn-tabh,54px) + 8px)}
 @media (prefers-reduced-motion:no-preference){html.tn-js{scroll-behavior:smooth}}
 
-/* Jump bar */
-.tn-jump{position:sticky;top:var(--tn-hdr);z-index:39;background:#fff;border-bottom:1px solid var(--tn-line);box-shadow:0 2px 8px rgba(42,23,51,.06);font-family:var(--tn-sans)}
-.tn-jump-in{max-width:1228px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;gap:14px}
-.tn-jump-list{position:relative;list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;flex:1 1 auto;min-width:0}
-.tn-jump-list a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1.5px solid var(--tn-p200);border-radius:6px;background:#fff;color:var(--tn-p700);font:700 15px/1 var(--tn-sans);text-decoration:none;white-space:nowrap}
-.tn-jump-list a:hover{background:var(--tn-p100)}
-.tn-jump-list a[aria-current="true"]{background:var(--tn-p700);border-color:var(--tn-p700);color:#fff}
-.tn-jump a:focus-visible,.tn-jump button:focus-visible,.tn-acc-btn:focus-visible{outline:3px solid var(--tn-p700);outline-offset:2px}
-.tn-jump-act{display:flex;align-items:center;gap:10px;flex:none}
-.tn-all{min-height:40px;padding:0 12px;border:0;background:transparent;color:var(--tn-p700);font:700 15px/1 var(--tn-sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.tn-apply{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 20px;border-radius:6px;background:var(--tn-p700);color:#fff;font:700 16px/1 var(--tn-sans);text-decoration:none;white-space:nowrap;border:2px solid var(--tn-p700)}
-.tn-apply:hover{background:#4C2C5A;border-color:#4C2C5A}
+/* Compact price summary under the hero (no 2-column schedule beside it) */
+html body.tn-page .page > section.program{display:block !important;padding-top:8px !important;padding-bottom:16px !important;background:#fff !important}
+body.tn-page .price-card{position:static !important;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px 28px;align-items:center;padding:18px 24px !important;border-radius:16px;box-sizing:border-box}
+body.tn-page .price-card .tn-price-lead{display:flex;flex-direction:column;gap:2px}
+body.tn-page .price-card .p{margin:0 !important;font-size:32px !important}
+body.tn-page .price-card .pl{margin:0 !important}
+body.tn-page .tn-tiers{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 28px;border:0;font-size:15px;line-height:1.35;align-items:end}
+body.tn-page .tn-tiers li{display:flex;flex-direction:column;gap:2px;padding:0;border:0;color:#F1EDF3}
+body.tn-page .tn-tiers strong{color:#fff;font-size:22px;white-space:nowrap}
+body.tn-page .tn-price-cta{display:flex;align-items:center;min-width:200px}
+body.tn-page .tn-price-cta a.mhn-btn{width:100%;box-sizing:border-box;white-space:nowrap}
+body.tn-page .tn-price-note{grid-column:1 / -1;display:grid;grid-template-columns:auto 1fr;gap:16px 24px;align-items:center}
+body.tn-page .tn-price-note > div{margin:0 !important;padding:8px 12px !important;text-align:left !important}
+body.tn-page .tn-price-note > p{margin:0 !important;text-align:left !important}
+body.tn-page .tn-more{color:var(--tn-p700);font-weight:700;text-decoration:underline;text-underline-offset:3px;background:none;padding:0;box-shadow:none}
 
-/* Accordion */
-.tn-acc{border:1px solid var(--tn-line);border-radius:14px;background:#fff;overflow:hidden;margin:0 0 14px}
-.tn-acc--top{margin:14px var(--tn-frame);box-sizing:border-box;border:0;border-radius:0;overflow:visible;padding:0;background:none}
-.tn-acc--top > .tn-acc-in{border:1px solid var(--tn-line);border-radius:14px;overflow:hidden;background:#fff}
-.tn-acc-h{max-width:none !important;width:100%;margin:0 !important;padding:0 !important;background:none !important;border:0 !important;font:inherit;letter-spacing:0 !important;text-transform:none !important}
-.tn-acc-btn{display:flex;align-items:center;gap:14px;width:100%;min-height:56px;padding:12px 20px;margin:0;border:0;background:var(--tn-p50);color:var(--tn-p700);text-align:left;cursor:pointer;font-family:var(--tn-serif);font-weight:700;font-size:20px;line-height:1.25;letter-spacing:-.005em;-webkit-appearance:none;appearance:none}
-.tn-acc-btn:hover{background:var(--tn-p100)}
-.tn-acc-t{flex:0 1 auto}
-.tn-acc-s{flex:1 1 auto;min-width:0;font-family:var(--tn-sans);font-weight:400;font-size:16px;color:var(--tn-soft);letter-spacing:0}
-.tn-acc-i{flex:none;margin-left:auto;position:relative;width:28px;height:28px;border-radius:50%;border:2px solid var(--tn-p700);background:#fff}
-.tn-acc-i::before,.tn-acc-i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--tn-p700);transform:translate(-50%,-50%)}
-.tn-acc-i::after{transform:translate(-50%,-50%) rotate(90deg)}
-.tn-acc.is-open > .tn-acc-h .tn-acc-i::after,.tn-acc.is-open .tn-acc-h .tn-acc-i::after{display:none}
-.tn-acc.is-open > .tn-acc-h .tn-acc-btn,.tn-acc.is-open .tn-acc-h .tn-acc-btn{border-bottom:1px solid var(--tn-line)}
-.tn-panel{padding:18px 22px;font-family:var(--tn-sans)}
-html.tn-js .tn-acc:not(.is-open) .tn-panel{display:none}
-html.tn-js .tn-acc:not(.is-open) .tn-acc-h .tn-acc-btn{border-bottom:0}
-.tn-acc-in{display:block}
+/* Tabs */
+.tn-tabs{font-family:var(--tn-sans);margin:0;padding:0 0 8px}
+.tn-tablist{display:flex;flex-wrap:nowrap;gap:0;align-items:stretch;margin:0;padding:0 var(--tn-frame);border-bottom:2px solid var(--tn-p200);background:#fff;position:sticky;top:var(--tn-hdr);z-index:39;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.tn-tab{appearance:none;-webkit-appearance:none;flex:none;margin:0 0 -2px;padding:14px 16px;min-height:48px;border:0;border-bottom:3px solid transparent;border-radius:0;background:transparent;color:var(--tn-p700);font:700 15px/1.2 var(--tn-sans);letter-spacing:0;text-transform:none;cursor:pointer;white-space:nowrap;box-shadow:none}
+.tn-tab:hover{background:var(--tn-p50)}
+.tn-tab[aria-selected="true"]{color:var(--tn-p900);border-bottom-color:var(--tn-p700);background:transparent}
+.tn-tab:focus-visible,.tn-more:focus-visible{outline:3px solid var(--tn-p700);outline-offset:2px}
+.tn-tabpanel{position:relative;padding:22px var(--tn-frame) 12px;max-width:none;box-sizing:border-box}
+.tn-tabpanel:focus{outline:none}
+.tn-tabpanel:focus-visible{outline:3px solid var(--tn-p700);outline-offset:4px}
+html.tn-js .tn-tabpanel[hidden]{display:none !important}
+html:not(.tn-js) .tn-tablist{display:none}
+html:not(.tn-js) .tn-tabpanel{padding-bottom:28px;border-bottom:1px solid var(--tn-line)}
+html.tn-js .tn-panel-title--dup{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.tn-panel-title{font-family:var(--tn-serif);font-size:28px;color:var(--tn-p700);margin:0 0 16px;font-weight:700;letter-spacing:-.01em;max-width:none !important}
 
-/* Panels that hold whole older sections: drop their own padding, width caps, and tints */
-.tn-panel--flush{padding:0}
-.tn-panel--flush > section,.tn-panel--flush > .after-section,.tn-panel--flush > .pathway-big,.tn-panel--flush > #practicing-in-louisiana{padding:18px 22px !important;margin:0 !important;max-width:none !important;background:none !important;border:0 !important}
-.tn-panel--flush .after-head,.tn-panel--flush .p-head{margin-bottom:18px}
-.tn-panel--flush .after-eyebrow,.tn-panel--flush .p-eyebrow,.tn-panel--flush .pil-eyebrow{display:none}
-.tn-panel--flush .after-head h2,.tn-panel--flush .p-head h2,.tn-panel--flush .pil-title{font-size:24px !important}
-.tn-panel--flush .after-head,.tn-panel--flush .p-head{text-align:left}
-.tn-panel--flush #practicing-in-louisiana .pil-wrap,.tn-panel--flush .pil-wrap{padding:0;background:none;border:0;box-shadow:none}
-.tn-panel--flush .cohort-testimonials{padding:18px 22px !important}
-.tn-panel--flush .photo-gallery{padding:18px 22px !important}
-.tn-panel--flush .top-photos{padding:18px 22px 0 !important;max-width:none !important}
+/* Panels hold older sections: drop their outer page padding so the tab frame is the margin */
+.tn-tabpanel > section,.tn-tabpanel > .sched,.tn-tabpanel .after-section,.tn-tabpanel .pathway-big,.tn-tabpanel #practicing-in-louisiana,.tn-tabpanel .how-apply,.tn-tabpanel .sch-section,.tn-tabpanel .cohort-testimonials,.tn-tabpanel .photo-gallery,.tn-tabpanel .top-photos{padding-left:0 !important;padding-right:0 !important;margin-left:0 !important;margin-right:0 !important;max-width:none !important}
+.tn-tabpanel > section,.tn-tabpanel .after-section,.tn-tabpanel .pathway-big,.tn-tabpanel #practicing-in-louisiana,.tn-tabpanel .how-apply,.tn-tabpanel .sch-section{padding-top:8px !important;padding-bottom:16px !important}
+.tn-tabpanel .how-apply-wrap{max-width:none !important;margin:0 !important}
+.tn-tabpanel .sch-wrap{max-width:none !important}
+.tn-tabpanel .sched--big{padding:8px 0 16px !important;background:transparent}
+.tn-tabpanel .acc-section-block{margin:0 0 22px}
+.tn-tabpanel .acc-section-title{font-family:var(--tn-serif);font-size:22px;color:var(--tn-p700);margin:0;padding:14px 0 10px;background:none;border:0}
+.tn-tabpanel .acc-section-body{padding:0}
+.tn-tabpanel .sch-card .sch-req-h{font-family:var(--tn-sans);font-size:16px;font-weight:700;color:var(--tn-p700);margin:0 0 10px}
 
-/* Variants */
-.tn-acc--card{margin:6px 0 0;border-radius:10px}
-.tn-acc--card .tn-acc-btn{min-height:48px;padding:10px 16px;font-family:var(--tn-sans);font-size:16px}
-.tn-acc--card .tn-panel{padding:16px}
-.tn-acc--dark{background:transparent;border:1px solid rgba(255,255,255,.28);border-radius:10px;margin:14px 0 8px}
-.tn-acc--dark .tn-acc-btn{min-height:48px;padding:10px 14px;background:rgba(255,255,255,.08);color:#fff;font-family:var(--tn-sans);font-size:15px;letter-spacing:.02em}
-.tn-acc--dark .tn-acc-btn:hover{background:rgba(255,255,255,.16)}
-.tn-acc--dark .tn-acc-btn:focus-visible{outline-color:#fff}
-.tn-acc--dark .tn-acc-i{border-color:#fff;background:transparent;width:24px;height:24px}
-.tn-acc--dark .tn-acc-i::before,.tn-acc--dark .tn-acc-i::after{background:#fff}
-.tn-acc--dark.is-open .tn-acc-btn{border-bottom-color:rgba(255,255,255,.28)}
-.tn-acc--dark .tn-panel{padding:14px 14px 4px}
-.tn-acc--sched{margin:14px 0 0;background:#fff}
-.tn-acc--sched .tn-acc-t{white-space:nowrap}
+/* What's included: was written for the dark price card; restyle for a light panel */
+.tn-included{max-width:720px}
+.tn-included ul{color:var(--tn-ink) !important}
 
-/* Compact cost list in the price card */
-.tn-tiers{list-style:none;margin:0 0 14px;padding:12px 0 0;border-top:1px solid rgba(255,255,255,.18);font-size:15px;line-height:1.45}
-.tn-tiers li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.12);color:#F1EDF3}
-.tn-tiers li:last-child{border-bottom:0}
-.tn-tiers strong{color:#fff;white-space:nowrap}
-.tn-tiers-h{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--tn-p200);font-weight:700;margin:14px 0 0}
-
-/* Price card: stays in flow so a tall card never hides the Apply button under the sticky bars */
-body.tn-page .price-card{position:static !important}
-
-/* Tighter rhythm between the older sections now that most of them are collapsed */
-body.tn-page .how-apply{padding:14px var(--tn-frame) 0 !important}
-body.tn-page .how-apply .tn-acc{border:1px solid var(--tn-line)}
-body.tn-page .how-apply-wrap{padding:0 !important;border:0 !important;border-radius:0 !important;background:none !important;max-width:none !important}
-body.tn-page .how-apply .tn-panel{padding:18px 22px}
-body.tn-page .how-apply .tn-panel p:last-child{margin-bottom:0}
-body.tn-page .acc-section-block.tn-acc{margin-bottom:14px}
-
-[id^="tn-"],#how-to-apply,#scholarships{scroll-margin-top:150px}
-
-@media (max-width:1100px){
-  body.tn-page .tn-jump-act .tn-all{display:none}
-}
-@media (max-width:760px){
-  body.tn-page .sch-section div[style*="grid-template-columns:1fr auto"]{grid-template-columns:1fr !important}
-  body.tn-page{--tn-hdr:70px}
-  html.tn-js{scroll-padding-top:130px}
-  [id^="tn-"],#how-to-apply,#scholarships{scroll-margin-top:130px}
-  .tn-jump-in{padding:6px 12px;gap:8px}
-  .tn-jump-list{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:2px 0}
-  .tn-jump-list::-webkit-scrollbar{display:none}
-  .tn-jump-list li{flex:none}
-  .tn-jump-act{order:-1}
-  .tn-apply{padding:0 14px}
-  .tn-acc-btn{font-size:18px;padding:12px 16px;flex-wrap:wrap;gap:4px 12px}
-  .tn-acc-s{order:3;flex:1 1 100%;font-size:15px}
-  .tn-acc-i{order:2}
-  .tn-panel{padding:16px}
-  .tn-panel--flush > section,.tn-panel--flush > .after-section,.tn-panel--flush > .pathway-big,.tn-panel--flush > #practicing-in-louisiana{padding:16px !important}
-  body.tn-page .how-apply{padding:12px var(--tn-frame) 0 !important}
-}
-
-/* The older polish.css gives every top-level section 72px above and below; trim that for the shorter page */
+/* Tighter hero / program spacing now that the page is shorter */
 html body.tn-page .page > section.hero{padding-top:28px !important;padding-bottom:20px !important}
-html body.tn-page .page > section.program{padding-top:20px !important;padding-bottom:20px !important;align-items:start}
 html body.tn-page .page > section.body{padding-top:6px !important;padding-bottom:6px !important}
-html body.tn-page section.program{align-items:start}
-@media (max-width:760px){
-  html body.tn-page .page > section.hero{padding-top:20px !important;padding-bottom:12px !important}
-  html body.tn-page .page > section.program{padding-top:12px !important;padding-bottom:12px !important}
+
+#schedule,#requirements,#how-to-apply,#scholarships,#whats-included,#stories,#policies,#after-training,#certification-pathway,#practicing-in-louisiana,[id^="tn-"]{scroll-margin-top:calc(var(--tn-hdr,74px) + var(--tn-tabh,54px) + 8px)}
+
+@media (max-width:900px){
+  body.tn-page .price-card{grid-template-columns:auto 1fr;gap:16px}
+  body.tn-page .tn-price-cta{justify-self:stretch}
 }
-@media (max-width:1000px){.tn-panel .obj{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.tn-panel .obj{grid-template-columns:1fr}}
+@media (max-width:760px){
+  body.tn-page{--tn-hdr:70px;--tn-tabh:50px}
+  body.tn-page .price-card{grid-template-columns:1fr;padding:16px !important}
+  body.tn-page .tn-tiers{flex-direction:row}
+  body.tn-page .tn-price-note{grid-template-columns:1fr}
+  .tn-tablist{padding:0 12px}
+  .tn-tab{padding:12px 12px;font-size:14px;min-height:44px}
+  .tn-tabpanel{padding:16px 16px 8px}
+  .tn-panel-title{font-size:22px}
+  html body.tn-page .page > section.hero{padding-top:20px !important;padding-bottom:12px !important}
+  html body.tn-page .page > section.program{padding-top:8px !important;padding-bottom:12px !important}
+  body.tn-page .sch-section div[style*="grid-template-columns:1fr auto"]{grid-template-columns:1fr !important}
+}
+@media (max-width:1000px){.tn-tabpanel .obj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.tn-tabpanel .obj{grid-template-columns:1fr}}
+@media (max-width:420px){.tn-tabpanel .after-link-row{padding:18px}.tn-tabpanel .after-link-row .alr-text{min-width:0}}
+@media (max-width:1000px){.tn-tabpanel .testimonial-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width:480px){.tn-tabpanel .testimonial-grid{grid-template-columns:1fr !important}}
 body.tn-page .program > *{min-width:0}
-@media (max-width:420px){.tn-panel .after-link-row{padding:18px}.tn-panel .after-link-row .alr-text{min-width:0}}
-@media (max-width:1000px){.tn-panel .testimonial-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
-@media (max-width:480px){.tn-panel .testimonial-grid{grid-template-columns:1fr !important}}

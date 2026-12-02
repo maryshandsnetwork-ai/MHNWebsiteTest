@@ -1,86 +1,101 @@
-/* Training and class-details pages: collapsible sections, jump bar, expand all.
-   Without JavaScript every section stays open (the head script adds html.tn-js). */
+/* Training class-details pages: ARIA tabs.
+   Without JavaScript every panel stays visible (the head script adds html.tn-js). */
 (function () {
-  var accs = [].slice.call(document.querySelectorAll('.tn-acc'));
-  var chips = [].slice.call(document.querySelectorAll('.tn-jump-list a'));
-  var allBtn = document.querySelector('.tn-all');
+  var root = document.querySelector(".tn-tabs");
+  if (!root) return;
+  var tabs = [].slice.call(root.querySelectorAll('[role="tab"]'));
+  var panels = [].slice.call(root.querySelectorAll('[role="tabpanel"]'));
+  if (!tabs.length || !panels.length) return;
 
-  function accFor(el, id) {
-    if (!el) return null;
-    var a = el.classList && el.classList.contains('tn-acc') ? el : el.closest('.tn-acc');
-    if (!a && id) a = el.querySelector('[data-anchor="' + id + '"]');
-    return a;
-  }
-  function setOpen(acc, open) {
-    acc.classList.toggle('is-open', open);
-    var b = acc.querySelector('.tn-acc-btn');
-    if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
-  }
-  function syncAll() {
-    if (!allBtn) return;
-    var every = accs.every(function (a) { return a.classList.contains('is-open'); });
-    allBtn.textContent = every ? allBtn.getAttribute('data-collapse') : allBtn.getAttribute('data-expand');
-    allBtn.setAttribute('data-state', every ? 'open' : 'closed');
-  }
-
-  document.querySelectorAll('.tn-acc-btn').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var acc = accFor(b);
-      setOpen(acc, !acc.classList.contains('is-open'));
-      syncAll();
+  var alias = Object.create(null);
+  panels.forEach(function (p) {
+    alias[p.id] = p;
+    (p.getAttribute("data-aliases") || "").split(/\s+/).forEach(function (a) {
+      if (a) alias[a] = p;
     });
   });
 
-  if (allBtn) {
-    allBtn.addEventListener('click', function () {
-      var open = allBtn.getAttribute('data-state') !== 'open';
-      accs.forEach(function (a) { setOpen(a, open); });
-      syncAll();
-    });
+  function panelForId(id) {
+    if (!id) return null;
+    if (alias[id]) return alias[id];
+    var el = document.getElementById(id);
+    return el ? el.closest('[role="tabpanel"]') : null;
   }
 
-  function openForHash() {
-    var id = decodeURIComponent((location.hash || '').slice(1));
-    if (!id) return;
-    var t = document.getElementById(id);
-    var acc = accFor(t, id);
-    if (acc && !acc.classList.contains('is-open')) {
-      setOpen(acc, true);
-      syncAll();
-      if (t.scrollIntoView) t.scrollIntoView();
+  function selectTab(tab, opts) {
+    opts = opts || {};
+    var panel = document.getElementById(tab.getAttribute("aria-controls"));
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      var p = document.getElementById(t.getAttribute("aria-controls"));
+      if (!p) return;
+      if (on) p.removeAttribute("hidden");
+      else p.setAttribute("hidden", "");
+    });
+    if (tab.scrollIntoView && tab.parentNode && tab.parentNode.scrollWidth > tab.parentNode.clientWidth) {
+      tab.scrollIntoView({ inline: "center", block: "nearest" });
     }
+    if (opts.focus) tab.focus();
+    if (opts.hash && history.replaceState) {
+      var h = tab.getAttribute("data-hash");
+      if (h) history.replaceState(null, "", "#" + h);
+    }
+    function go(el) {
+      if (el && el.scrollIntoView) {
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { el.scrollIntoView(); });
+        });
+      }
+    }
+    if (opts.scrollEl) go(opts.scrollEl);
+    else if (opts.scrollPanel) go(panel);
   }
-  window.addEventListener('hashchange', openForHash);
-  chips.forEach(function (a) {
-    a.addEventListener('click', function () {
-      var cid = (a.getAttribute('href') || '').slice(1);
-      var t = document.getElementById(cid);
-      var acc = accFor(t, cid);
-      if (acc && !acc.classList.contains('is-open')) { setOpen(acc, true); syncAll(); }
+
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () {
+      selectTab(t, { hash: true, scrollPanel: true });
+    });
+    t.addEventListener("keydown", function (e) {
+      var next = null;
+      if (e.key === "ArrowRight" || e.key === "ArrowDown") next = tabs[(i + 1) % tabs.length];
+      else if (e.key === "ArrowLeft" || e.key === "ArrowUp") next = tabs[(i - 1 + tabs.length) % tabs.length];
+      else if (e.key === "Home") next = tabs[0];
+      else if (e.key === "End") next = tabs[tabs.length - 1];
+      if (!next) return;
+      e.preventDefault();
+      selectTab(next, { focus: true, hash: true, scrollPanel: true });
     });
   });
 
-  /* Highlight the chip for the section currently in view */
-  var targets = chips.map(function (a) { return document.getElementById((a.getAttribute('href') || '').slice(1)); });
-  var ticking = false;
-  function spy() {
-    ticking = false;
-    var line = (document.querySelector('.tn-jump') ? document.querySelector('.tn-jump').getBoundingClientRect().bottom : 120) + 24;
-    var cur = -1;
-    targets.forEach(function (t, i) { if (t && t.getBoundingClientRect().top <= line) cur = i; });
-    chips.forEach(function (a, i) {
-      if (i === cur) {
-        if (a.getAttribute('aria-current') !== 'true') {
-          a.setAttribute('aria-current', 'true');
-          var list = a.parentNode.parentNode;
-          if (list.scrollWidth > list.clientWidth) list.scrollLeft = a.offsetLeft - (list.clientWidth - a.offsetWidth) / 2;
-        }
-      } else if (a.hasAttribute('aria-current')) { a.removeAttribute('aria-current'); }
-    });
+  function openFromHash() {
+    var id = decodeURIComponent((location.hash || "").slice(1));
+    if (!id) return false;
+    var panel = panelForId(id);
+    if (!panel) return false;
+    var tab = document.getElementById(panel.getAttribute("aria-labelledby"));
+    if (!tab) return false;
+    var target = document.getElementById(id) || panel;
+    selectTab(tab, { scrollEl: target });
+    return true;
   }
-  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }, { passive: true });
 
-  syncAll();
-  openForHash();
-  spy();
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="#"]');
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    var hash = href.indexOf("#") >= 0 ? href.slice(href.indexOf("#") + 1) : "";
+    try { hash = decodeURIComponent(hash); } catch (err) {}
+    if (!hash || !panelForId(hash)) return;
+    if (href.indexOf("http") === 0 && href.split("#")[0] !== location.href.split("#")[0]) return;
+    /* Let the hash update, then open the matching tab and scroll. */
+  });
+
+  window.addEventListener("hashchange", openFromHash);
+
+  if (!openFromHash()) {
+    var selected = tabs.filter(function (t) { return t.getAttribute("aria-selected") === "true"; })[0] || tabs[0];
+    selectTab(selected);
+  }
 })();
