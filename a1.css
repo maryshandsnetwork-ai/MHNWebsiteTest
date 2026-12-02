@@ -793,7 +793,7 @@ a.pc:hover{border-color:var(--purple-500);box-shadow:0 4px 14px rgba(63,36,73,.1
 .team2 .t2-line-lbl{font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--purple-600)}
 .team2 .t2-line-val{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--purple-700)}
 .team2 .t2-line--urgent{background:#fff;border-left:6px solid var(--purple-900)}
-body.a1 .portal-app{display:block}
+body.a1 .portal-app,body.portal .portal-app{display:grid;grid-template-columns:228px minmax(0,1fr);align-items:stretch;width:100%}
 body.a1 .portal-main{max-width:calc(var(--w) + var(--pad)*2);margin:0 auto;padding:28px var(--pad) 48px}
 body.a1 .portal-main>.hero,body.a1 .dir-hero,body.a1 .d1-hero,body.a1 .nr-hero,body.a1 .res-hero,body.a1 .br-hero,body.a1 .tm-hero{background:var(--purple-700);color:#fff;border-radius:8px;padding:28px 28px 24px;margin:0 0 22px}
 body.a1 .portal-main>.hero h1,body.a1 .dir-hero h1,body.a1 .d1-hero h1,body.a1 .nr-hero h1,body.a1 .res-hero h1,body.a1 .br-hero h1,body.a1 .tm-hero h1,body.a1 .portal-main>.hero .eyebrow{color:#fff}
@@ -946,7 +946,7 @@ body.portal .course-mod h2,
 body.portal .nr-section h2,
 body.portal .portal-main h2,
 body.portal .portal-main h3{color:#5E376C}
-body.portal .course-mod h2 span:not(.bubble):not(.mod-name){background:#5E376C;color:#fff;margin-right:0}
+body.portal .course-mod h2 span:not(.mod-name){background:#5E376C;color:#fff;margin-right:0}
 body.portal .nr-section{background:transparent}
 body.portal .dir-controls{background:#F4EBF8;position:sticky;top:74px}
 body.portal .portal-help{background:#3F2449;color:#fff;padding:26px 0}
@@ -1023,23 +1023,56 @@ body.portal .portal-main *{font-style:normal}
 body.portal,
 body.portal #portal-protected{background:#fff}
 body.portal .sec{padding:30px 0}
-body.portal .ptabs{background:#5E376C;border-bottom:4px solid #BE185D}
-body.portal .ptabs .ptabs-badge{border-bottom:0}
-body.portal[data-screen-label] .ptabs nav a[aria-current=page]{box-shadow:none}
-body.portal .ptabs nav a[aria-current=page]{background:#fff !important;color:#5E376C !important}
-body.portal .ptabs .wrap,
-body.portal .ptabs nav{flex-wrap:wrap}
-body.portal .ptabs nav a{
-  display:inline-flex;align-items:center;gap:5px;
-  border-bottom:3px solid transparent
+body.portal .portal-side{
+  position:sticky;top:0;align-self:start;height:100vh;overflow:auto;min-width:0;
+  background:#5E376C;border-right:4px solid #BE185D;
+  padding:16px 12px 20px;box-sizing:border-box;z-index:30
 }
-body.portal .ptabs nav a .tab-emoji{
-  font-size:14px;line-height:1;flex:none;
-  font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif
+body.portal .portal-main{min-width:0}
+body.portal .canvas-note,body.portal .session-note{
+  font-family:var(--sans);font-style:normal;font-size:16px;line-height:1.5;color:#3F2449;
+  background:#fff;padding:14px 28px;margin:0;position:relative;z-index:2;overflow-wrap:anywhere
 }
-@media(min-width:1100px){
-  body.portal .ptabs .ptabs-badge{display:none}
-  body.portal .ptabs nav a{padding:8px 9px !important;font-size:14.5px !important}
+body.portal .canvas-note a{color:#5E376C;font-weight:700}
+body.portal .portal-side-label{
+  display:inline-block;margin:0 4px 12px;
+  font-family:var(--sans);font-size:12px;font-weight:800;letter-spacing:.12em;
+  text-transform:uppercase;color:#2A1733;background:#E8D6B8;border-radius:999px;padding:5px 10px
+}
+body.portal .portal-side nav{display:flex;flex-direction:column;gap:4px}
+body.portal .portal-side nav a{
+  display:block;color:#fff;text-decoration:none;font-weight:700;font-size:15.5px;
+  line-height:1.25;padding:10px 12px;border-radius:8px
+}
+body.portal .portal-side nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+body.portal .portal-side nav a[aria-current=page],
+body.portal .portal-side nav a.active{background:#fff !important;color:#5E376C !important}
+body.portal .portal-side .side-signout{
+  display:block;margin-top:14px;padding:10px 12px;text-align:center;
+  border:1.5px solid rgba(255,255,255,.75);border-radius:8px;
+  color:#fff;background:transparent;text-decoration:none;font-weight:700
+}
+body.portal .portal-side .side-signout:hover{background:rgba(255,255,255,.14);color:#fff}
+@media (max-width:760px){
+  body.portal .day-content,
+  body.portal .day-content div{max-width:100%}
+  body.portal .day-content div[style]{
+    padding-left:16px !important;padding-right:16px !important;
+    margin-left:0 !important;margin-right:0 !important
+  }
+  body.portal .day-content h1{font-size:26px !important;line-height:1.2 !important}
+  body.portal .d1-hero{padding-left:16px !important;padding-right:16px !important}
+  body.portal .d1-hero h1{font-size:28px !important}
+  body.portal .session-note,body.portal .canvas-note{margin-left:16px;margin-right:16px;overflow-wrap:anywhere}
+  body.a1 .portal-app,body.portal .portal-app{grid-template-columns:1fr}
+  body.portal .portal-side{
+    position:sticky;top:0;height:auto;min-height:0;display:flex;align-items:center;gap:8px;
+    overflow-x:auto;overflow-y:hidden;border-right:0;border-bottom:4px solid #BE185D;padding:8px 10px
+  }
+  body.portal .portal-side-label{display:none}
+  body.portal .portal-side nav{flex-direction:row;flex-wrap:nowrap;gap:6px}
+  body.portal .portal-side nav a{flex:0 0 auto;white-space:nowrap;padding:8px 12px}
+  body.portal .portal-side .side-signout{flex:0 0 auto;margin:0;white-space:nowrap;padding:8px 12px}
 }
 
 body.portal section.sec:has(.pgrid.g4),
@@ -1051,22 +1084,6 @@ body.portal section.sec:has(.pgrid) .shead p{color:#4A4351 !important}
 body.portal section.sec.dk:has(.pgrid),
 body.portal section.sec.dk:has(.pgrid) p{color:#2F2538}
 
-body.portal .bubble{
-  display:flex;align-items:center;justify-content:center;
-  width:68px;height:68px;border-radius:50%;
-  font-size:32px;line-height:1;margin:0 0 10px;flex:none;
-  font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
-  font-style:normal;font-variant-emoji:emoji
-}
-body.portal .bubble.sm{width:48px;height:48px;font-size:24px;margin:0 0 8px}
-body.portal .bubble.rose{background:#BE185D}
-body.portal .bubble.sage{background:#15803D}
-body.portal .bubble.plum{background:#5E376C}
-body.portal .bubble.teal{background:#0F766E}
-body.portal .hero > .bubble,
-body.portal .nr-hero > .bubble,
-body.portal .dir-hero > .bubble,
-body.portal .course-wrap > .bubble{margin:0 0 12px}
 body.portal .hero > .back{margin:0 0 12px;font-weight:700}
 
 body.portal .sec .pgrid > .pc{
@@ -1078,15 +1095,10 @@ body.portal .sec .pgrid > .pc{
   padding:20px 18px 16px;
   box-shadow:0 4px 14px rgba(63,36,73,.07)
 }
-body.portal .sec .pgrid > .pc .bubble{margin:0 auto 6px}
 body.portal .sec .pgrid > .pc .ico{display:none !important}
 body.portal .sec .pgrid > .pc h3{color:#3F2449 !important;text-align:center}
 body.portal .sec .pgrid > .pc p{color:#4A4351 !important;text-align:center}
 body.portal .sec .pgrid > .pc:hover{box-shadow:0 8px 20px rgba(63,36,73,.16)}
-body.portal .pc:has(.bubble.rose) .go{color:#BE185D !important}
-body.portal .pc:has(.bubble.sage) .go{color:#15803D !important}
-body.portal .pc:has(.bubble.plum) .go{color:#5E376C !important}
-body.portal .pc:has(.bubble.teal) .go{color:#0F766E !important}
 body.portal .pgrid.g2 .btn--primary{
   background:#BE185D !important;border-color:#BE185D !important;color:#fff !important;border-radius:999px
 }
@@ -1174,7 +1186,6 @@ body.portal .pd-size-card h3,
 body.portal .dir-card h3{color:#3F2449 !important;border-bottom:0}
 body.portal .course-mod{padding:18px 18px 8px}
 body.portal .course-mod h2{display:flex;align-items:center;gap:10px;min-width:0}
-body.portal .course-mod h2 .bubble{width:48px;height:48px;font-size:24px;margin:0;flex:none}
 body.portal .course-mod h2 .mod-name{
   display:block;width:auto;height:auto;min-width:0;flex:1;margin:0;padding:0;border-radius:0;
   background:transparent !important;color:#3F2449 !important;
@@ -1188,7 +1199,6 @@ body.portal .course-wrap > .course-open{
   color:#5E376C;
 }
 body.portal .pd-size-card{padding:20px 18px;text-align:center}
-body.portal .pd-size-card .bubble{margin-left:auto;margin-right:auto}
 body.portal .pd-sizes .pd-size-card:nth-child(1){border-top:8px solid #BE185D !important}
 body.portal .pd-sizes .pd-size-card:nth-child(2){border-top:8px solid #0F766E !important}
 body.portal .pd-sizes .pd-size-card:nth-child(1) .pd-buy{background:#BE185D;color:#fff}
@@ -1198,7 +1208,6 @@ body.portal .br-moved{border-top:8px solid #5E376C !important}
 body.portal .dir-controls{background:#fff}
 body.portal[data-screen-label="Doula Directory"] .dir-search-btn{background:#0F766E !important;color:#fff !important}
 body.portal .nr-birth-roll .br-icon{background:transparent;width:auto;height:auto;border-radius:0}
-body.portal .nr-birth-roll .br-icon .bubble{margin:0}
 
 @media (max-width:1100px){
   .paths{grid-template-columns:repeat(2,1fr)}
