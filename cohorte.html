@@ -28,6 +28,10 @@
 <meta content="https://maryshandsnetwork.org/assets/logo-full.png" name="twitter:image"/>
 <link href="./colors_and_type.css?v=20261119m" rel="stylesheet"/>
 <link rel="stylesheet" href="./site.css?v=20261119m">
+<link rel="stylesheet" href="./chrome.css?v=20261202f">
+<link rel="stylesheet" href="./training-nav.css?v=20261202f">
+<script>document.documentElement.classList.add("tn-js")</script>
+<noscript><style>.tn-acc-i,.tn-all{display:none}.tn-panel{display:block !important}</style></noscript>
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 <script src="./mobile-nav.js?v=20261119m" defer></script>
 <style>
@@ -235,22 +239,24 @@
 </style><!-- Metricool tracking -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"d8d3c46a1618fd16101a331dfbfb19dd"})});</script>
 <style>/* Interim: grey out links to pages not yet translated to Spanish */
-a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([href="para-familias.html"]):not([href="quienes-somos.html"]):not([href="donar.html"]):not([href="entrenamiento.html"]):not([href="cohorte.html"]):not([href="tienda.html"]):not([href="linea-de-doulas.html"]):not([href="vision-de-parto.html"]):not([href="duelo.html"]):not([href="voluntariado.html"]):not([href="aliados-comunitarios.html"]):not([href="contacto.html"]):not([href="gala.html"]):not([href="portal.html"]):not([href="carreras.html"]){pointer-events:none;opacity:0.45;cursor:default}</style>
+a[href$=".html"]:not(.lang-toggle):not(.mhn-lang):not(.brand):not([href="inicio.html"]):not([href="para-familias.html"]):not([href="quienes-somos.html"]):not([href="donar.html"]):not([href="entrenamiento.html"]):not([href="cohorte.html"]):not([href="tienda.html"]):not([href="linea-de-doulas.html"]):not([href="vision-de-parto.html"]):not([href="duelo.html"]):not([href="voluntariado.html"]):not([href="aliados-comunitarios.html"]):not([href="contacto.html"]):not([href="gala.html"]):not([href="portal.html"]):not([href="carreras.html"]){pointer-events:none;opacity:0.45;cursor:default}</style>
 <script src="./ticker.js?v=20261201a" defer></script>
+<script src="./training-nav.js?v=20261202f" defer></script>
 </head>
-<body>
+<body class="mhn-std tn-page">
 <a class="mhn-skip" href="#main">Skip to content</a>
 <header class="mhn-header">
   <div class="mhn-wrap mhn-header-bar">
     <a class="mhn-brand" href="inicio.html">
       <img src="./assets/logo-seal-96.png" alt="Mary's Hands Network" width="52" height="52">
-      <span>Mary's Hands Network</span>
+      <span>Mary's Hands<br>Network</span>
     </a>
     <button class="mhn-menu" type="button" aria-expanded="false" aria-controls="site-nav" data-open="Menú" data-close="Cerrar">Menú</button>
     <nav id="site-nav" class="mhn-nav" aria-label="Primary">
       <a href="quienes-somos.html">Quiénes somos</a>
       <a href="para-familias.html">Para familias</a>
-      <a href="entrenamiento.html">Capacitación</a>
+      <a href="entrenamiento.html" aria-current="page">Capacitación</a>
+      <a href="gala.html">Gala</a>
       <a href="contacto.html">Contacto</a>
       <a href="index.html" class="mhn-lang" lang="en" title="English" aria-label="Switch to English">ESP<span>/</span>ENG</a>
       <a href="portal.html">Portal de Doulas</a>
@@ -258,9 +264,10 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     </nav>
   </div>
 </header>
+<nav class="tn-jump" aria-label="En esta página"><div class="tn-jump-in"><ul class="tn-jump-list"><li><a href="#tn-schedule">Calendario</a></li><li><a href="#tn-requirements">Requisitos</a></li><li><a href="#how-to-apply">Cómo solicitar</a></li><li><a href="#scholarships">Costo y becas</a></li><li><a href="#tn-stories">Historias y fotos</a></li><li><a href="#tn-policies">Políticas</a></li><li><a href="#tn-after">Después de la capacitación</a></li></ul><div class="tn-jump-act"><button type="button" class="tn-all" data-expand="Expandir todo" data-collapse="Contraer todo" data-state="closed">Expandir todo</button><a class="tn-apply" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener">Solicitar ahora</a></div></div></nav>
 
 <!-- ANIMATED JULY COHORT BANNER (above nav, full bleed) -->
-<div class="page" data-screen-label="Cohorte">
+<div class="page" id="main" tabindex="-1" data-screen-label="Cohorte">
 <style>
   /* Cohort hero, info LEFT, stacked logos RIGHT */
   .cohort-hero{padding:32px 48px 24px;max-width:1200px !important;margin:0 auto}
@@ -368,19 +375,6 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 </div>
 </section>
 
-<!-- TOP PHOTO STRIP &mdash; two horizontal classroom + graduation shots that fit the wide frames -->
-<section class="top-photos" style="padding:8px 48px 24px;max-width:1180px;margin:0 auto">
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
-    <figure style="margin:0;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(94,55,108,0.18);border:5px solid #fff;background:#fff">
-      <img src="./assets/photos/cohort-graduation-2025.jpg" alt="Cohorte de doulas de MHN graduándose al completar la capacitación" style="width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block">
-      <figcaption style="position:absolute;bottom:16px;left:16px;background:rgba(255,255,255,0.94);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-family:var(--mhn-font-serif);font-style:italic;font-size:15px;color:var(--mhn-purple-700);font-weight:700">Una cohorte que se gradúa</figcaption>
-    </figure>
-    <figure style="margin:0;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(94,55,108,0.18);border:5px solid #fff;background:#fff">
-      <img src="./assets/photos/cohort-graduation-may-2026.jpg" alt="La cohorte más reciente de MHN en su graduación, mayo 2026" style="width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block">
-      <figcaption style="position:absolute;bottom:16px;left:16px;background:rgba(255,255,255,0.94);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-family:var(--mhn-font-serif);font-style:italic;font-size:15px;color:var(--mhn-purple-700);font-weight:700">Graduación de mayo 2026</figcaption>
-    </figure>
-  </div>
-</section>
 <style>@media(max-width:760px){.top-photos{padding:6px 20px 18px !important}.top-photos > div{grid-template-columns:1fr !important}}</style>
 <section class="program" style="background:linear-gradient(180deg, var(--mhn-purple-50) 0%, #fff 100%);padding-top:32px">
 <style>
@@ -415,19 +409,21 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
   .sched--big .sched-tag.tag-prework{background:#F4EAF7;color:#5E376C;border:1px solid var(--mhn-purple-200)}
 </style>
 
+<div class="tn-acc tn-acc--sched" id="tn-schedule"><h4 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-schedule-btn" aria-expanded="false" aria-controls="tn-schedule-panel"><span class="tn-acc-t">Calendario día por día</span><span class="tn-acc-s">Trabajo previo, 4 noches en vivo en línea y 1 día presencial</span><span class="tn-acc-i" aria-hidden="true"></span></button></h4><div class="tn-panel" id="tn-schedule-panel">
 <div class="sched-row"><div class="sched-date">1&ndash;12 feb<small>Trabajo previo</small></div><div><div class="sched-title"><span class="sched-tag tag-prework">A tu ritmo</span>Trabajo previo en Canvas</div><div class="sched-desc">Canvas abre el lunes 1 de feb, 2027. El trabajo previo vence el 12 de feb a las 11:59 PM CST.</div></div></div>
 <div class="sched-row"><div class="sched-date">15 feb<small>Lunes</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 1 &middot; Fundamentos del cuidado doula</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST</div></div></div>
 <div class="sched-row"><div class="sched-date">16 feb<small>Martes</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 2 &middot; Fisiología del embarazo y complicaciones</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST</div></div></div>
 <div class="sched-row"><div class="sched-date">17 feb<small>Miércoles</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 3 &middot; Apoyo durante el parto</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST</div></div></div>
 <div class="sched-row"><div class="sched-date">18 feb<small>Jueves</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 4 &middot; Posparto, recién nacido y práctica profesional</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST</div></div></div>
 <div class="sched-row"><div class="sched-date">20 feb<small>Sábado</small></div><div><div class="sched-title"><span class="sched-tag tag-inperson">Presencial</span>Día presencial de habilidades prácticas</div><div class="sched-desc">YWCA Greater Baton Rouge &middot; 8:30 AM&ndash;4:30 PM CST &middot; Desayuno y almuerzo incluidos &middot; Evaluación de habilidades</div></div></div>
+</div></div>
 </div>
 <aside class="price-card">
 <div class="p">$2,000</div>
 <div class="pl">Valor del curso</div>
+<ul class="tn-tiers" aria-label="Lo que pagas"><li><span>Beca completa</span><strong>$0</strong></li><li><span>Beca parcial</span><strong>$750</strong></li><li><span>Pago propio</span><strong>$1,500</strong></li></ul>
 
-<div style="margin:18px 0 8px;padding-top:14px;border-top:1px solid rgba(255,255,255,0.18)">
-  <div style="font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-200);font-weight:700;margin-bottom:10px">Qué incluye</div>
+<div class="tn-acc tn-acc--dark" id="tn-included"><h3 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-included-btn" aria-expanded="false" aria-controls="tn-included-panel"><span class="tn-acc-t">Qué incluye</span><span class="tn-acc-i" aria-hidden="true"></span></button></h3><div class="tn-panel" id="tn-included-panel">
 
   <!-- Materials photo strip &mdash; the books trainees actually receive -->
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px">
@@ -466,10 +462,10 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     <li>Desayuno y almuerzo el día presencial</li>
     <li>Certificado de capacitación</li>
   </ul>
-</div>
+</div></div>
 
 <div style="margin:14px 0;padding:12px 16px;background:var(--mhn-warm-50);border-radius:10px;border-left:3px solid var(--mhn-warm-700);text-align:center">
-  <p style="margin:0;font-size:14px;color:var(--mhn-ink);line-height:1.5"><strong style="color:#85571F">Becas según necesidad disponibles.</strong> Ver todos los detalles abajo.</p>
+  <p style="margin:0;font-size:14px;color:var(--mhn-ink);line-height:1.5"><strong style="color:#85571F">Becas disponibles.</strong> Ver todos los detalles abajo.</p>
 </div>
 
 <a class="mhn-btn" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener" style="background:#85571F;color:#fff;border:1px solid #85571F;width:100%;box-sizing:border-box;justify-content:center;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 18px rgba(133,87,31,0.28);transition:all 0.15s">Inscríbete</a>
@@ -478,7 +474,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 </section>
 <section class="body" style="padding:16px 48px 32px;max-width:1200px;margin:0 auto">
 <div class="acc-group">
-<div class="acc-section-block"><h3 class="acc-section-title">Requisitos previos.</h3><div class="acc-section-body">
+<div class="acc-section-block tn-acc" id="tn-requirements"><h3 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-requirements-btn" aria-expanded="false" aria-controls="tn-requirements-panel"><span class="tn-acc-t">Requisitos previos.</span><span class="tn-acc-i" aria-hidden="true"></span></button></h3><div class="tn-panel" id="tn-requirements-panel">
 <p style="margin:0 0 12px;font-size:17px;color:var(--mhn-ink-soft);line-height:1.6"><strong>No se requiere experiencia previa en trabajo de parto.</strong> Si sientes el llamado de acompañar a las familias durante el embarazo, el parto y las primeras semanas de la crianza, este es tu lugar. Para inscribirte debes:</p>
 <ul style="margin:0;padding-left:22px;font-size:17px;line-height:1.7;color:var(--mhn-ink-soft)">
 <li>Tener al menos 18 años de edad</li>
@@ -487,7 +483,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 <li>Comprometerte a asistir a las cinco sesiones en vivo (todas las sesiones son obligatorias)</li>
 </ul>
 </div></div>
-<div class="acc-section-block"><h3 class="acc-section-title">Lo que aprenderás.</h3><div class="acc-section-body"><div class="obj">
+<div class="acc-section-block tn-acc" id="tn-learn"><h3 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-learn-btn" aria-expanded="false" aria-controls="tn-learn-panel"><span class="tn-acc-t">Lo que aprenderás.</span><span class="tn-acc-i" aria-hidden="true"></span></button></h3><div class="tn-panel" id="tn-learn-panel"><div class="obj">
 <div class="oitem"><h4>Fisiología del parto</h4><p>Etapas y fases del trabajo de parto, hormonas, las cinco P, umbrales de trabajo de parto activo de ACOG.</p></div>
 <div class="oitem"><h4>Medidas de confort</h4><p>Contrapresión, compresión de caderas, rebozo, trabajo con pelota de parto, acupresión, terapia con agua.</p></div>
 <div class="oitem"><h4>Entrevista a la clienta</h4><p>Escucha activa, tamizaje de determinantes sociales de la salud, marco BRAIN.</p></div>
@@ -549,8 +545,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 .how-apply p:last-child{margin:0}
 @media(max-width:760px){.how-apply{padding:18px 20px 4px}.how-apply-wrap{padding:18px}}
 </style>
-<div class="how-apply-wrap">
-<h2>Cómo solicitar</h2>
+<div class="how-apply-wrap"><div class="tn-acc" data-anchor="how-to-apply"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-apply-steps-btn" aria-expanded="false" aria-controls="tn-apply-steps-panel"><span class="tn-acc-t">Cómo solicitar</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel" id="tn-apply-steps-panel">
 <ol>
 <li>Completa la solicitud.</li>
 <li>Quienes solicitan beca suben una declaración personal de 1 a 2 páginas y una foto profesional.
@@ -567,6 +562,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 </ol>
 <p>Las decisiones se envían por correo el lun, 25 de ene de 2027. El saldo de matrícula de la beca parcial ($750) se paga después de la aceptación.</p>
 <p>Quienes pagan por su cuenta omiten los pasos 2 y 5.</p>
+</div></div>
 </div>
 </section>
 <section class="sch-section" id="scholarships">
@@ -575,7 +571,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     <span class="eyebrow">Becas e inscripción con pago propio</span>
     <h2>Cómo solicitar la cohorte.</h2>
     <p style="font-style:normal">La única forma de unirse a la red de doulas voluntarias de Mary's Hands Network es a través de nuestro programa de becas.</p>
-    <p>En la solicitud, seleccionarás tu tipo de inscripción y el formulario se ajustará en consecuencia. Hay becas según necesidad disponibles en dos niveles, o puedes inscribirte como participante con pago propio.</p>
+    <p>En la solicitud, seleccionarás tu tipo de inscripción y el formulario se ajustará en consecuencia. Hay becas disponibles en dos niveles, o puedes inscribirte como participante con pago propio.</p>
   </div>
 
   <!-- Application fee + Self-Pay callout -->
@@ -594,6 +590,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
       <h3>Beca completa</h3>
       <p class="sch-commit"><strong>compromiso de 2 años de servicio voluntario</strong> después de graduarte</p>
 
+<div class="tn-acc tn-acc--card" id="tn-card1"><h4 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-card1-btn" aria-expanded="false" aria-controls="tn-card1-panel"><span class="tn-acc-t">Requisitos y compromiso de servicio</span><span class="tn-acc-i" aria-hidden="true"></span></button></h4><div class="tn-panel" id="tn-card1-panel">
       <p class="sch-req-label">Qué se requiere para solicitar</p>
       <ul>
         <li><strong>Solicitud de la cohorte</strong> con la sección de beca completada (ingresos, tamaño del hogar, dependientes)</li>
@@ -612,6 +609,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
       </ul>
 
       <div class="sch-note">Los materiales (libro de texto, cuaderno, Guía de Campo, comidas) están incluidos sin importar el nivel de matrícula.</div>
+</div></div>
     </div>
 
     <!-- PARTIAL SCHOLARSHIP -->
@@ -622,6 +620,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
       <h3>Beca parcial</h3>
       <p class="sch-commit"><strong>compromiso de 1 año de servicio voluntario</strong> después de graduarte</p>
 
+<div class="tn-acc tn-acc--card" id="tn-card2"><h4 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-card2-btn" aria-expanded="false" aria-controls="tn-card2-panel"><span class="tn-acc-t">Requisitos y compromiso de servicio</span><span class="tn-acc-i" aria-hidden="true"></span></button></h4><div class="tn-panel" id="tn-card2-panel">
       <p class="sch-req-label">Qué se requiere para solicitar</p>
       <ul>
         <li><strong>Solicitud de la cohorte</strong> con la sección de beca completada</li>
@@ -638,6 +637,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
       </ul>
 
       <div class="sch-note">El saldo de la matrícula ($750) se paga después de la aceptación. Hay planes de pago disponibles; pregunta en tu solicitud.</div>
+</div></div>
     </div>
   </div>
 
@@ -662,6 +662,20 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 </div>
 </section>
 
+<section class="tn-acc tn-acc--top" id="tn-stories"><div class="tn-acc-in"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-stories-btn" aria-expanded="false" aria-controls="tn-stories-panel"><span class="tn-acc-t">Historias de graduadas y fotos</span><span class="tn-acc-s">Lo que dicen las graduadas y cómo es la capacitación</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel tn-panel--flush" id="tn-stories-panel">
+<!-- TOP PHOTO STRIP &mdash; two horizontal classroom + graduation shots that fit the wide frames -->
+<section class="top-photos" style="padding:8px 48px 24px;max-width:1180px;margin:0 auto">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+    <figure style="margin:0;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(94,55,108,0.18);border:5px solid #fff;background:#fff">
+      <img src="./assets/photos/cohort-graduation-2025.jpg" alt="Cohorte de doulas de MHN graduándose al completar la capacitación" style="width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+      <figcaption style="position:absolute;bottom:16px;left:16px;background:rgba(255,255,255,0.94);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-family:var(--mhn-font-serif);font-style:italic;font-size:15px;color:var(--mhn-purple-700);font-weight:700">Una cohorte que se gradúa</figcaption>
+    </figure>
+    <figure style="margin:0;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(94,55,108,0.18);border:5px solid #fff;background:#fff">
+      <img src="./assets/photos/cohort-graduation-may-2026.jpg" alt="La cohorte más reciente de MHN en su graduación, mayo 2026" style="width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+      <figcaption style="position:absolute;bottom:16px;left:16px;background:rgba(255,255,255,0.94);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-family:var(--mhn-font-serif);font-style:italic;font-size:15px;color:var(--mhn-purple-700);font-weight:700">Graduación de mayo 2026</figcaption>
+    </figure>
+  </div>
+</section>
 <!-- TESTIMONIALS -->
 <section class="cohort-testimonials" style="padding:36px 48px 24px;background:linear-gradient(180deg,var(--mhn-paper-alt),#fff)">
 <div style="max-width:1180px;margin:0 auto">
@@ -703,7 +717,6 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 </div>
 </div>
 </section>
-<style>@media (max-width:760px){.testimonial-grid{grid-template-columns:repeat(2,1fr) !important}}@media(max-width:480px){.testimonial-grid{grid-template-columns:1fr !important}}</style>
 
 <!-- TRAINING PHOTOS, 2 rows of 3 (the most striking 6) -->
 <section class="photo-gallery">
@@ -723,16 +736,15 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 <figure class="mhn-frame"><img src="./assets/photos/training-postpartum-lecture.jpg" alt="Una clase de apoyo posparto en curso"><figcaption>Clase de posparto</figcaption></figure>
 </div>
 </section>
+</div></div></section>
+<style>@media (max-width:760px){.testimonial-grid{grid-template-columns:repeat(2,1fr) !important}}@media(max-width:480px){.testimonial-grid{grid-template-columns:1fr !important}}</style>
 <!-- ATTENDANCE + REFUND POLICY (full, expanded) -->
-<section style="padding:24px 48px 0;max-width:1080px;margin:0 auto">
-<div style="background:#fff;border:1px solid var(--mhn-line);border-radius:14px;padding:24px 28px;box-shadow:var(--mhn-shadow-sm)">
-<h3 style="margin:0 0 14px;font-family:var(--mhn-font-sans);font-size:14px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800">Política de asistencia y reembolsos</h3>
+<section class="tn-acc tn-acc--top" id="tn-policies"><div class="tn-acc-in"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-policies-btn" aria-expanded="false" aria-controls="tn-policies-panel"><span class="tn-acc-t">Política de asistencia y reembolsos</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel" id="tn-policies-panel">
 <div style="font-size:15px;line-height:1.65;color:var(--mhn-ink-soft)">
 <p style="margin:0 0 10px"><strong style="color:var(--mhn-purple-700)">La calificación es Aprobado/Reprobado.</strong> Completa todo el trabajo previo, asiste a las cinco sesiones en vivo (todas son obligatorias) y demuestra las habilidades requeridas ante la instructora. La evaluación de habilidades se realiza el día presencial. Si no apruebas, repetirás el curso completo.</p>
 <p style="margin:0"><strong style="color:var(--mhn-purple-700)">Reembolsos.</strong> Faltar a cualquier sesión sin una ausencia justificada requiere repetir el curso completo. Los reembolsos quedan a discreción de la administración en caso de emergencias médicas, familiares o profesionales documentadas.</p>
 </div>
-</div>
-</section>
+</div></div></section>
 
 <!-- =============================================================
      AFTER TRAINING: YOUR NEXT STEPS
@@ -766,7 +778,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     .after-section h2{font-size:26px}
   }
 </style>
-<div class="after-divider"><div class="div-line"></div></div>
+<section class="tn-acc tn-acc--top" id="tn-after"><div class="tn-acc-in"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-after-btn" aria-expanded="false" aria-controls="tn-after-panel"><span class="tn-acc-t">Después de la capacitación: tus próximos pasos</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel tn-panel--flush" id="tn-after-panel">
 <section class="after-section" id="after-training">
   <div class="after-head">
     <span class="after-eyebrow">Después de la capacitación: tus próximos pasos</span>
@@ -815,6 +827,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     <a class="alr-btn" href="para-familias.html">Visita Para Familias</a>
   </div>
 </section>
+</div></div></section>
 
 <!-- ICEA CERTIFICATION PATHWAY (moved beneath After Training per Madeline May 18 2026) -->
 <style>
@@ -831,6 +844,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
   @media(max-width:900px){.pathway-big .steps{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:560px){.pathway-big{padding:24px 22px}.pathway-big .steps{grid-template-columns:1fr}.pathway-big h2{font-size:26px}}
 </style>
+<section class="tn-acc tn-acc--top" id="tn-cert"><div class="tn-acc-in"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-cert-btn" aria-expanded="false" aria-controls="tn-cert-panel"><span class="tn-acc-t">Ruta a la certificación ICEA</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel tn-panel--flush" id="tn-cert-panel">
 <section class="pathway-big" id="certification-pathway">
   <div class="p-head">
     <span class="p-eyebrow">Ruta a la certificación ICEA</span>
@@ -844,6 +858,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     <div class="step"><div class="n">04</div><h4>Aprueba el examen</h4><p>Presenta el examen supervisado de ICEA (cuota aparte, pagada a ICEA).</p></div>
   </div>
 </section>
+</div></div></section>
 
 <!-- FOR GRADUATES: PRACTICING IN LOUISIANA (always-open section) -->
 <style>
@@ -861,6 +876,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
   #practicing-in-louisiana .biz-card .src{font-size:14.5px;font-style:italic;color:var(--mhn-ink-mute);margin-top:12px}
   @media(max-width:760px){#practicing-in-louisiana{padding:24px 22px}#practicing-in-louisiana .biz-grid{grid-template-columns:1fr}}
 </style>
+<section class="tn-acc tn-acc--top" id="tn-louisiana"><div class="tn-acc-in"><h2 class="tn-acc-h"><button type="button" class="tn-acc-btn" id="tn-louisiana-btn" aria-expanded="false" aria-controls="tn-louisiana-panel"><span class="tn-acc-t">Para graduadas: ejercer en Louisiana</span><span class="tn-acc-i" aria-hidden="true"></span></button></h2><div class="tn-panel tn-panel--flush" id="tn-louisiana-panel">
 <section id="practicing-in-louisiana">
 <div class="pil-wrap">
 <div class="pil-eyebrow">Para graduadas: ejercer en Louisiana</div>
@@ -892,6 +908,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 </div>
 </div>
 </section>
+</div></div></section>
 </div>
 </section>
 <!-- QUALIFY -->
