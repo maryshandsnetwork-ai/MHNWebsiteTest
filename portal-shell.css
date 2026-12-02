@@ -174,14 +174,14 @@ footer{background:var(--mhn-purple-900);color:#D4BADD;padding:48px 48px 28px}
   footer{padding:36px 20px 18px}
   .foot-grid{grid-template-columns:1fr !important;gap:24px !important}
   .foot-btm{flex-direction:column;gap:8px;text-align:center}
-  /* Collapse sidebar to horizontal pill bar */
+  /* Collapse sidebar to one horizontally scrollable row */
   .portal-app{grid-template-columns:1fr}
-  .portal-side{position:sticky;top:0;height:auto;padding:10px 16px;border-right:0;border-bottom:1px solid var(--mhn-line-soft);overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;z-index:50}
-  .portal-side h4{display:none}
+  .portal-side{position:sticky;top:0;height:auto;padding:8px 12px;border-right:0;border-bottom:1px solid var(--mhn-line-soft);display:flex;align-items:center;gap:8px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;z-index:50}
+  .portal-side h4,.portal-side .portal-side-label{display:none}
   .portal-side nav{display:flex;gap:6px;flex-wrap:nowrap;white-space:nowrap}
   .portal-side nav a{flex-shrink:0;padding:8px 12px;font-size:14px;margin:0}
   .portal-side .side-divider{display:none}
-  .portal-side .side-signout{flex-shrink:0;margin:0;padding:8px 12px;font-size:13px}
+  .portal-side .side-signout{flex-shrink:0;margin:0;padding:8px 12px;font-size:13px;white-space:nowrap}
 }
 
 /* FIELD GUIDE viewer card */

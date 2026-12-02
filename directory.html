@@ -89,9 +89,9 @@
   .dir-badge.cohort{background:var(--mhn-purple-50);color:var(--mhn-purple-700);border:1px solid var(--mhn-purple-200)}
   .dir-badge.icea{background:#EAF3FA;color:#1A4F73;border:1px solid #B8DCEF}
   .dir-badge.registry{background:#FAF1E1;color:#85571F;border:1px solid #E8D5BD}
-  .dir-badge.icea .check,.dir-badge.registry .check{margin-right:4px;font-weight:900}
+  .dir-meta-label{font-weight:700;color:var(--mhn-purple-700);margin-right:4px}
   .dir-meta{font-size:15px;line-height:1.5;color:var(--mhn-ink-soft);margin:4px 0 0;display:flex;flex-direction:column;gap:3px}
-  .dir-meta a{color:var(--mhn-purple-700);font-weight:700;text-decoration:none;word-break:break-word}
+  .dir-meta a{color:var(--mhn-purple-700);font-weight:700;text-decoration:none;white-space:nowrap}
   .dir-meta a:hover{color:var(--mhn-purple-900)}
   .dir-meta .ico{display:inline-block;width:14px;height:14px;color:var(--mhn-purple-500);vertical-align:-2px;margin-right:4px}
   .dir-empty{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--mhn-ink-soft);font-family:var(--mhn-font-serif);font-style:normal;font-size:18px}
@@ -133,7 +133,7 @@
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"d8d3c46a1618fd16101a331dfbfb19dd"})});</script>
 <script src="./ticker.js?v=20261201a" defer></script>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./a1.css?v=20261121l">
+<link rel="stylesheet" href="./a1.css?v=20261202b">
 </head>
 
 <body class="a1 portal" data-screen-label="Doula Directory">
@@ -167,23 +167,27 @@
 <div class="portal-app">
 
 <!-- SIDEBAR -->
-<div class="ptabs"><div class="wrap"><span class="ptabs-badge">Doula Portal</span><nav id="portalSideNav" aria-label="Portal navigation">
-    <a href="portal.html" data-id="hub"><span class="tab-emoji" aria-hidden="true">🏠</span>Welcome</a>
-    <a href="portal-client-update.html" data-id="client-update"><span class="tab-emoji" aria-hidden="true">📝</span>Client Update</a>
-    <a href="portal-availability.html" data-id="availability"><span class="tab-emoji" aria-hidden="true">📅</span>Availability</a>
-    <a href="portal-training-materials.html" data-id="training-materials"><span class="tab-emoji" aria-hidden="true">📚</span>Training Materials</a>
-    <a href="directory.html" data-id="directory" aria-current="page"><span class="tab-emoji" aria-hidden="true">🧑‍🤝‍🧑</span>Doula Directory</a>
-    <a href="portal-field-guide.html" data-id="field-guide"><span class="tab-emoji" aria-hidden="true">📖</span>Network Resources</a>
-    <a href="portal-pocket-doula.html" data-id="pocket-doula"><span class="tab-emoji" aria-hidden="true">🃏</span>Pocket Doula</a>
-    <a href="portal.html#team" data-id="contacts"><span class="tab-emoji" aria-hidden="true">💬</span>Contact Team</a>
-  </nav><a href="#" class="side-signout" id="portalSideSignout">Sign out</a></div></div>
+<aside class="portal-side" aria-label="Portal navigation">
+  <p class="portal-side-label">Doula Portal</p>
+  <nav id="portalSideNav">
+    <a href="portal.html" data-id="hub">Welcome</a>
+    <a href="portal-client-update.html" data-id="client-update">Client Update</a>
+    <a href="portal-availability.html" data-id="availability">Availability</a>
+    <a href="portal-training-materials.html" data-id="training-materials">Training Materials</a>
+    <a href="directory.html" data-id="directory" aria-current="page">Doula Directory</a>
+    <a href="portal-field-guide.html" data-id="field-guide">Network Resources</a>
+    <a href="portal-pocket-doula.html" data-id="pocket-doula">Pocket Doula</a>
+    <a href="portal.html#team" data-id="contacts">Contact Team</a>
+  </nav>
+  <a href="#" class="side-signout" id="portalSideSignout">Sign out</a>
+</aside>
 
 <!-- MAIN -->
 <main class="portal-main">
 
 <section class="dir-hero">
   <div class="private-tag">Private &middot; For Active Doulas</div>
-  <span class="bubble teal" aria-hidden="true">🧑‍🤝‍🧑</span><h1>Doula Directory.</h1>
+  <h1>Doula Directory.</h1>
   <p>Search by first name, last name, or training cohort. Use the filters to narrow by status. Information is for active MHN volunteer use only &mdash; please do not share publicly.</p>
 </section>
 
@@ -489,29 +493,27 @@ function statusBadge(d){
   return '<span class="dir-badge inactive">Inactive</span>';
 }
 
-function renderCard(d, i){
+function renderCard(d){
   var phone = formatPhone(d.phone);
   var photo = d.photo ? '<img src="'+d.photo+'" alt="">' : initials(d.name);
   var meta = [];
-  if (d.email) meta.push('<div>📧 <a href="mailto:'+d.email+'">'+d.email+'</a></div>');
-  if (phone)   meta.push('<div>📞 <a href="tel:'+(d.phone+"").replace(/\D/g,"")+'">'+phone+'</a></div>');
+  if (d.email) meta.push('<div><span class="dir-meta-label">Email</span> <a href="mailto:'+d.email+'">'+d.email+'</a></div>');
+  if (phone)   meta.push('<div><span class="dir-meta-label">Phone</span> <a href="tel:'+(d.phone+"").replace(/\D/g,"")+'">'+phone+'</a></div>');
   var loc = d.region || d.service;
-  if (loc)     meta.push('<div>📍 '+loc+'</div>');
+  if (loc)     meta.push('<div><span class="dir-meta-label">Area</span> '+loc+'</div>');
   var badges = [statusBadge(d)];
   if (d.cohort) badges.push('<span class="dir-badge cohort">'+d.cohort+'</span>');
   // ICEA Certified &mdash; show if Birth Doula or Postpartum
   if (d.icea === "Birth Doula" || d.icea === "Postpartum"){
-    badges.push('<span class="dir-badge icea" title="ICEA-certified ' + d.icea + ' Doula"><span class="check">✓</span>ICEA ' + d.icea + '</span>');
+    badges.push('<span class="dir-badge icea" title="ICEA-certified ' + d.icea + ' Doula">ICEA ' + d.icea + '</span>');
   }
   // Doula Registry &mdash; show if Active on registry
   if (d.registry === "Active"){
-    badges.push('<span class="dir-badge registry" title="On the Louisiana Doula Registry"><span class="check">✓</span>LA Registry</span>');
+    badges.push('<span class="dir-badge registry" title="On the Louisiana Doula Registry">LA Registry</span>');
   }
-  var tone = ['rose','sage','plum','teal'][(i || 0) % 4];
   return '<div class="dir-card">'
        +   '<div class="dir-avatar">'+photo+'</div>'
        +   '<div class="info">'
-       +     '<span class="bubble sm '+tone+'" aria-hidden="true">🧑</span>'
        +     '<h3>'+d.name+'</h3>'
        +     '<div class="dir-badges">'+badges.join("")+'</div>'
        +     '<div class="dir-meta">'+meta.join("")+'</div>'
