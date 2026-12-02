@@ -1,0 +1,51 @@
+.pocket-doula-section{padding:8px 16px 36px}
+.pd-mode{display:flex;gap:8px;margin:0 0 10px;flex-wrap:wrap}
+.pd-mode-btn{
+  min-height:48px;padding:10px 18px;border-radius:8px;border:2px solid #5E376C;
+  background:#fff;color:#3F2449;font-family:var(--mhn-font-sans,var(--sans));font-size:16px;font-weight:700;
+  font-style:normal;cursor:pointer
+}
+.pd-mode-btn[aria-pressed="true"]{background:#5E376C;color:#fff}
+.pd-mode-btn:focus-visible,.pdv button:focus-visible,.pd-grid-card:focus-visible{outline:3px solid #E8D6B8;outline-offset:2px}
+.pd-help{margin:0 0 14px;font-family:var(--mhn-font-sans,var(--sans));font-size:16px;line-height:1.45;color:#3F2449;font-style:normal}
+.pd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:10px}
+.pd-grid-card{
+  display:block;width:100%;min-height:48px;padding:0;border:1px solid #E8E2EC;border-radius:8px;
+  background:#fff;cursor:pointer;overflow:hidden
+}
+.pd-grid-card img{width:100%;height:auto;display:block;aspect-ratio:5/7;object-fit:cover}
+
+.pdv{
+  position:fixed;inset:0;z-index:80;background:#3F2449;color:#fff;
+  display:flex;flex-direction:column;font-family:var(--mhn-font-sans,var(--sans));font-style:normal
+}
+.pdv[hidden]{display:none}
+.pdv-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 12px;background:#5E376C
+}
+.pdv-count{margin:0;color:#fff;font-size:18px;font-weight:700}
+.pdv-close,.pdv-nav{
+  min-height:48px;min-width:48px;padding:10px 16px;border:0;border-radius:8px;
+  background:#fff;color:#3F2449;font:700 16px var(--mhn-font-sans,var(--sans));cursor:pointer
+}
+.pdv-stage{
+  flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:8px 12px 16px;gap:10px
+}
+.pdv-card{
+  width:min(100%,440px);max-height:calc(100vh - 150px);padding:0;border:0;background:transparent;cursor:pointer
+}
+.pdv-rot{display:grid;transform-style:preserve-3d;transition:transform .45s ease}
+.pdv-rot img{grid-area:1/1;width:100%;max-height:calc(100vh - 160px);object-fit:contain;display:block;border-radius:10px;backface-visibility:hidden;margin:0 auto}
+.pdv-rot .pdv-back{transform:rotateY(180deg)}
+.pdv.is-flipped .pdv-rot{transform:rotateY(180deg)}
+.pdv-navrow{display:flex;gap:10px;width:min(100%,440px)}
+.pdv-nav{flex:1}
+@media (prefers-reduced-motion:reduce){
+  .pdv-rot{transition:none}
+}
+@media (min-width:900px){
+  .pocket-doula-section{padding:12px 28px 48px}
+  .pd-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px}
+}
