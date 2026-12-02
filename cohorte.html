@@ -29,7 +29,7 @@
 <link href="./colors_and_type.css?v=20261119m" rel="stylesheet"/>
 <link rel="stylesheet" href="./site.css?v=20261119m">
 <link rel="stylesheet" href="./chrome.css?v=20261202f">
-<link rel="stylesheet" href="./training-nav.css?v=20261202g">
+<link rel="stylesheet" href="./training-nav.css?v=20261202h">
 <script>document.documentElement.classList.add("tn-js")</script>
 <noscript><style>.tn-tablist{display:none !important}.tn-tabpanel{display:block !important}</style></noscript>
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
@@ -241,7 +241,7 @@
 <style>/* Interim: grey out links to pages not yet translated to Spanish */
 a[href$=".html"]:not(.lang-toggle):not(.mhn-lang):not(.brand):not([href="inicio.html"]):not([href="para-familias.html"]):not([href="quienes-somos.html"]):not([href="donar.html"]):not([href="entrenamiento.html"]):not([href="cohorte.html"]):not([href="tienda.html"]):not([href="linea-de-doulas.html"]):not([href="vision-de-parto.html"]):not([href="duelo.html"]):not([href="voluntariado.html"]):not([href="aliados-comunitarios.html"]):not([href="contacto.html"]):not([href="gala.html"]):not([href="portal.html"]):not([href="carreras.html"]){pointer-events:none;opacity:0.45;cursor:default}</style>
 <script src="./ticker.js?v=20261201a" defer></script>
-<script src="./training-nav.js?v=20261202g" defer></script>
+<script src="./training-nav.js?v=20261202h" defer></script>
 </head>
 <body class="mhn-std tn-page">
 <a class="mhn-skip" href="#main">Skip to content</a>
@@ -421,7 +421,9 @@ a[href$=".html"]:not(.lang-toggle):not(.mhn-lang):not(.brand):not([href="inicio.
 </div>
 </aside>
 </section>
-<div class="tn-tabs">
+<div class="tn-tabs" data-prev="Anterior" data-next="Siguiente" data-more-left="Más pestañas" data-more-right="Más pestañas">
+<div class="tn-tablist-wrap">
+<div class="tn-tablist-scroll">
 <div class="tn-tablist" role="tablist" aria-label="Detalles de la clase">
 <button type="button" class="tn-tab" role="tab" id="tab-schedule" aria-controls="panel-schedule" aria-selected="true" tabindex="0" data-hash="schedule">Calendario</button>
 <button type="button" class="tn-tab" role="tab" id="tab-requirements" aria-controls="panel-requirements" aria-selected="false" tabindex="-1" data-hash="requirements">Requisitos</button>
@@ -431,6 +433,8 @@ a[href$=".html"]:not(.lang-toggle):not(.mhn-lang):not(.brand):not([href="inicio.
 <button type="button" class="tn-tab" role="tab" id="tab-stories" aria-controls="panel-stories" aria-selected="false" tabindex="-1" data-hash="stories">Historias y fotos</button>
 <button type="button" class="tn-tab" role="tab" id="tab-policies" aria-controls="panel-policies" aria-selected="false" tabindex="-1" data-hash="policies">Políticas</button>
 <button type="button" class="tn-tab" role="tab" id="tab-after-training" aria-controls="panel-after-training" aria-selected="false" tabindex="-1" data-hash="after-training">Después de la capacitación</button>
+</div>
+</div>
 </div>
 <div class="tn-tabpanel" role="tabpanel" id="panel-schedule" aria-labelledby="tab-schedule" tabindex="0" data-aliases="schedule tn-schedule tn-learn"><span id="schedule"></span>
 <div class="sched sched--big" id="tn-schedule">
