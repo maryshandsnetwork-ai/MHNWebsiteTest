@@ -21,6 +21,7 @@ h1.t em{font-style:italic;color:var(--mhn-purple-500)}
 /* PORTAL APP LAYOUT (sidebar + main) */
 .portal-app{display:grid;grid-template-columns:240px 1fr;gap:0;max-width:1280px;margin:0 auto;align-items:start}
 .portal-side{position:sticky;top:0;align-self:start;padding:36px 18px 36px 36px;border-right:0;height:100vh;overflow-y:auto;background:var(--mhn-paper)}
+.portal-menu-btn{display:none}
 .portal-side h4{font-size:14px;letter-spacing:0.22em;text-transform:uppercase;color:var(--mhn-purple-500);font-weight:700;margin:0 0 14px}
 .portal-side nav a{display:flex;align-items:center;gap:11px;padding:10px 14px;border-radius:10px;text-decoration:none;color:var(--mhn-ink-soft);font-size:15px;font-weight:600;margin-bottom:3px;line-height:1.3;transition:background 0.12s,color 0.12s}
 .portal-side nav a .ico{width:18px;height:18px;flex-shrink:0;color:var(--mhn-purple-500)}
@@ -174,14 +175,30 @@ footer{background:var(--mhn-purple-900);color:#D4BADD;padding:48px 48px 28px}
   footer{padding:36px 20px 18px}
   .foot-grid{grid-template-columns:1fr !important;gap:24px !important}
   .foot-btm{flex-direction:column;gap:8px;text-align:center}
-  /* Collapse sidebar to one horizontally scrollable row */
   .portal-app{grid-template-columns:1fr}
-  .portal-side{position:sticky;top:0;height:auto;padding:8px 12px;border-right:0;border-bottom:1px solid var(--mhn-line-soft);display:flex;align-items:center;gap:8px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;z-index:50}
+  .portal-side{position:sticky;top:0;height:auto;padding:10px 12px;border:0;display:block;overflow:visible;z-index:50}
   .portal-side h4,.portal-side .portal-side-label{display:none}
-  .portal-side nav{display:flex;gap:6px;flex-wrap:nowrap;white-space:nowrap}
-  .portal-side nav a{flex-shrink:0;padding:8px 12px;font-size:14px;margin:0}
+  .portal-menu-btn{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    width:100%;min-height:48px;padding:12px 16px;box-sizing:border-box;
+    background:#5E376C;color:#fff;border:2px solid #fff;border-radius:8px;
+    font-family:var(--mhn-font-sans);font-size:16px;font-weight:700;font-style:normal;
+    line-height:1.3;text-align:left;cursor:pointer
+  }
+  .portal-menu-btn:focus-visible{outline:3px solid #E8D6B8;outline-offset:2px}
+  .portal-menu-chevron{
+    width:10px;height:10px;flex:none;border-right:2px solid #fff;border-bottom:2px solid #fff;
+    transform:translateY(-3px) rotate(45deg)
+  }
+  .portal-menu-btn[aria-expanded="true"] .portal-menu-chevron{transform:translateY(2px) rotate(-135deg)}
+  .portal-menu-panel{display:none;margin-top:8px;background:#fff;border:1px solid var(--mhn-line);border-radius:10px;padding:6px}
+  .portal-side.is-open .portal-menu-panel{display:block}
+  .portal-side nav{display:flex;flex-direction:column;gap:4px;white-space:normal}
+  .portal-side nav a,.portal-side .side-signout{
+    display:flex;align-items:center;min-height:48px;width:100%;box-sizing:border-box;
+    margin:0;padding:12px 14px;white-space:normal;font-size:17px
+  }
   .portal-side .side-divider{display:none}
-  .portal-side .side-signout{flex-shrink:0;margin:0;padding:8px 12px;font-size:13px;white-space:nowrap}
 }
 
 /* FIELD GUIDE viewer card */

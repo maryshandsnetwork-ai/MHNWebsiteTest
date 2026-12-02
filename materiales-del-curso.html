@@ -22,7 +22,8 @@
 <link rel="canonical" href="https://maryshandsnetwork.org/materiales-del-curso.html">
 <link rel="stylesheet" href="./colors_and_type.css?v=20261119m">
 <link rel="stylesheet" href="./site.css?v=20261119m">
-<link rel="stylesheet" href="./portal-shell.css?v=20261202c">
+<link rel="stylesheet" href="./portal-shell.css?v=20261202d">
+<script src="./portal-menu.js?v=20261202d" defer></script>
 <link rel="stylesheet" href="./polish.css?v=20261119m">
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 <script src="./mobile-nav.js?v=20261119m" defer></script>
@@ -133,7 +134,12 @@
 <!-- SIDEBAR -->
 <aside class="portal-side" aria-label="Portal navigation">
   <p class="portal-side-label">Portal de doulas</p>
-  <nav id="portalSideNav">
+  <button type="button" class="portal-menu-btn" aria-expanded="false" aria-controls="portalMenuPanel">
+  <span class="portal-menu-text">Men&uacute; del portal: Materiales</span>
+  <span class="portal-menu-chevron" aria-hidden="true"></span>
+</button>
+<div id="portalMenuPanel" class="portal-menu-panel">
+<nav id="portalSideNav">
     <a href="portal.html" data-id="hub">Inicio</a>
     <a href="portal-client-update.html" data-id="client-update">Actualizacion de clienta</a>
     <a href="portal-availability.html" data-id="availability">Disponibilidad</a>
@@ -144,6 +150,7 @@
     <a href="portal.html#team" data-id="contacts">Equipo</a>
   </nav>
   <a href="#" class="side-signout" id="portalSideSignout">Cerrar sesi&oacute;n</a>
+</div>
 </aside>
 
 <!-- MAIN -->
