@@ -1,0 +1,42 @@
+/* Standard site header, menu, and ticker for pages that still use the older
+   site.css stack (the cohort pages). These rules mirror the "Chrome for the live
+   header" block in a1.css, scoped to body.mhn-std so nothing else on those pages changes.
+   If the header design in a1.css changes, change it here too. */
+body.mhn-std{--std-pad:24px;--std-w:1180px;--std-line:#E8E2EC;--std-ink:#1F1B24;--std-p700:#5E376C;--std-p900:#3F2449;--std-p300:#B8A0C0;
+  --std-serif:"Libre Baskerville",Georgia,"Times New Roman",serif;--std-sans:"Source Sans 3","Source Sans Pro",Arial,Helvetica,sans-serif}
+body.mhn-std .mhn-ticker{background:#5E376C;color:#fff;border-bottom:3px solid #B5824A;font-size:15px;line-height:1.4;box-sizing:border-box}
+/* a1.css styles every .more link (including the ticker chip) with a rule and an arrow; keep the chip identical */
+body.mhn-std .mhn-ticker *{box-sizing:border-box}
+body.mhn-std .mhn-ticker a.more{border-bottom:2px solid #D4BADD;box-sizing:border-box}
+body.mhn-std .mhn-ticker a.more::after{content:" \2192"}
+body.mhn-std .mhn-skip{position:absolute;left:16px;top:-48px;background:#fff;color:#5E376C;padding:8px 12px;z-index:80;box-sizing:border-box;font-family:var(--std-sans);font-size:17px;line-height:1.6;text-decoration:underline}
+body.mhn-std .mhn-skip:focus{top:8px}
+body.mhn-std .mhn-header{position:sticky;top:0;z-index:40;width:auto;max-width:none;background:#fff;border-bottom:1px solid var(--std-line);font-family:var(--std-sans);font-size:17px;line-height:1.6}
+body.mhn-std .mhn-header,body.mhn-std .mhn-header *,body.mhn-std .mhn-header *::before,body.mhn-std .mhn-header *::after{box-sizing:border-box}
+body.mhn-std .mhn-header-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;height:74px;min-height:0;gap:16px;position:relative}
+body.mhn-std .mhn-wrap{width:100%;max-width:calc(var(--std-w) + var(--std-pad)*2);margin:0 auto;padding:0 var(--std-pad);box-sizing:border-box}
+body.mhn-std .mhn-brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--std-p700);font-family:var(--std-serif);font-weight:700;font-size:21px;line-height:1.1}
+body.mhn-std .mhn-brand img{width:52px;height:52px;display:block;max-width:100%}
+body.mhn-std .mhn-nav{display:flex;flex-direction:row;flex-wrap:nowrap;align-items:center;gap:22px;background:transparent;border-radius:0;padding:0;position:static;top:auto;left:auto;right:auto;z-index:auto;width:auto}
+body.mhn-std .mhn-nav a{font-family:var(--std-sans);font-weight:600;font-size:17px;line-height:1.6;color:var(--std-ink);text-decoration:none;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;min-height:0;white-space:nowrap;text-align:start}
+body.mhn-std .mhn-nav a:hover{color:var(--std-p700);background:transparent}
+body.mhn-std .mhn-nav a[aria-current="page"]{color:var(--std-p700);background:transparent;box-shadow:none}
+body.mhn-std .mhn-nav a:focus-visible,body.mhn-std .mhn-menu:focus-visible{outline:3px solid var(--std-p700);outline-offset:2px;box-shadow:none}
+body.mhn-std .mhn-lang span{color:var(--std-p300);margin:0 2px;font-weight:600}
+body.mhn-std .mhn-nav a.mhn-btn--donate,body.mhn-std .mhn-nav a.mhn-btn--donate:hover,body.mhn-std .mhn-nav a.mhn-btn--donate[aria-current="page"]{background:var(--std-p900) !important;color:#fff !important;border-radius:6px !important;padding:12px 18px !important;min-height:0;font-size:16px;font-weight:600 !important;letter-spacing:normal;display:inline;align-items:normal;justify-content:normal;gap:normal;margin:0 !important;width:auto;height:auto;box-shadow:none;transition:all 0s ease 0s}
+body.mhn-std .mhn-nav a.mhn-btn--donate::before,body.mhn-std .mhn-nav a.mhn-btn--donate::after{content:none;display:inline}
+body.mhn-std .mhn-menu{display:none;position:static;flex:none;width:auto;height:auto;margin:0;font:700 16px var(--std-sans);line-height:normal;background:#fff;border:2px solid var(--std-p700);color:var(--std-p700);border-radius:6px;padding:9px 14px;cursor:pointer;align-items:normal;justify-content:normal;flex-shrink:1}
+body.mhn-std .mhn-menu::before,body.mhn-std .mhn-menu::after{content:none;display:inline}
+@media (max-width:1100px){
+  body.mhn-std .mhn-nav{display:none}
+  body.mhn-std.mhn-nav-open .mhn-nav{display:flex;flex-direction:column;align-items:stretch;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--std-line);padding:8px 20px 16px;gap:2px;z-index:50;width:auto}
+  body.mhn-std.mhn-nav-open .mhn-nav a{padding:12px 4px;border-top:1px solid var(--std-line)}
+  body.mhn-std .mhn-menu{display:inline-flex}
+  body.mhn-std .mhn-nav a.mhn-btn--donate{text-align:center;margin-top:8px !important}
+}
+@media (max-width:760px){
+  body.mhn-std{--std-pad:20px}
+  body.mhn-std .mhn-header-bar{height:70px}
+  body.mhn-std .mhn-brand{font-size:17px}
+  body.mhn-std .mhn-brand img{width:44px;height:44px}
+}

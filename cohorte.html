@@ -28,6 +28,10 @@
 <meta content="https://maryshandsnetwork.org/assets/logo-full.png" name="twitter:image"/>
 <link href="./colors_and_type.css?v=20261119m" rel="stylesheet"/>
 <link rel="stylesheet" href="./site.css?v=20261119m">
+<link rel="stylesheet" href="./chrome.css?v=20261202f">
+<link rel="stylesheet" href="./training-nav.css?v=20261202i">
+<script>document.documentElement.classList.add("tn-js")</script>
+<noscript><style>.tn-tablist{display:none !important}.tn-tabpanel{display:block !important}</style></noscript>
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 <script src="./mobile-nav.js?v=20261119m" defer></script>
 <style>
@@ -235,22 +239,24 @@
 </style><!-- Metricool tracking -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"d8d3c46a1618fd16101a331dfbfb19dd"})});</script>
 <style>/* Interim: grey out links to pages not yet translated to Spanish */
-a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([href="para-familias.html"]):not([href="quienes-somos.html"]):not([href="donar.html"]):not([href="entrenamiento.html"]):not([href="cohorte.html"]):not([href="tienda.html"]):not([href="linea-de-doulas.html"]):not([href="vision-de-parto.html"]):not([href="duelo.html"]):not([href="voluntariado.html"]):not([href="aliados-comunitarios.html"]):not([href="contacto.html"]):not([href="gala.html"]):not([href="portal.html"]):not([href="carreras.html"]){pointer-events:none;opacity:0.45;cursor:default}</style>
+a[href$=".html"]:not(.lang-toggle):not(.mhn-lang):not(.brand):not([href="inicio.html"]):not([href="para-familias.html"]):not([href="quienes-somos.html"]):not([href="donar.html"]):not([href="entrenamiento.html"]):not([href="cohorte.html"]):not([href="tienda.html"]):not([href="linea-de-doulas.html"]):not([href="vision-de-parto.html"]):not([href="duelo.html"]):not([href="voluntariado.html"]):not([href="aliados-comunitarios.html"]):not([href="contacto.html"]):not([href="gala.html"]):not([href="portal.html"]):not([href="carreras.html"]){pointer-events:none;opacity:0.45;cursor:default}</style>
 <script src="./ticker.js?v=20261201a" defer></script>
+<script src="./training-nav.js?v=20261202i" defer></script>
 </head>
-<body>
+<body class="mhn-std tn-page">
 <a class="mhn-skip" href="#main">Skip to content</a>
 <header class="mhn-header">
   <div class="mhn-wrap mhn-header-bar">
     <a class="mhn-brand" href="inicio.html">
       <img src="./assets/logo-seal-96.png" alt="Mary's Hands Network" width="52" height="52">
-      <span>Mary's Hands Network</span>
+      <span>Mary's Hands<br>Network</span>
     </a>
     <button class="mhn-menu" type="button" aria-expanded="false" aria-controls="site-nav" data-open="Menú" data-close="Cerrar">Menú</button>
     <nav id="site-nav" class="mhn-nav" aria-label="Primary">
       <a href="quienes-somos.html">Quiénes somos</a>
       <a href="para-familias.html">Para familias</a>
-      <a href="entrenamiento.html">Capacitación</a>
+      <a href="entrenamiento.html" aria-current="page">Capacitación</a>
+      <a href="gala.html">Gala</a>
       <a href="contacto.html">Contacto</a>
       <a href="index.html" class="mhn-lang" lang="en" title="English" aria-label="Switch to English">ESP<span>/</span>ENG</a>
       <a href="portal.html">Portal de Doulas</a>
@@ -260,7 +266,7 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 </header>
 
 <!-- ANIMATED JULY COHORT BANNER (above nav, full bleed) -->
-<div class="page" data-screen-label="Cohorte">
+<div class="page" id="main" tabindex="-1" data-screen-label="Cohorte">
 <style>
   /* Cohort hero, info LEFT, stacked logos RIGHT */
   .cohort-hero{padding:32px 48px 24px;max-width:1200px !important;margin:0 auto}
@@ -302,11 +308,12 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     .cohort-hero-info h1{font-size:28px}
   }
 </style>
+<div class="tn-flow">
 <section class="hero cohort-hero">
 <div class="cohort-hero-grid">
   <div class="cohort-hero-info">
-    <div class="eyebrow">Próxima capacitación de doula de parto &middot; Cohorte Tau &middot; Nuestra 19.ª cohorte de doula de parto</div>
-    <h1 class="t">Capacitación de Doula de Parto.<em>Cohorte Tau &middot; 15&ndash;20 de febrero, 2027 &middot; día presencial en Baton Rouge, Louisiana</em></h1>
+    <div class="eyebrow">Próxima capacitación de doula de parto &middot; Cohorte Tau &middot; Nuestra 20.ª cohorte de doula de parto</div>
+    <h1 class="t">Capacitación de Doula de Parto.<em>Cohorte Tau &middot; 15 a 20 de febrero, 2027 &middot; día presencial en Baton Rouge, Louisiana</em></h1>
     <p class="lede">Una capacitación de doula de parto de cinco días aprobada por ICEA. Cuatro noches en vivo en línea más un día completo presencial. Cuarenta horas de capacitación en total: 24 horas de contacto en vivo más 16 horas de trabajo previo independiente, con mentoría y apoyo continuo de la red durante todo tu tiempo como voluntaria. Becas de la vía de voluntariado disponibles.</p>
 
     <!-- KEY DATES strip -->
@@ -318,23 +325,8 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
       </div>
       <div class="kd">
         <span class="kd-lbl">Entrevistas de beca</span>
-        <span class="kd-date">Mar&ndash;jue, 12&ndash;14 y 19&ndash;21 ene, 2027</span>
-        <span class="kd-sub">9 AM&ndash;5 PM CST</span>
-      </div>
-      <div class="kd">
-        <span class="kd-lbl">Aviso de aceptación de beca</span>
-        <span class="kd-date">Lun, 25 ene, 2027</span>
-        <span class="kd-sub">Decisiones por correo</span>
-      </div>
-      <div class="kd">
-        <span class="kd-lbl">Cierre de inscripción al curso</span>
-        <span class="kd-date">Vie, 29 ene, 2027</span>
-        <span class="kd-sub">5:00 PM CST</span>
-      </div>
-      <div class="kd">
-        <span class="kd-lbl">Se abre Canvas</span>
-        <span class="kd-date">Lun, 1 feb, 2027</span>
-        <span class="kd-sub">El trabajo previo vence el vie, 12 feb a las 11:59 PM CST</span>
+        <span class="kd-date"><span class="kd-when">Mar a jue</span><span class="kd-range">12 a 14 y<br>19 a 21 ene, 2027</span></span>
+        <span class="kd-sub">9 AM a 5 PM CST</span>
       </div>
       <div class="kd">
         <span class="kd-lbl">Inicio de clases</span>
@@ -349,40 +341,11 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 
     <p class="helper-line">¿Eres nueva aquí? <a href="entrenamiento.html">Comienza con nuestra Educación y capacitación</a></p>
   </div>
-
-  <aside class="cohort-hero-logos" aria-label="Aliados de la cohorte">
-    <div class="partner-eyebrow">En alianza con</div>
-    <a class="logo-link" href="https://icea.org/" target="_blank" rel="noopener" title="International Childbirth Education Association">
-      <img src="./assets/sponsors/icea.png" alt="ICEA &mdash; International Childbirth Education Association">
-      <span class="logo-cap">Currículo aprobado por ICEA</span>
-    </a>
-    <a class="logo-link" href="https://labluefoundation.org/" target="_blank" rel="noopener" title="Louisiana Blue Foundation">
-      <img src="./assets/sponsors/labluefoundation.jpg" alt="Louisiana Blue Foundation" style="border-radius:6px">
-      <span class="logo-cap">Louisiana Blue Foundation<br>aliado financiador</span>
-    </a>
-    <div class="logo-link" title="Love One Louisiana Foundation">
-      <span style="display:flex;align-items:center;justify-content:center;min-height:64px;font-family:var(--mhn-font-serif);font-weight:700;font-size:19px;line-height:1.15;color:var(--mhn-purple-700);text-align:center">Love One<br>Louisiana</span>
-      <span class="logo-cap">Love One Louisiana Foundation<br>aliado financiador</span>
-    </div>
-  </aside>
 </div>
 </section>
 
-<!-- TOP PHOTO STRIP &mdash; two horizontal classroom + graduation shots that fit the wide frames -->
-<section class="top-photos" style="padding:8px 48px 24px;max-width:1180px;margin:0 auto">
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
-    <figure style="margin:0;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(94,55,108,0.18);border:5px solid #fff;background:#fff">
-      <img src="./assets/photos/cohort-graduation-2025.jpg" alt="Cohorte de doulas de MHN graduándose al completar la capacitación" style="width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block">
-      <figcaption style="position:absolute;bottom:16px;left:16px;background:rgba(255,255,255,0.94);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-family:var(--mhn-font-serif);font-style:italic;font-size:15px;color:var(--mhn-purple-700);font-weight:700">Una cohorte que se gradúa</figcaption>
-    </figure>
-    <figure style="margin:0;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(94,55,108,0.18);border:5px solid #fff;background:#fff">
-      <img src="./assets/photos/cohort-graduation-may-2026.jpg" alt="La cohorte más reciente de MHN en su graduación, mayo 2026" style="width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block">
-      <figcaption style="position:absolute;bottom:16px;left:16px;background:rgba(255,255,255,0.94);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-family:var(--mhn-font-serif);font-style:italic;font-size:15px;color:var(--mhn-purple-700);font-weight:700">Graduación de mayo 2026</figcaption>
-    </figure>
-  </div>
-</section>
 <style>@media(max-width:760px){.top-photos{padding:6px 20px 18px !important}.top-photos > div{grid-template-columns:1fr !important}}</style>
-<section class="program" style="background:linear-gradient(180deg, var(--mhn-purple-50) 0%, #fff 100%);padding-top:32px">
+<section class="program tn-summary" style="background:linear-gradient(180deg, var(--mhn-purple-50) 0%, #fff 100%);padding-top:32px">
 <style>
   /* Larger, more prominent schedule (May 17 2026 refresh) */
   .sched--big{padding:36px 36px 32px !important}
@@ -405,31 +368,248 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     .sched--big .sched-date{font-size:18px !important}
   }
 </style>
-<div class="sched sched--big">
-<h3>1&ndash;20 de febrero, 2027 &middot; Trabajo previo + cinco días de clase</h3>
+
+<aside class="price-card">
+
+<div class="tn-price-lead">
+<div class="p">$2,000</div>
+<div class="pl">Valor del curso</div>
+</div>
+<ul class="tn-tiers" aria-label="Lo que pagas"><li><span>Beca completa</span><strong>$0</strong></li><li><span>Beca parcial</span><strong>$750</strong></li><li><span>Pago propio</span><strong>$1,500</strong></li></ul>
+
+
+
+
+<div class="tn-price-cta">
+<a class="mhn-btn" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener" style="background:#85571F;color:#fff;border:1px solid #85571F;width:100%;box-sizing:border-box;justify-content:center;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 18px rgba(133,87,31,0.28);transition:all 0.15s">Inscríbete</a>
+</div>
+<div class="tn-price-note">
+<div style="margin:14px 0;padding:12px 16px;background:var(--mhn-warm-50);border-radius:10px;border-left:3px solid var(--mhn-warm-700);text-align:center">
+  <p style="margin:0;font-size:14px;color:var(--mhn-ink);line-height:1.5"><strong style="color:#85571F">Becas disponibles.</strong> Ver <a class="tn-more" href="#scholarships">Costo y becas</a> para todos los detalles.</p>
+</div>
+<p class="tn-fee-line">Cuota de solicitud de $50, se paga al final de la solicitud.</p>
+</div>
+</aside>
+</section>
+<div class="tn-tabs" data-prev="Anterior" data-next="Siguiente" data-more-left="Más pestañas" data-more-right="Más pestañas">
+<div class="tn-tablist-wrap">
+<div class="tn-tablist-scroll">
+<div class="tn-tablist" role="tablist" aria-label="Detalles de la clase">
+<button type="button" class="tn-tab" role="tab" id="tab-schedule" aria-controls="panel-schedule" aria-selected="true" tabindex="0" data-hash="schedule">Calendario</button>
+<button type="button" class="tn-tab" role="tab" id="tab-requirements" aria-controls="panel-requirements" aria-selected="false" tabindex="-1" data-hash="requirements">Requisitos</button>
+<button type="button" class="tn-tab" role="tab" id="tab-how-to-apply" aria-controls="panel-how-to-apply" aria-selected="false" tabindex="-1" data-hash="how-to-apply">Cómo solicitar</button>
+<button type="button" class="tn-tab" role="tab" id="tab-scholarships" aria-controls="panel-scholarships" aria-selected="false" tabindex="-1" data-hash="scholarships">Costo y becas</button>
+<button type="button" class="tn-tab" role="tab" id="tab-whats-included" aria-controls="panel-whats-included" aria-selected="false" tabindex="-1" data-hash="whats-included">Qué incluye</button>
+<button type="button" class="tn-tab" role="tab" id="tab-stories" aria-controls="panel-stories" aria-selected="false" tabindex="-1" data-hash="stories">Historias y fotos</button>
+<button type="button" class="tn-tab" role="tab" id="tab-policies" aria-controls="panel-policies" aria-selected="false" tabindex="-1" data-hash="policies">Políticas</button>
+<button type="button" class="tn-tab" role="tab" id="tab-after-training" aria-controls="panel-after-training" aria-selected="false" tabindex="-1" data-hash="after-training">Después de la capacitación</button>
+</div>
+</div>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-schedule" aria-labelledby="tab-schedule" tabindex="0" data-aliases="schedule tn-schedule tn-learn"><span id="schedule"></span>
+<div class="sched sched--big" id="tn-schedule">
+<h2 class="tn-panel-title tn-panel-title--dup">Calendario día por día</h2>
+<p class="tn-panel-title--dup">Trabajo previo, 4 noches en vivo en línea y 1 día presencial</p>
+
+<h3>1 a 20 de febrero, 2027 &middot; Trabajo previo + cinco días de clase</h3>
 <p class="sched-meta">Formato híbrido: <strong>trabajo previo a tu ritmo</strong> + <strong>4 noches en vivo en línea por Microsoft Teams</strong> + <strong>1 día presencial</strong> en YWCA Greater Baton Rouge</p>
 <p class="sched-meta">40 horas de capacitación en total (24 horas de contacto en vivo + 16 independientes) &middot; currículo aprobado por ICEA &middot; calificación Aprobado/Reprobado</p>
 <div class="sched-format-pill">Híbrido &middot; Trabajo previo + formato 4 + 1</div>
+<div class="tn-more-dates">
+  <h3 class="tn-more-dates-title">Otras fechas clave</h3>
+  <div class="tn-more-dates-grid">
+      <div class="kd">
+        <span class="kd-lbl">Aviso de aceptación de beca</span>
+        <span class="kd-date">Lun, 25 ene, 2027</span>
+        <span class="kd-sub">Decisiones por correo</span>
+      </div>
+      <div class="kd">
+        <span class="kd-lbl">Cierre de inscripción al curso</span>
+        <span class="kd-date">Vie, 29 ene, 2027</span>
+        <span class="kd-sub">5:00 PM CST</span>
+      </div>
+      <div class="kd">
+        <span class="kd-lbl">Se abre Canvas</span>
+        <span class="kd-date">Lun, 1 feb, 2027</span>
+        <span class="kd-sub">Comienza el trabajo previo</span>
+      </div>
+      <div class="kd">
+        <span class="kd-lbl">Vencen los cuestionarios previos</span>
+        <span class="kd-date">Vie, 12 feb, 2027</span>
+        <span class="kd-sub">11:59 PM CST</span>
+      </div>
+  </div>
+</div>
+
 
 <style>
   .sched--big .sched-tag.tag-prework{background:#F4EAF7;color:#5E376C;border:1px solid var(--mhn-purple-200)}
 </style>
 
-<div class="sched-row"><div class="sched-date">1&ndash;12 feb<small>Trabajo previo</small></div><div><div class="sched-title"><span class="sched-tag tag-prework">A tu ritmo</span>Trabajo previo en Canvas</div><div class="sched-desc">Canvas abre el lunes 1 de feb, 2027. El trabajo previo vence el 12 de feb a las 11:59 PM CST.</div></div></div>
-<div class="sched-row"><div class="sched-date">15 feb<small>Lunes</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 1 &middot; Fundamentos del cuidado doula</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST</div></div></div>
-<div class="sched-row"><div class="sched-date">16 feb<small>Martes</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 2 &middot; Fisiología del embarazo y complicaciones</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST</div></div></div>
-<div class="sched-row"><div class="sched-date">17 feb<small>Miércoles</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 3 &middot; Apoyo durante el parto</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST</div></div></div>
-<div class="sched-row"><div class="sched-date">18 feb<small>Jueves</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 4 &middot; Posparto, recién nacido y práctica profesional</div><div class="sched-desc">Microsoft Teams &middot; 5:30&ndash;8:00 PM CST</div></div></div>
-<div class="sched-row"><div class="sched-date">20 feb<small>Sábado</small></div><div><div class="sched-title"><span class="sched-tag tag-inperson">Presencial</span>Día presencial de habilidades prácticas</div><div class="sched-desc">YWCA Greater Baton Rouge &middot; 8:30 AM&ndash;4:30 PM CST &middot; Desayuno y almuerzo incluidos &middot; Evaluación de habilidades</div></div></div>
+<div class="sched-row"><div class="sched-date">1 a 12 feb<small>Trabajo previo</small></div><div><div class="sched-title"><span class="sched-tag tag-prework">A tu ritmo</span>Trabajo previo en Canvas</div><div class="sched-desc">Canvas abre el lunes 1 de feb, 2027. El trabajo previo vence el 12 de feb a las 11:59 PM CST.</div></div></div>
+<div class="sched-row"><div class="sched-date">15 feb<small>Lunes</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 1 &middot; Fundamentos del cuidado doula</div><div class="sched-desc">Microsoft Teams &middot; 5:30 a 8:00 PM CST</div></div></div>
+<div class="sched-row"><div class="sched-date">16 feb<small>Martes</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 2 &middot; Fisiología del embarazo y complicaciones</div><div class="sched-desc">Microsoft Teams &middot; 5:30 a 8:00 PM CST</div></div></div>
+<div class="sched-row"><div class="sched-date">17 feb<small>Miércoles</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 3 &middot; Apoyo durante el parto</div><div class="sched-desc">Microsoft Teams &middot; 5:30 a 8:00 PM CST</div></div></div>
+<div class="sched-row"><div class="sched-date">18 feb<small>Jueves</small></div><div><div class="sched-title"><span class="sched-tag tag-online">Virtual en vivo</span>Noche 4 &middot; Posparto, recién nacido y práctica profesional</div><div class="sched-desc">Microsoft Teams &middot; 5:30 a 8:00 PM CST</div></div></div>
+<div class="sched-row"><div class="sched-date">20 feb<small>Sábado</small></div><div><div class="sched-title"><span class="sched-tag tag-inperson">Presencial</span>Día presencial de habilidades prácticas</div><div class="sched-desc">YWCA Greater Baton Rouge &middot; 8:30 AM a 4:30 PM CST &middot; Desayuno y almuerzo incluidos &middot; Evaluación de habilidades</div></div></div>
+
 </div>
-<aside class="price-card">
-<div class="p">$2,000</div>
-<div class="pl">Valor del curso</div>
+<div class="acc-section-block" id="tn-learn"><h3 class="acc-section-title">Lo que aprenderás.</h3><div class="acc-section-body">
+<div class="obj">
+<div class="oitem"><h4>Fisiología del parto</h4><p>Etapas y fases del trabajo de parto, hormonas, las cinco P, umbrales de trabajo de parto activo de ACOG.</p></div>
+<div class="oitem"><h4>Medidas de confort</h4><p>Contrapresión, compresión de caderas, rebozo, trabajo con pelota de parto, acupresión, terapia con agua.</p></div>
+<div class="oitem"><h4>Entrevista a la clienta</h4><p>Escucha activa, tamizaje de determinantes sociales de la salud, marco BRAIN.</p></div>
+<div class="oitem"><h4>Cuidado del recién nacido</h4><p>Cambio de pañal, alimentación con biberón a ritmo, sacar los gases, método rebath, masaje del recién nacido.</p></div>
+<div class="oitem"><h4>Alcance de la práctica</h4><p>Dónde comienza y termina el rol de la doula. Cómo mantenerte en tu lugar, con gracia.</p></div>
+<div class="oitem"><h4>Salud mental posparto</h4><p>Trastornos del estado de ánimo perinatal, psicosis posparto, escalamiento informado por el trauma.</p></div>
+</div>
+</div></div>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-requirements" aria-labelledby="tab-requirements" tabindex="0" data-aliases="requirements tn-requirements"><span id="requirements"></span>
+<div class="acc-section-block" id="tn-requirements"><h3 class="acc-section-title">Requisitos previos.</h3><div class="acc-section-body">
+<p style="margin:0 0 12px;font-size:17px;color:var(--mhn-ink-soft);line-height:1.6"><strong>No se requiere experiencia previa en trabajo de parto.</strong> Si sientes el llamado de acompañar a las familias durante el embarazo, el parto y las primeras semanas de la crianza, este es tu lugar. Para inscribirte debes:</p>
+<ul style="margin:0;padding-left:22px;font-size:17px;line-height:1.7;color:var(--mhn-ink-soft)">
+<li>Tener al menos 18 años de edad</li>
+<li>Completar el trabajo previo en Canvas antes de la Noche 1. Canvas abre el lunes 1 de feb, 2027, y el trabajo previo vence el 12 de feb a las 11:59 PM CST</li>
+<li>Tener internet confiable más una computadora o tableta con cámara y micrófono</li>
+<li>Comprometerte a asistir a las cinco sesiones en vivo (todas las sesiones son obligatorias)</li>
+</ul>
+</div></div>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-how-to-apply" aria-labelledby="tab-how-to-apply" tabindex="0" data-aliases="how-to-apply">
+<section class="how-apply" id="how-to-apply">
+<style>
+.how-apply{padding:22px 48px 8px}
+.how-apply-wrap{max-width:1180px;margin:0 auto;background:#fff;border:1.5px solid #E8D5BD;border-radius:16px;padding:22px 26px}
+.how-apply h2{font-family:var(--mhn-font-serif);font-size:28px;color:var(--mhn-purple-700);margin:0 0 12px;font-weight:700;font-style:normal}
+.how-apply ol{margin:0 0 12px;padding-left:22px;font-size:16.5px;line-height:1.55;color:var(--mhn-ink);font-style:normal}
+.how-apply li{margin:0 0 6px}
+.how-apply ul{margin:6px 0 0;padding-left:20px}
+.how-apply p{margin:0 0 8px;font-size:16.5px;line-height:1.5;color:var(--mhn-ink-soft);font-style:normal}
+.how-apply p:last-child{margin:0}
+@media(max-width:760px){.how-apply{padding:18px 20px 4px}.how-apply-wrap{padding:18px}}
+</style>
+<div class="how-apply-wrap"><h2>Cómo solicitar</h2>
+<ol>
+<li>Completa la solicitud.</li>
+<li>Quienes solicitan beca suben una declaración personal de 1 a 2 páginas y una foto profesional.
+<ul>
+<li>¿Por qué quieres servir como doula?</li>
+<li>¿Por qué quieres esta capacitación?</li>
+<li>¿A qué comunidad servirías?</li>
+<li>¿Qué experiencia vivida te sostiene?</li>
+</ul>
+</li>
+<li>Firma los acuerdos.</li>
+<li>Paga la cuota de solicitud de $50, no reembolsable, con el enlace de PayPal en la última página de la solicitud, antes de enviarla. Si no pagas en ese momento, te enviaremos por correo un enlace de pago en un plazo de 24 horas. No revisamos solicitudes hasta que se pague la cuota de $50.</li>
+<li>Después de que se pague tu cuota de $50, nuestro equipo te enviará por correo un enlace para programar tu entrevista de 15 a 20 minutos.</li>
+</ol>
+<p>Las decisiones se envían por correo el lun, 25 de ene de 2027. El saldo de matrícula de la beca parcial ($750) se paga después de la aceptación.</p>
+<p>Quienes pagan por su cuenta omiten los pasos 2 y 5.</p>
 
-<div style="margin:18px 0 8px;padding-top:14px;border-top:1px solid rgba(255,255,255,0.18)">
-  <div style="font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-200);font-weight:700;margin-bottom:10px">Qué incluye</div>
+</div>
+</section>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-scholarships" aria-labelledby="tab-scholarships" tabindex="0" data-aliases="scholarships">
+<section class="sch-section" id="scholarships">
+<div class="sch-wrap">
+  <div class="sch-head">
+    <span class="eyebrow">Becas e inscripción con pago propio</span>
+    <h2>Cómo solicitar la cohorte.</h2>
+    <p style="font-style:normal">La única forma de unirse a la red de doulas voluntarias de Mary's Hands Network es a través de nuestro programa de becas.</p>
+    <p>En la solicitud, seleccionarás tu tipo de inscripción y el formulario se ajustará en consecuencia. Hay becas disponibles en dos niveles, o puedes inscribirte como participante con pago propio.</p>
+  </div>
 
-  <!-- Materials photo strip &mdash; the books trainees actually receive -->
+  <!-- Application fee + Self-Pay callout -->
+  <div style="background:#fff;border:1.5px solid #E8D5BD;border-radius:14px;padding:20px 26px;max-width:980px;margin:0 auto 24px;box-shadow:0 4px 14px rgba(133,87,31,0.10)">
+    <div style="font-family:var(--mhn-font-serif);font-size:20px;color:var(--mhn-purple-700);font-weight:700;margin-bottom:6px">Paga la <strong>cuota de solicitud de $50</strong>, no reembolsable, con el enlace de PayPal en la última página de la solicitud, antes de enviarla.</div>
+    <p style="margin:0;font-size:17px;color:var(--mhn-ink-soft);line-height:1.55">Si no pagas en ese momento, te enviaremos por correo un enlace de pago en un plazo de 24 horas. No revisamos solicitudes hasta que se pague la cuota de $50.</p>
+  </div>
+
+  
+  <div class="tn-shared-req">
+    <h3 class="tn-shared-req-title">Qué se requiere para solicitar</h3>
+    <ul>
+      <li><strong>Solicitud de la cohorte</strong> con la sección de beca completada</li>
+      <li><strong>Declaración personal</strong>, de 1 a 2 páginas: por qué quieres servir como doula, por qué quieres esta capacitación, a qué comunidad servirías y cualquier experiencia vivida que te sostiene</li>
+      <li><strong>Foto profesional</strong> requerida para solicitantes de beca (subida con tu solicitud, se usa para tu perfil de doula cuando te unes a la red)</li>
+      <li><strong>Entrevista virtual</strong> con el comité de becas (15 a 20 minutos, programada después de la solicitud)</li>
+    </ul>
+  </div>
+<div class="sch-grid">
+    <!-- FULL SCHOLARSHIP -->
+    <div class="sch-card full">
+      <div class="price-row">
+        <div class="sch-price">$0<small>Tú pagas</small></div>
+        <span class="sch-value"><span class="sv-amt">$2,000</span><span class="sv-lbl">Valor de la beca</span></span>
+      </div>
+      <h3>Beca completa</h3>
+      <p class="sch-commit"><strong>compromiso de 2 años de servicio voluntario</strong> después de graduarte</p>
+
+<p class="sch-agreement"><strong>Acuerdo de Servicio firmado</strong> confirmando que entiendes el compromiso de 2 años de ser voluntaria con las familias de MHN después de completar la capacitación</p>
+
+
+
+      <p class="sch-req-label">Cómo es el compromiso de 2 años</p>
+      <ul>
+        <li>Este es tu tiempo de aprendizaje en servicio: obtienes experiencia práctica y mentoría junto a tu doula compañera de MHN, para que nunca sirvas sola.</li>
+        <li>Atender un mínimo de 2 familias por año, apoyando a los equipos durante el compromiso de dos años (la mayoría de las graduadas apoyan de 3 a 6 en total)</li>
+        <li>Tener oportunidades de completar los requisitos de partos y la educación continua hacia la certificación ICEA</li>
+        <li>Comunicarte abiertamente con tu Coordinadora de Voluntarias sobre tu disponibilidad</li>
+      </ul>
+
+      <div class="sch-note">Los materiales (libro de texto, cuaderno, Guía de Campo, comidas) están incluidos sin importar el nivel de matrícula.</div>
+
+    </div>
+
+    <!-- PARTIAL SCHOLARSHIP -->
+    <div class="sch-card">
+      <div class="price-row">
+        <div class="sch-price">$750<small>Tú pagas</small></div>
+      </div>
+      <h3>Beca parcial</h3>
+      <p class="sch-commit"><strong>compromiso de 1 año de servicio voluntario</strong> después de graduarte</p>
+
+<p class="sch-agreement"><strong>Acuerdo de Servicio firmado</strong> confirmando el compromiso de 1 año de ser voluntaria con las familias de MHN</p>
+
+
+
+      <p class="sch-req-label">Cómo es el compromiso de 1 año</p>
+      <ul>
+        <li>Atender un mínimo de 2 y hasta 6 familias durante tu año de servicio, trabajando junto a tu doula compañera de MHN</li>
+        <li>Tener oportunidades de mantener la educación continua durante el año de servicio</li>
+      </ul>
+
+      <div class="sch-note">El saldo de la matrícula ($750) se paga después de la aceptación. Hay planes de pago disponibles; pregunta en tu solicitud.</div>
+
+    </div>
+  </div>
+
+  <!-- Self-Pay Registration card -->
+  <div style="margin-top:22px;background:linear-gradient(135deg,#F4EAF7 0%,#EFE0F2 100%);border:1.5px solid var(--mhn-purple-200);border-radius:18px;padding:24px 28px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;max-width:980px;margin-left:auto;margin-right:auto">
+    <div>
+      <div style="font-size:12.5px;letter-spacing:0.2em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;margin-bottom:6px">¿No vas a solicitar beca?</div>
+      <h3 style="font-family:var(--mhn-font-serif);font-size:21px;color:var(--mhn-purple-700);margin:0 0 6px;font-weight:700;letter-spacing:-0.005em">Inscripción con pago propio</h3>
+      <p style="margin:0;font-size:15px;color:var(--mhn-ink-soft);line-height:1.55">La matrícula con pago propio es de <strong>$1,500</strong> (valor del curso: $2,000). Materiales, comidas y certificado incluidos. Sin compromiso de servicio. Recibirás un enlace de pago por correo dentro de 24 horas de enviar el formulario de pago propio.</p>
+    </div>
+    <a href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener" style="background:#5E376C;color:#fff;text-decoration:none;padding:14px 24px;border-radius:999px;font-weight:800;font-size:14.5px;letter-spacing:0.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 6px 18px rgba(94,55,108,0.28);transition:transform 0.15s, box-shadow 0.15s">Formulario de pago propio</a>
+  </div>
+
+  <!-- Deadline banner -->
+  <div class="sch-deadline-banner">
+    <div class="dl-msg">
+      <strong>Las solicitudes de beca cierran el domingo 10 de enero de 2027 a las 11:59 PM CST</strong>
+      Entrevistas mar a jue, 12 a 14 ene y 19 a 21 ene &middot; aviso de aceptación lun, 25 ene &middot; la inscripción al curso cierra vie, 29 ene a las 5:00 PM CST
+    </div>
+    <a class="sch-apply" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener">Comienza tu solicitud</a>
+  </div>
+</div>
+</section>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-whats-included" aria-labelledby="tab-whats-included" tabindex="0" data-aliases="whats-included tn-included"><span id="whats-included"></span>
+<div class="tn-included" id="tn-included">
+<h2 class="tn-panel-title">Qué incluye</h2>
+<!-- Materials photo strip &mdash; the books trainees actually receive -->
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px">
     <figure style="margin:0;background:#fff;border-radius:8px;padding:6px;box-shadow:0 4px 12px rgba(0,0,0,0.18)">
       <img src="./assets/photos/data-driven-doula.jpg" alt="Portada del libro de texto Data-Driven Doula" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;display:block">
@@ -467,201 +647,25 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     <li>Certificado de capacitación</li>
   </ul>
 </div>
-
-<div style="margin:14px 0;padding:12px 16px;background:var(--mhn-warm-50);border-radius:10px;border-left:3px solid var(--mhn-warm-700);text-align:center">
-  <p style="margin:0;font-size:14px;color:var(--mhn-ink);line-height:1.5"><strong style="color:#85571F">Becas según necesidad disponibles.</strong> Ver todos los detalles abajo.</p>
 </div>
-
-<a class="mhn-btn" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener" style="background:#85571F;color:#fff;border:1px solid #85571F;width:100%;box-sizing:border-box;justify-content:center;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 18px rgba(133,87,31,0.28);transition:all 0.15s">Inscríbete</a>
-<p style="margin:10px 0 0;font-size:12.5px;color:rgba(255,255,255,0.85);font-style:normal;text-align:center;font-family:var(--mhn-font-serif);line-height:1.5">Abre nuestro formulario de solicitud en una pestaña nueva.<br>Paga la <strong style="color:#FFD7A8">cuota de solicitud de $50</strong>, no reembolsable, con el enlace de PayPal en la última página de la solicitud, antes de enviarla. Si no pagas en ese momento, te enviaremos por correo un enlace de pago en un plazo de 24 horas. No revisamos solicitudes hasta que se pague la cuota de $50.</p>
-</aside>
+<div class="tn-tabpanel" role="tabpanel" id="panel-stories" aria-labelledby="tab-stories" tabindex="0" data-aliases="stories tn-stories">
+<h2 class="tn-panel-title tn-panel-title--dup">Historias de graduadas y fotos</h2>
+<p class="tn-panel-title--dup">Lo que dicen las graduadas y cómo es la capacitación</p>
+<span id="stories"></span>
+<div id="tn-stories">
+<!-- TOP PHOTO STRIP &mdash; two horizontal classroom + graduation shots that fit the wide frames -->
+<section class="top-photos" style="padding:8px 48px 24px;max-width:1180px;margin:0 auto">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+    <figure style="margin:0;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(94,55,108,0.18);border:5px solid #fff;background:#fff">
+      <img src="./assets/photos/cohort-graduation-2025.jpg" alt="Cohorte de doulas de MHN graduándose al completar la capacitación" style="width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+      <figcaption style="position:absolute;bottom:16px;left:16px;background:rgba(255,255,255,0.94);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-family:var(--mhn-font-serif);font-style:italic;font-size:15px;color:var(--mhn-purple-700);font-weight:700">Una cohorte que se gradúa</figcaption>
+    </figure>
+    <figure style="margin:0;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px rgba(94,55,108,0.18);border:5px solid #fff;background:#fff">
+      <img src="./assets/photos/cohort-graduation-may-2026.jpg" alt="La cohorte más reciente de MHN en su graduación, mayo 2026" style="width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+      <figcaption style="position:absolute;bottom:16px;left:16px;background:rgba(255,255,255,0.94);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-family:var(--mhn-font-serif);font-style:italic;font-size:15px;color:var(--mhn-purple-700);font-weight:700">Graduación de mayo 2026</figcaption>
+    </figure>
+  </div>
 </section>
-<section class="body" style="padding:16px 48px 32px;max-width:1200px;margin:0 auto">
-<div class="acc-group">
-<div class="acc-section-block"><h3 class="acc-section-title">Requisitos previos.</h3><div class="acc-section-body">
-<p style="margin:0 0 12px;font-size:17px;color:var(--mhn-ink-soft);line-height:1.6"><strong>No se requiere experiencia previa en trabajo de parto.</strong> Si sientes el llamado de acompañar a las familias durante el embarazo, el parto y las primeras semanas de la crianza, este es tu lugar. Para inscribirte debes:</p>
-<ul style="margin:0;padding-left:22px;font-size:17px;line-height:1.7;color:var(--mhn-ink-soft)">
-<li>Tener al menos 18 años de edad</li>
-<li>Completar el trabajo previo en Canvas antes de la Noche 1. Canvas abre el lunes 1 de feb, 2027, y el trabajo previo vence el 12 de feb a las 11:59 PM CST</li>
-<li>Tener internet confiable más una computadora o tableta con cámara y micrófono</li>
-<li>Comprometerte a asistir a las cinco sesiones en vivo (todas las sesiones son obligatorias)</li>
-</ul>
-</div></div>
-<div class="acc-section-block"><h3 class="acc-section-title">Lo que aprenderás.</h3><div class="acc-section-body"><div class="obj">
-<div class="oitem"><h4>Fisiología del parto</h4><p>Etapas y fases del trabajo de parto, hormonas, las cinco P, umbrales de trabajo de parto activo de ACOG.</p></div>
-<div class="oitem"><h4>Medidas de confort</h4><p>Contrapresión, compresión de caderas, rebozo, trabajo con pelota de parto, acupresión, terapia con agua.</p></div>
-<div class="oitem"><h4>Entrevista a la clienta</h4><p>Escucha activa, tamizaje de determinantes sociales de la salud, marco BRAIN.</p></div>
-<div class="oitem"><h4>Cuidado del recién nacido</h4><p>Cambio de pañal, alimentación con biberón a ritmo, sacar los gases, método rebath, masaje del recién nacido.</p></div>
-<div class="oitem"><h4>Alcance de la práctica</h4><p>Dónde comienza y termina el rol de la doula. Cómo mantenerte en tu lugar, con gracia.</p></div>
-<div class="oitem"><h4>Salud mental posparto</h4><p>Trastornos del estado de ánimo perinatal, psicosis posparto, escalamiento informado por el trauma.</p></div>
-</div></div></div>
-</div>
-</div>
-
-<!-- SCHOLARSHIP REQUIREMENTS -->
-<style>
-  .sch-section{padding:36px 48px;background:linear-gradient(180deg,#FFF5E1 0%,#FAEFE0 100%);border-top:1px solid #E8D5BD;border-bottom:1px solid #E8D5BD}
-  .sch-wrap{max-width:1180px;margin:0 auto}
-  .sch-head{text-align:center;max-width:760px;margin:0 auto 28px}
-  .sch-head .eyebrow{display:inline-block;font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:#85571F;font-weight:800;background:#fff;padding:6px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(133,87,31,0.12);margin-bottom:14px}
-  .sch-head h2{font-family:var(--mhn-font-serif);font-size:31px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
-  .sch-head p{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:17px;margin:0;line-height:1.55;text-wrap:pretty}
-  .sch-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-  .sch-card{background:#fff;border:1.5px solid #E8D5BD;border-radius:18px;padding:28px 30px;box-shadow:0 4px 18px rgba(133,87,31,0.10);display:flex;flex-direction:column}
-  .sch-card.full{border-color:#85571F;border-width:2px;position:relative;overflow:hidden}
-  .sch-card.full::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,#85571F,#B5824A,#85571F)}
-  .sch-card .price-row{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-bottom:14px;border-bottom:1px solid var(--mhn-line);margin-bottom:16px}
-  .sch-card .sch-price{font-family:var(--mhn-font-serif);font-size:48px;color:var(--mhn-purple-700);font-weight:700;letter-spacing:-0.02em;line-height:1}
-  .sch-card .sch-price small{font-family:var(--mhn-font-sans);font-size:13px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--mhn-ink-mute);display:block;margin-top:8px}
-  .sch-card .sch-value{display:flex;flex-direction:column;align-items:flex-end;text-align:right;background:linear-gradient(135deg,#FFF5E1 0%,#FCE7CB 100%);border:2px solid #B5824A;padding:10px 18px;border-radius:14px;box-shadow:0 4px 14px rgba(133,87,31,0.18);min-width:120px}
-  .sch-card .sch-value .sv-amt{font-family:var(--mhn-font-serif);font-size:32px;font-weight:800;color:#85571F;line-height:1;letter-spacing:-0.01em}
-  .sch-card .sch-value .sv-lbl{font-family:var(--mhn-font-sans);font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#85571F;font-weight:800;margin-top:4px}
-  .sch-card h3{font-family:var(--mhn-font-serif);font-size:22px;color:var(--mhn-purple-700);margin:0 0 10px;font-weight:700;letter-spacing:-0.005em}
-  .sch-card .sch-commit{font-family:var(--mhn-font-serif);font-style:italic;font-size:16px;color:var(--mhn-purple-500);margin:0 0 14px;line-height:1.5}
-  .sch-card .sch-commit strong{color:var(--mhn-purple-700);font-style:normal;font-weight:800}
-  .sch-card .sch-req-label{font-size:12.5px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;margin:0 0 10px}
-  .sch-card ul{margin:0 0 14px;padding-left:22px;font-size:15.5px;line-height:1.65;color:var(--mhn-ink-soft)}
-  .sch-card ul li{margin-bottom:6px}
-  .sch-card ul li::marker{color:#85571F}
-  .sch-card ul li strong{color:var(--mhn-ink)}
-  .sch-card .sch-note{margin-top:auto;padding:12px 14px;background:var(--mhn-paper-alt);border-radius:10px;font-size:13.5px;font-style:italic;color:var(--mhn-ink-soft);line-height:1.5}
-  .sch-deadline-banner{margin-top:24px;background:var(--mhn-purple-700);color:#fff;border-radius:14px;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;box-shadow:0 8px 22px rgba(94,55,108,0.25)}
-  .sch-deadline-banner .dl-msg{font-size:17.5px;line-height:1.45;color:#F1EDF3;flex:1;min-width:280px}
-  .sch-deadline-banner .dl-msg strong{color:#fff;font-family:var(--mhn-font-serif);font-size:20px;display:block;margin-bottom:4px}
-  .sch-deadline-banner a.sch-apply{background:#FFD7A8;color:#5E376C;font-weight:800;padding:11px 22px;border-radius:999px;text-decoration:none;font-size:14.5px;letter-spacing:0.04em;display:inline-flex;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(0,0,0,0.18);white-space:nowrap;transition:transform 0.15s, box-shadow 0.15s}
-  .sch-deadline-banner a.sch-apply:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.28)}
-  @media(max-width:760px){
-    .sch-section{padding:28px 22px}
-    .sch-grid{grid-template-columns:1fr}
-    .sch-card{padding:22px}
-    .sch-head h2{font-size:25px}
-  }
-</style>
-<section class="how-apply" id="how-to-apply">
-<style>
-.how-apply{padding:22px 48px 8px}
-.how-apply-wrap{max-width:1180px;margin:0 auto;background:#fff;border:1.5px solid #E8D5BD;border-radius:16px;padding:22px 26px}
-.how-apply h2{font-family:var(--mhn-font-serif);font-size:28px;color:var(--mhn-purple-700);margin:0 0 12px;font-weight:700;font-style:normal}
-.how-apply ol{margin:0 0 12px;padding-left:22px;font-size:16.5px;line-height:1.55;color:var(--mhn-ink);font-style:normal}
-.how-apply li{margin:0 0 6px}
-.how-apply ul{margin:6px 0 0;padding-left:20px}
-.how-apply p{margin:0 0 8px;font-size:16.5px;line-height:1.5;color:var(--mhn-ink-soft);font-style:normal}
-.how-apply p:last-child{margin:0}
-@media(max-width:760px){.how-apply{padding:18px 20px 4px}.how-apply-wrap{padding:18px}}
-</style>
-<div class="how-apply-wrap">
-<h2>Cómo solicitar</h2>
-<ol>
-<li>Completa la solicitud.</li>
-<li>Quienes solicitan beca suben una declaración personal de 1 a 2 páginas y una foto profesional.
-<ul>
-<li>¿Por qué quieres servir como doula?</li>
-<li>¿Por qué quieres esta capacitación?</li>
-<li>¿A qué comunidad servirías?</li>
-<li>¿Qué experiencia vivida te sostiene?</li>
-</ul>
-</li>
-<li>Firma los acuerdos.</li>
-<li>Paga la cuota de solicitud de $50, no reembolsable, con el enlace de PayPal en la última página de la solicitud, antes de enviarla. Si no pagas en ese momento, te enviaremos por correo un enlace de pago en un plazo de 24 horas. No revisamos solicitudes hasta que se pague la cuota de $50.</li>
-<li>Después de que se pague tu cuota de $50, nuestro equipo te enviará por correo un enlace para programar tu entrevista de 15 a 20 minutos.</li>
-</ol>
-<p>Las decisiones se envían por correo el lun, 25 de ene de 2027. El saldo de matrícula de la beca parcial ($750) se paga después de la aceptación.</p>
-<p>Quienes pagan por su cuenta omiten los pasos 2 y 5.</p>
-</div>
-</section>
-<section class="sch-section" id="scholarships">
-<div class="sch-wrap">
-  <div class="sch-head">
-    <span class="eyebrow">Becas e inscripción con pago propio</span>
-    <h2>Cómo solicitar la cohorte.</h2>
-    <p style="font-style:normal">La única forma de unirse a la red de doulas voluntarias de Mary's Hands Network es a través de nuestro programa de becas.</p>
-    <p>En la solicitud, seleccionarás tu tipo de inscripción y el formulario se ajustará en consecuencia. Hay becas según necesidad disponibles en dos niveles, o puedes inscribirte como participante con pago propio.</p>
-  </div>
-
-  <!-- Application fee + Self-Pay callout -->
-  <div style="background:#fff;border:1.5px solid #E8D5BD;border-radius:14px;padding:20px 26px;max-width:980px;margin:0 auto 24px;box-shadow:0 4px 14px rgba(133,87,31,0.10)">
-    <div style="font-family:var(--mhn-font-serif);font-size:20px;color:var(--mhn-purple-700);font-weight:700;margin-bottom:6px">Paga la <strong>cuota de solicitud de $50</strong>, no reembolsable, con el enlace de PayPal en la última página de la solicitud, antes de enviarla.</div>
-    <p style="margin:0;font-size:17px;color:var(--mhn-ink-soft);line-height:1.55">Si no pagas en ese momento, te enviaremos por correo un enlace de pago en un plazo de 24 horas. No revisamos solicitudes hasta que se pague la cuota de $50.</p>
-  </div>
-
-  <div class="sch-grid">
-    <!-- FULL SCHOLARSHIP -->
-    <div class="sch-card full">
-      <div class="price-row">
-        <div class="sch-price">$0<small>Tú pagas</small></div>
-        <span class="sch-value"><span class="sv-amt">$2,000</span><span class="sv-lbl">Valor de la beca</span></span>
-      </div>
-      <h3>Beca completa</h3>
-      <p class="sch-commit"><strong>compromiso de 2 años de servicio voluntario</strong> después de graduarte</p>
-
-      <p class="sch-req-label">Qué se requiere para solicitar</p>
-      <ul>
-        <li><strong>Solicitud de la cohorte</strong> con la sección de beca completada (ingresos, tamaño del hogar, dependientes)</li>
-        <li><strong>Declaración personal</strong>, de 1 a 2 páginas: por qué quieres servir como doula, a qué comunidad servirías y cualquier experiencia vivida que te sostiene</li>
-        <li><strong>Foto profesional</strong> (subida con tu solicitud; se usa para tu perfil de doula cuando te unes a la red)</li>
-        <li><strong>Entrevista virtual</strong> con el comité de becas (15&ndash;20 minutos, programada después de la solicitud)</li>
-        <li><strong>Acuerdo de Servicio firmado</strong> confirmando que entiendes el compromiso de 2 años de ser voluntaria con las familias de MHN después de completar la capacitación</li>
-      </ul>
-
-      <p class="sch-req-label">Cómo es el compromiso de 2 años</p>
-      <ul>
-        <li>Este es tu tiempo de aprendizaje en servicio: obtienes experiencia práctica y mentoría junto a tu doula compañera de MHN, para que nunca sirvas sola.</li>
-        <li>Atender un mínimo de 2 familias por año, apoyando a los equipos durante el compromiso de dos años (la mayoría de las graduadas apoyan de 3 a 6 en total)</li>
-        <li>Tener oportunidades de completar los requisitos de partos y la educación continua hacia la certificación ICEA</li>
-        <li>Comunicarte abiertamente con tu Coordinadora de Voluntarias sobre tu disponibilidad</li>
-      </ul>
-
-      <div class="sch-note">Los materiales (libro de texto, cuaderno, Guía de Campo, comidas) están incluidos sin importar el nivel de matrícula.</div>
-    </div>
-
-    <!-- PARTIAL SCHOLARSHIP -->
-    <div class="sch-card">
-      <div class="price-row">
-        <div class="sch-price">$750<small>Tú pagas</small></div>
-      </div>
-      <h3>Beca parcial</h3>
-      <p class="sch-commit"><strong>compromiso de 1 año de servicio voluntario</strong> después de graduarte</p>
-
-      <p class="sch-req-label">Qué se requiere para solicitar</p>
-      <ul>
-        <li><strong>Solicitud de la cohorte</strong> con la sección de beca completada</li>
-        <li><strong>Declaración personal</strong>, de 1 a 2 páginas: por qué quieres esta capacitación, a qué comunidad servirías y cualquier experiencia vivida que te sostiene</li>
-        <li><strong>Foto profesional</strong> (subida con tu solicitud; se usa para tu perfil de doula cuando te unes a la red)</li>
-        <li><strong>Entrevista virtual</strong> con el comité de becas (15&ndash;20 minutos, programada después de la solicitud)</li>
-        <li><strong>Acuerdo de Servicio firmado</strong> confirmando el compromiso de 1 año de ser voluntaria con las familias de MHN</li>
-      </ul>
-
-      <p class="sch-req-label">Cómo es el compromiso de 1 año</p>
-      <ul>
-        <li>Atender un mínimo de 2 y hasta 6 familias durante tu año de servicio, trabajando junto a tu doula compañera de MHN</li>
-        <li>Tener oportunidades de mantener la educación continua durante el año de servicio</li>
-      </ul>
-
-      <div class="sch-note">El saldo de la matrícula ($750) se paga después de la aceptación. Hay planes de pago disponibles; pregunta en tu solicitud.</div>
-    </div>
-  </div>
-
-  <!-- Self-Pay Registration card -->
-  <div style="margin-top:22px;background:linear-gradient(135deg,#F4EAF7 0%,#EFE0F2 100%);border:1.5px solid var(--mhn-purple-200);border-radius:18px;padding:24px 28px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;max-width:980px;margin-left:auto;margin-right:auto">
-    <div>
-      <div style="font-size:12.5px;letter-spacing:0.2em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;margin-bottom:6px">¿No vas a solicitar beca?</div>
-      <h3 style="font-family:var(--mhn-font-serif);font-size:21px;color:var(--mhn-purple-700);margin:0 0 6px;font-weight:700;letter-spacing:-0.005em">Inscripción con pago propio</h3>
-      <p style="margin:0;font-size:15px;color:var(--mhn-ink-soft);line-height:1.55">La matrícula con pago propio es de <strong>$1,500</strong> (valor del curso: $2,000). Materiales, comidas y certificado incluidos. Sin compromiso de servicio. Recibirás un enlace de pago por correo dentro de 24 horas de enviar el formulario de pago propio.</p>
-    </div>
-    <a href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener" style="background:#5E376C;color:#fff;text-decoration:none;padding:14px 24px;border-radius:999px;font-weight:800;font-size:14.5px;letter-spacing:0.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 6px 18px rgba(94,55,108,0.28);transition:transform 0.15s, box-shadow 0.15s">Formulario de pago propio</a>
-  </div>
-
-  <!-- Deadline banner -->
-  <div class="sch-deadline-banner">
-    <div class="dl-msg">
-      <strong>Las solicitudes de beca cierran el domingo 10 de enero de 2027 a las 11:59 PM CST</strong>
-      Entrevistas mar&ndash;jue, 12&ndash;14 ene y 19&ndash;21 ene &middot; aviso de aceptación lun, 25 ene &middot; la inscripción al curso cierra vie, 29 ene a las 5:00 PM CST
-    </div>
-    <a class="sch-apply" href="https://forms.monday.com/forms/ca1d4fbc14042eb290043defbd016330?r=use1" target="_blank" rel="noopener">Comienza tu solicitud</a>
-  </div>
-</div>
-</section>
-
 <!-- TESTIMONIALS -->
 <section class="cohort-testimonials" style="padding:36px 48px 24px;background:linear-gradient(180deg,var(--mhn-paper-alt),#fff)">
 <div style="max-width:1180px;margin:0 auto">
@@ -703,7 +707,6 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 </div>
 </div>
 </section>
-<style>@media (max-width:760px){.testimonial-grid{grid-template-columns:repeat(2,1fr) !important}}@media(max-width:480px){.testimonial-grid{grid-template-columns:1fr !important}}</style>
 
 <!-- TRAINING PHOTOS, 2 rows of 3 (the most striking 6) -->
 <section class="photo-gallery">
@@ -723,50 +726,21 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 <figure class="mhn-frame"><img src="./assets/photos/training-postpartum-lecture.jpg" alt="Una clase de apoyo posparto en curso"><figcaption>Clase de posparto</figcaption></figure>
 </div>
 </section>
-<!-- ATTENDANCE + REFUND POLICY (full, expanded) -->
-<section style="padding:24px 48px 0;max-width:1080px;margin:0 auto">
-<div style="background:#fff;border:1px solid var(--mhn-line);border-radius:14px;padding:24px 28px;box-shadow:var(--mhn-shadow-sm)">
-<h3 style="margin:0 0 14px;font-family:var(--mhn-font-sans);font-size:14px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800">Política de asistencia y reembolsos</h3>
+</div>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-policies" aria-labelledby="tab-policies" tabindex="0" data-aliases="policies tn-policies"><span id="policies"></span>
+<h2 class="tn-panel-title">Política de asistencia y reembolsos</h2>
+<div id="tn-policies">
 <div style="font-size:15px;line-height:1.65;color:var(--mhn-ink-soft)">
 <p style="margin:0 0 10px"><strong style="color:var(--mhn-purple-700)">La calificación es Aprobado/Reprobado.</strong> Completa todo el trabajo previo, asiste a las cinco sesiones en vivo (todas son obligatorias) y demuestra las habilidades requeridas ante la instructora. La evaluación de habilidades se realiza el día presencial. Si no apruebas, repetirás el curso completo.</p>
 <p style="margin:0"><strong style="color:var(--mhn-purple-700)">Reembolsos.</strong> Faltar a cualquier sesión sin una ausencia justificada requiere repetir el curso completo. Los reembolsos quedan a discreción de la administración en caso de emergencias médicas, familiares o profesionales documentadas.</p>
 </div>
 </div>
-</section>
+</div>
+<div class="tn-tabpanel" role="tabpanel" id="panel-after-training" aria-labelledby="tab-after-training" tabindex="0" data-aliases="after-training tn-after tn-cert tn-louisiana certification-pathway practicing-in-louisiana">
+<div id="tn-after">
+<h2 class="tn-panel-title tn-panel-title--dup">Después de la capacitación: tus próximos pasos</h2>
 
-<!-- =============================================================
-     AFTER TRAINING: YOUR NEXT STEPS
-     Big divider so it visually separates from the application info.
-     ============================================================= -->
-<style>
-  .after-divider{padding:40px 48px 0;max-width:1180px;margin:0 auto}
-  .after-divider .div-line{height:1px;background:linear-gradient(90deg, transparent 0%, var(--mhn-purple-200) 20%, var(--mhn-purple-200) 80%, transparent 100%);margin:0 0 32px}
-  .after-section{padding:0 48px 36px;max-width:1180px;margin:0 auto}
-  .after-section .after-head{text-align:center;max-width:720px;margin:0 auto 28px}
-  .after-section .after-eyebrow{display:inline-block;font-family:var(--mhn-font-sans);font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;background:var(--mhn-purple-50);padding:6px 16px;border-radius:999px;margin-bottom:14px}
-  .after-section h2{font-family:var(--mhn-font-serif);font-size:32px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
-  .after-section .after-lede{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:18px;line-height:1.55;margin:0;text-wrap:pretty}
-  .after-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:8px}
-  .after-card{background:#fff;border:1.5px solid var(--mhn-purple-200);border-radius:16px;padding:26px 28px;box-shadow:0 4px 16px rgba(94,55,108,0.08)}
-  .after-card .step-num{display:inline-block;font-family:var(--mhn-font-serif);font-size:14px;font-weight:800;letter-spacing:0.16em;color:var(--mhn-purple-500);background:var(--mhn-purple-50);padding:4px 12px;border-radius:999px;margin-bottom:12px}
-  .after-card h3{font-family:var(--mhn-font-serif);font-size:22px;color:var(--mhn-purple-700);margin:0 0 8px;font-weight:700;letter-spacing:-0.005em;line-height:1.2}
-  .after-card p{font-size:16.5px;line-height:1.65;color:var(--mhn-ink-soft);margin:0}
-  .after-card ul{margin:8px 0 0;padding-left:22px;font-size:16px;line-height:1.65;color:var(--mhn-ink-soft)}
-  .after-card ul li{margin-bottom:5px}
-  .after-link-row{margin-top:24px;background:linear-gradient(135deg,var(--mhn-purple-700),var(--mhn-purple-900));color:#fff;border-radius:16px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;box-shadow:0 8px 22px rgba(94,55,108,0.25)}
-  .after-link-row .alr-text{flex:1;min-width:280px}
-  .after-link-row .alr-eyebrow{font-size:13px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-200);font-weight:800;margin-bottom:4px}
-  .after-link-row h3{font-family:var(--mhn-font-serif);font-size:22px;color:#fff;margin:0 0 6px;font-weight:700;letter-spacing:-0.005em}
-  .after-link-row p{font-size:16px;color:#F1EDF3;margin:0;line-height:1.5}
-  .after-link-row a.alr-btn{background:#FFD7A8;color:#5E376C;font-weight:800;padding:13px 26px;border-radius:999px;text-decoration:none;font-size:15px;letter-spacing:0.05em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,0.18);transition:transform 0.15s, box-shadow 0.15s}
-  .after-link-row a.alr-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.28)}
-  @media(max-width:760px){
-    .after-divider, .after-section{padding-left:22px;padding-right:22px}
-    .after-grid{grid-template-columns:1fr}
-    .after-section h2{font-size:26px}
-  }
-</style>
-<div class="after-divider"><div class="div-line"></div></div>
 <section class="after-section" id="after-training">
   <div class="after-head">
     <span class="after-eyebrow">Después de la capacitación: tus próximos pasos</span>
@@ -815,22 +789,10 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     <a class="alr-btn" href="para-familias.html">Visita Para Familias</a>
   </div>
 </section>
+</div>
+<div id="tn-cert">
+<h2 class="tn-panel-title tn-panel-title--dup">Ruta a la certificación ICEA</h2>
 
-<!-- ICEA CERTIFICATION PATHWAY (moved beneath After Training per Madeline May 18 2026) -->
-<style>
-  .pathway-big{padding:32px 48px 16px;max-width:1180px;margin:0 auto}
-  .pathway-big .p-head{text-align:center;max-width:760px;margin:0 auto 28px}
-  .pathway-big .p-eyebrow{display:inline-block;font-family:var(--mhn-font-sans);font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;background:var(--mhn-purple-50);padding:6px 16px;border-radius:999px;margin-bottom:14px}
-  .pathway-big h2{font-family:var(--mhn-font-serif);font-size:32px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
-  .pathway-big .sub{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:18px;line-height:1.55;margin:0;text-wrap:pretty}
-  .pathway-big .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
-  .pathway-big .step{background:#fff;border:1.5px solid var(--mhn-purple-200);border-radius:16px;padding:24px 22px;box-shadow:0 4px 14px rgba(94,55,108,0.08);display:flex;flex-direction:column}
-  .pathway-big .step .n{font-family:var(--mhn-font-serif);font-size:38px;font-weight:800;color:var(--mhn-purple-500);line-height:1;letter-spacing:-0.02em;margin-bottom:10px}
-  .pathway-big .step h4{font-family:var(--mhn-font-serif);font-size:20px;color:var(--mhn-purple-700);margin:0 0 8px;font-weight:700;line-height:1.2}
-  .pathway-big .step p{font-size:16px;line-height:1.6;color:var(--mhn-ink-soft);margin:0}
-  @media(max-width:900px){.pathway-big .steps{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:560px){.pathway-big{padding:24px 22px}.pathway-big .steps{grid-template-columns:1fr}.pathway-big h2{font-size:26px}}
-</style>
 <section class="pathway-big" id="certification-pathway">
   <div class="p-head">
     <span class="p-eyebrow">Ruta a la certificación ICEA</span>
@@ -844,23 +806,10 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
     <div class="step"><div class="n">04</div><h4>Aprueba el examen</h4><p>Presenta el examen supervisado de ICEA (cuota aparte, pagada a ICEA).</p></div>
   </div>
 </section>
+</div>
+<div id="tn-louisiana">
+<h2 class="tn-panel-title tn-panel-title--dup">Para graduadas: ejercer en Louisiana</h2>
 
-<!-- FOR GRADUATES: PRACTICING IN LOUISIANA (always-open section) -->
-<style>
-  #practicing-in-louisiana{padding:32px 48px 16px;max-width:1180px;margin:0 auto}
-  #practicing-in-louisiana .pil-wrap{background:linear-gradient(135deg,#EEF6F1 0%,#E2F0E7 100%);border:1px solid #B7D9C3;border-radius:16px;padding:24px 28px;box-shadow:0 4px 14px rgba(40,120,70,0.08)}
-  #practicing-in-louisiana .pil-eyebrow{font-family:var(--mhn-font-sans);font-size:14px;letter-spacing:0.20em;text-transform:uppercase;color:#1F5C3A;font-weight:800;margin-bottom:6px}
-  #practicing-in-louisiana .pil-title{font-family:var(--mhn-font-serif);font-size:25px;color:var(--mhn-purple-700);margin:0 0 6px;font-weight:700;letter-spacing:-0.01em;line-height:1.15}
-  #practicing-in-louisiana .pil-intro{margin:0 0 16px;font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:17px;line-height:1.6}
-  #practicing-in-louisiana .biz-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-  #practicing-in-louisiana .biz-card{background:#fff;border:1px solid rgba(40,120,70,0.16);border-radius:14px;padding:24px 26px;box-shadow:0 4px 14px rgba(40,120,70,0.10)}
-  #practicing-in-louisiana .biz-card h3{font-family:var(--mhn-font-serif);font-size:21px;color:var(--mhn-purple-700);margin:0 0 10px;font-weight:700;letter-spacing:-0.005em}
-  #practicing-in-louisiana .biz-card p{font-size:16.5px;line-height:1.6;color:var(--mhn-ink-soft);margin:0 0 12px}
-  #practicing-in-louisiana .biz-card ul{margin:0 0 8px;padding-left:20px;font-size:16px;line-height:1.65;color:var(--mhn-ink-soft)}
-  #practicing-in-louisiana .biz-card ul li{margin-bottom:6px}
-  #practicing-in-louisiana .biz-card .src{font-size:14.5px;font-style:italic;color:var(--mhn-ink-mute);margin-top:12px}
-  @media(max-width:760px){#practicing-in-louisiana{padding:24px 22px}#practicing-in-louisiana .biz-grid{grid-template-columns:1fr}}
-</style>
 <section id="practicing-in-louisiana">
 <div class="pil-wrap">
 <div class="pil-eyebrow">Para graduadas: ejercer en Louisiana</div>
@@ -892,6 +841,148 @@ a[href$=".html"]:not(.lang-toggle):not(.brand):not([href="inicio.html"]):not([hr
 </div>
 </div>
 </section>
+</div>
+</div>
+</div>
+<aside class="cohort-hero-logos" aria-label="Aliados de la cohorte">
+    <div class="partner-eyebrow">En alianza con</div>
+    <a class="logo-link" href="https://icea.org/" target="_blank" rel="noopener" title="International Childbirth Education Association">
+      <img src="./assets/sponsors/icea.png" alt="ICEA, International Childbirth Education Association">
+      <span class="logo-cap">Currículo aprobado por ICEA</span>
+    </a>
+    <a class="logo-link" href="https://labluefoundation.org/" target="_blank" rel="noopener" title="Louisiana Blue Foundation">
+      <img src="./assets/sponsors/labluefoundation.jpg" alt="Louisiana Blue Foundation" style="border-radius:6px">
+      <span class="logo-cap">Louisiana Blue Foundation<br>aliado financiador</span>
+    </a>
+    <div class="logo-link" title="Love One Louisiana Foundation">
+      <span style="display:flex;align-items:center;justify-content:center;min-height:64px;font-family:var(--mhn-font-serif);font-weight:700;font-size:19px;line-height:1.15;color:var(--mhn-purple-700);text-align:center">Love One<br>Louisiana</span>
+      <span class="logo-cap">Love One Louisiana Foundation<br>aliado financiador</span>
+    </div>
+  </aside>
+</div>
+
+
+
+<!-- SCHOLARSHIP REQUIREMENTS -->
+<style>
+  .sch-section{padding:36px 48px;background:linear-gradient(180deg,#FFF5E1 0%,#FAEFE0 100%);border-top:1px solid #E8D5BD;border-bottom:1px solid #E8D5BD}
+  .sch-wrap{max-width:1180px;margin:0 auto}
+  .sch-head{text-align:center;max-width:760px;margin:0 auto 28px}
+  .sch-head .eyebrow{display:inline-block;font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:#85571F;font-weight:800;background:#fff;padding:6px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(133,87,31,0.12);margin-bottom:14px}
+  .sch-head h2{font-family:var(--mhn-font-serif);font-size:31px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
+  .sch-head p{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:17px;margin:0;line-height:1.55;text-wrap:pretty}
+  .sch-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .sch-card{background:#fff;border:1.5px solid #E8D5BD;border-radius:18px;padding:28px 30px;box-shadow:0 4px 18px rgba(133,87,31,0.10);display:flex;flex-direction:column}
+  .sch-card.full{border-color:#85571F;border-width:2px;position:relative;overflow:hidden}
+  .sch-card.full::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,#85571F,#B5824A,#85571F)}
+  .sch-card .price-row{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-bottom:14px;border-bottom:1px solid var(--mhn-line);margin-bottom:16px}
+  .sch-card .sch-price{font-family:var(--mhn-font-serif);font-size:48px;color:var(--mhn-purple-700);font-weight:700;letter-spacing:-0.02em;line-height:1}
+  .sch-card .sch-price small{font-family:var(--mhn-font-sans);font-size:13px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--mhn-ink-mute);display:block;margin-top:8px}
+  .sch-card .sch-value{display:flex;flex-direction:column;align-items:flex-end;text-align:right;background:linear-gradient(135deg,#FFF5E1 0%,#FCE7CB 100%);border:2px solid #B5824A;padding:10px 18px;border-radius:14px;box-shadow:0 4px 14px rgba(133,87,31,0.18);min-width:120px}
+  .sch-card .sch-value .sv-amt{font-family:var(--mhn-font-serif);font-size:32px;font-weight:800;color:#85571F;line-height:1;letter-spacing:-0.01em}
+  .sch-card .sch-value .sv-lbl{font-family:var(--mhn-font-sans);font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#85571F;font-weight:800;margin-top:4px}
+  .sch-card h3{font-family:var(--mhn-font-serif);font-size:22px;color:var(--mhn-purple-700);margin:0 0 10px;font-weight:700;letter-spacing:-0.005em}
+  .sch-card .sch-commit{font-family:var(--mhn-font-serif);font-style:italic;font-size:16px;color:var(--mhn-purple-500);margin:0 0 14px;line-height:1.5}
+  .sch-card .sch-commit strong{color:var(--mhn-purple-700);font-style:normal;font-weight:800}
+  .sch-card .sch-req-label{font-size:12.5px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;margin:0 0 10px}
+  .sch-card ul{margin:0 0 14px;padding-left:22px;font-size:15.5px;line-height:1.65;color:var(--mhn-ink-soft)}
+  .sch-card ul li{margin-bottom:6px}
+  .sch-card ul li::marker{color:#85571F}
+  .sch-card ul li strong{color:var(--mhn-ink)}
+  .sch-card .sch-note{margin-top:auto;padding:12px 14px;background:var(--mhn-paper-alt);border-radius:10px;font-size:13.5px;font-style:italic;color:var(--mhn-ink-soft);line-height:1.5}
+  .sch-deadline-banner{margin-top:24px;background:var(--mhn-purple-700);color:#fff;border-radius:14px;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;box-shadow:0 8px 22px rgba(94,55,108,0.25)}
+  .sch-deadline-banner .dl-msg{font-size:17.5px;line-height:1.45;color:#F1EDF3;flex:1;min-width:280px}
+  .sch-deadline-banner .dl-msg strong{color:#fff;font-family:var(--mhn-font-serif);font-size:20px;display:block;margin-bottom:4px}
+  .sch-deadline-banner a.sch-apply{background:#FFD7A8;color:#5E376C;font-weight:800;padding:11px 22px;border-radius:999px;text-decoration:none;font-size:14.5px;letter-spacing:0.04em;display:inline-flex;align-items:center;gap:6px;box-shadow:0 4px 14px rgba(0,0,0,0.18);white-space:nowrap;transition:transform 0.15s, box-shadow 0.15s}
+  .sch-deadline-banner a.sch-apply:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.28)}
+  @media(max-width:760px){
+    .sch-section{padding:28px 22px}
+    .sch-grid{grid-template-columns:1fr}
+    .sch-card{padding:22px}
+    .sch-head h2{font-size:25px}
+  }
+</style>
+
+
+
+
+
+<style>@media (max-width:760px){.testimonial-grid{grid-template-columns:repeat(2,1fr) !important}}@media(max-width:480px){.testimonial-grid{grid-template-columns:1fr !important}}</style>
+<!-- ATTENDANCE + REFUND POLICY (full, expanded) -->
+
+
+
+<!-- =============================================================
+     AFTER TRAINING: YOUR NEXT STEPS
+     Big divider so it visually separates from the application info.
+     ============================================================= -->
+<style>
+  .after-divider{padding:40px 48px 0;max-width:1180px;margin:0 auto}
+  .after-divider .div-line{height:1px;background:linear-gradient(90deg, transparent 0%, var(--mhn-purple-200) 20%, var(--mhn-purple-200) 80%, transparent 100%);margin:0 0 32px}
+  .after-section{padding:0 48px 36px;max-width:1180px;margin:0 auto}
+  .after-section .after-head{text-align:center;max-width:720px;margin:0 auto 28px}
+  .after-section .after-eyebrow{display:inline-block;font-family:var(--mhn-font-sans);font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;background:var(--mhn-purple-50);padding:6px 16px;border-radius:999px;margin-bottom:14px}
+  .after-section h2{font-family:var(--mhn-font-serif);font-size:32px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
+  .after-section .after-lede{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:18px;line-height:1.55;margin:0;text-wrap:pretty}
+  .after-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:8px}
+  .after-card{background:#fff;border:1.5px solid var(--mhn-purple-200);border-radius:16px;padding:26px 28px;box-shadow:0 4px 16px rgba(94,55,108,0.08)}
+  .after-card .step-num{display:inline-block;font-family:var(--mhn-font-serif);font-size:14px;font-weight:800;letter-spacing:0.16em;color:var(--mhn-purple-500);background:var(--mhn-purple-50);padding:4px 12px;border-radius:999px;margin-bottom:12px}
+  .after-card h3{font-family:var(--mhn-font-serif);font-size:22px;color:var(--mhn-purple-700);margin:0 0 8px;font-weight:700;letter-spacing:-0.005em;line-height:1.2}
+  .after-card p{font-size:16.5px;line-height:1.65;color:var(--mhn-ink-soft);margin:0}
+  .after-card ul{margin:8px 0 0;padding-left:22px;font-size:16px;line-height:1.65;color:var(--mhn-ink-soft)}
+  .after-card ul li{margin-bottom:5px}
+  .after-link-row{margin-top:24px;background:linear-gradient(135deg,var(--mhn-purple-700),var(--mhn-purple-900));color:#fff;border-radius:16px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;box-shadow:0 8px 22px rgba(94,55,108,0.25)}
+  .after-link-row .alr-text{flex:1;min-width:280px}
+  .after-link-row .alr-eyebrow{font-size:13px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mhn-purple-200);font-weight:800;margin-bottom:4px}
+  .after-link-row h3{font-family:var(--mhn-font-serif);font-size:22px;color:#fff;margin:0 0 6px;font-weight:700;letter-spacing:-0.005em}
+  .after-link-row p{font-size:16px;color:#F1EDF3;margin:0;line-height:1.5}
+  .after-link-row a.alr-btn{background:#FFD7A8;color:#5E376C;font-weight:800;padding:13px 26px;border-radius:999px;text-decoration:none;font-size:15px;letter-spacing:0.05em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,0.18);transition:transform 0.15s, box-shadow 0.15s}
+  .after-link-row a.alr-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.28)}
+  @media(max-width:760px){
+    .after-divider, .after-section{padding-left:22px;padding-right:22px}
+    .after-grid{grid-template-columns:1fr}
+    .after-section h2{font-size:26px}
+  }
+</style>
+
+
+
+<!-- ICEA CERTIFICATION PATHWAY (moved beneath After Training per Madeline May 18 2026) -->
+<style>
+  .pathway-big{padding:32px 48px 16px;max-width:1180px;margin:0 auto}
+  .pathway-big .p-head{text-align:center;max-width:760px;margin:0 auto 28px}
+  .pathway-big .p-eyebrow{display:inline-block;font-family:var(--mhn-font-sans);font-size:13px;letter-spacing:0.22em;text-transform:uppercase;color:var(--mhn-purple-700);font-weight:800;background:var(--mhn-purple-50);padding:6px 16px;border-radius:999px;margin-bottom:14px}
+  .pathway-big h2{font-family:var(--mhn-font-serif);font-size:32px;color:var(--mhn-purple-700);margin:0 0 12px;letter-spacing:-0.01em;line-height:1.1;text-wrap:balance}
+  .pathway-big .sub{font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:18px;line-height:1.55;margin:0;text-wrap:pretty}
+  .pathway-big .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+  .pathway-big .step{background:#fff;border:1.5px solid var(--mhn-purple-200);border-radius:16px;padding:24px 22px;box-shadow:0 4px 14px rgba(94,55,108,0.08);display:flex;flex-direction:column}
+  .pathway-big .step .n{font-family:var(--mhn-font-serif);font-size:38px;font-weight:800;color:var(--mhn-purple-500);line-height:1;letter-spacing:-0.02em;margin-bottom:10px}
+  .pathway-big .step h4{font-family:var(--mhn-font-serif);font-size:20px;color:var(--mhn-purple-700);margin:0 0 8px;font-weight:700;line-height:1.2}
+  .pathway-big .step p{font-size:16px;line-height:1.6;color:var(--mhn-ink-soft);margin:0}
+  @media(max-width:900px){.pathway-big .steps{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.pathway-big{padding:24px 22px}.pathway-big .steps{grid-template-columns:1fr}.pathway-big h2{font-size:26px}}
+</style>
+
+
+
+<!-- FOR GRADUATES: PRACTICING IN LOUISIANA (always-open section) -->
+<style>
+  #practicing-in-louisiana{padding:32px 48px 16px;max-width:1180px;margin:0 auto}
+  #practicing-in-louisiana .pil-wrap{background:linear-gradient(135deg,#EEF6F1 0%,#E2F0E7 100%);border:1px solid #B7D9C3;border-radius:16px;padding:24px 28px;box-shadow:0 4px 14px rgba(40,120,70,0.08)}
+  #practicing-in-louisiana .pil-eyebrow{font-family:var(--mhn-font-sans);font-size:14px;letter-spacing:0.20em;text-transform:uppercase;color:#1F5C3A;font-weight:800;margin-bottom:6px}
+  #practicing-in-louisiana .pil-title{font-family:var(--mhn-font-serif);font-size:25px;color:var(--mhn-purple-700);margin:0 0 6px;font-weight:700;letter-spacing:-0.01em;line-height:1.15}
+  #practicing-in-louisiana .pil-intro{margin:0 0 16px;font-family:var(--mhn-font-serif);font-style:italic;color:var(--mhn-ink-soft);font-size:17px;line-height:1.6}
+  #practicing-in-louisiana .biz-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  #practicing-in-louisiana .biz-card{background:#fff;border:1px solid rgba(40,120,70,0.16);border-radius:14px;padding:24px 26px;box-shadow:0 4px 14px rgba(40,120,70,0.10)}
+  #practicing-in-louisiana .biz-card h3{font-family:var(--mhn-font-serif);font-size:21px;color:var(--mhn-purple-700);margin:0 0 10px;font-weight:700;letter-spacing:-0.005em}
+  #practicing-in-louisiana .biz-card p{font-size:16.5px;line-height:1.6;color:var(--mhn-ink-soft);margin:0 0 12px}
+  #practicing-in-louisiana .biz-card ul{margin:0 0 8px;padding-left:20px;font-size:16px;line-height:1.65;color:var(--mhn-ink-soft)}
+  #practicing-in-louisiana .biz-card ul li{margin-bottom:6px}
+  #practicing-in-louisiana .biz-card .src{font-size:14.5px;font-style:italic;color:var(--mhn-ink-mute);margin-top:12px}
+  @media(max-width:760px){#practicing-in-louisiana{padding:24px 22px}#practicing-in-louisiana .biz-grid{grid-template-columns:1fr}}
+</style>
+
+
 </div>
 </section>
 <!-- QUALIFY -->
